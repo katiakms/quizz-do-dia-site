@@ -439,7 +439,7 @@ function exportarDados() {
     URL.revokeObjectURL(url);
 }
 
-function importarDados(arquivo, aoTerminar) {
+function importarDados(arquivo) {
     const leitor = new FileReader();
 
     leitor.onload = () => {
@@ -447,17 +447,24 @@ function importarDados(arquivo, aoTerminar) {
             const recebidos = JSON.parse(leitor.result);
             const jogadores = lerJogadores();
             let novas = 0;
+            let repetidas = 0;
+            const nomesLidos = [];
 
             Object.entries(recebidos).forEach(([nome, dados]) => {
                 if (["__proto__", "constructor", "prototype"].includes(nome)) return;
                 if (!dados || typeof dados.respostas !== "object") return;
 
                 const nomeLimpo = String(nome).slice(0, 20);
+                nomesLidos.push(nomeLimpo);
                 jogadores[nomeLimpo] = jogadores[nomeLimpo] || { respostas: {} };
 
                 Object.entries(dados.respostas).forEach(([id, r]) => {
-                    if (jogadores[nomeLimpo].respostas[id]) return;
                     if (!r || typeof r.certa !== "boolean") return;
+
+                    if (jogadores[nomeLimpo].respostas[id]) {
+                        repetidas++;
+                        return;
+                    }
 
                     jogadores[nomeLimpo].respostas[id] = {
                         escolha: String(r.escolha ?? ""),
@@ -469,9 +476,19 @@ function importarDados(arquivo, aoTerminar) {
                 });
             });
 
+            if (nomesLidos.length === 0) {
+                alert("Não encontrei nenhum jogador nesse arquivo.");
+                return;
+            }
+
             salvarJogadores(jogadores);
-            alert(`Importado! ${novas} respostas novas.`);
-            aoTerminar();
+
+            let msg = `Jogador(es) no arquivo: ${nomesLidos.join(", ")}\n${novas} respostas novas`;
+            if (repetidas > 0) msg += `\n${repetidas} você já tinha`;
+            if (novas === 0 && repetidas === 0) msg += `\n(o arquivo não tem nenhuma resposta guardada)`;
+            alert(msg);
+
+            loadRanking();
 
         } catch (erro) {
             alert("Esse arquivo não parece ser um backup do Curiosity Lab.");
