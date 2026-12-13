@@ -1,0 +1,2932 @@
+{
+  "cientistas": [
+    {
+      "data": "01-01",
+      "mes": 1,
+      "dia": 1,
+      "nome": "Sofia Kovalevskaya",
+      "area": "Matemática",
+      "contribuicao": "Foi a primeira mulher a obter um doutorado em Matemática na Europa e a primeira professora de matemática em uma universidade europeia moderna. Seu trabalho sobre equações diferenciais parciais e a rotação de corpos rígidos continua sendo estudado e citado até hoje."
+    },
+    {
+      "data": "01-02",
+      "mes": 1,
+      "dia": 2,
+      "nome": "Wu Yi",
+      "area": "Medicina",
+      "contribuicao": "Médica e administradora chinesa que liderou com firmeza e transparência a resposta da China à epidemia de SARS em 2003, sendo internacionalmente reconhecida por reverter a crise de comunicação do governo e implementar medidas eficazes de controle. Ficou conhecida como a 'Dama de Ferro' da saúde pública chinesa e tornou-se símbolo de liderança feminina em contextos de emergência sanitária global."
+    },
+    {
+      "data": "01-03",
+      "mes": 1,
+      "dia": 3,
+      "nome": "Annie Jump Cannon",
+      "area": "Astronomia",
+      "contribuicao": "Classificou mais de 350 mil estrelas e criou o sistema de classificação espectral estelar OBAFGKM, ainda usado por astrônomos em todo o mundo. Trabalhou com audição severamente limitada e transformou a astronomia observacional do século XX com uma produtividade que nenhum colega conseguiu igualar."
+    },
+    {
+      "data": "01-04",
+      "mes": 1,
+      "dia": 4,
+      "nome": "Elizabeth Blackwell",
+      "area": "Medicina",
+      "contribuicao": "Foi a primeira mulher a obter um diploma de medicina nos Estados Unidos, em 1849, após ser rejeitada por 28 faculdades de medicina. Fundou o New York Infirmary for Indigent Women and Children, atendendo populações completamente ignoradas pela medicina masculina da época."
+    },
+    {
+      "data": "01-05",
+      "mes": 1,
+      "dia": 5,
+      "nome": "Cecilia Payne-Gaposchkin",
+      "area": "Astronomia",
+      "contribuicao": "Descobriu que as estrelas são compostas principalmente de hidrogênio e hélio, uma revelação que contradisse os cientistas da época mas foi confirmada décadas depois. Sua tese de doutorado de 1925 é considerada por muitos a mais brilhante já escrita em astronomia."
+    },
+    {
+      "data": "01-06",
+      "mes": 1,
+      "dia": 6,
+      "nome": "Hedy Lamarr",
+      "area": "Engenharia e Física",
+      "contribuicao": "Atriz de Hollywood e inventora genial, desenvolveu um sistema de comunicação por salto de frequência para tornar torpedos indetectáveis durante a Segunda Guerra Mundial. Sua patente, ignorada na época, tornou-se a base tecnológica do Wi-Fi, GPS e Bluetooth modernos."
+    },
+    {
+      "data": "01-07",
+      "mes": 1,
+      "dia": 7,
+      "nome": "Mileva Maric",
+      "area": "Física",
+      "contribuicao": "Física sérvia e uma das poucas mulheres a estudar ciências exatas na Europa no início do século XX, colaborou com Einstein nos anos de formação de suas teorias mais célebres. Cartas trocadas entre os dois revelam uma parceria intelectual profunda cujo peso exato ainda é debatido pela história da ciência."
+    },
+    {
+      "data": "01-08",
+      "mes": 1,
+      "dia": 8,
+      "nome": "Chien-Shiung Wu",
+      "area": "Física Nuclear",
+      "contribuicao": "Realizou o experimento de Wu em 1956, provando que a lei de conservação da paridade era violada — resultado que abalou as leis fundamentais da física. Apelidada de Imperatriz da Física, seu rigor experimental era tão absoluto que físicos teóricos a consultavam antes de publicar."
+    },
+    {
+      "data": "01-09",
+      "mes": 1,
+      "dia": 9,
+      "nome": "Grace Hopper",
+      "area": "Computação",
+      "contribuicao": "Desenvolveu o primeiro compilador da história e defendeu que linguagens de programação deveriam ser escritas em inglês, tornando a computação acessível a não-matemáticos. Contra-almirante da Marinha americana, popularizou o termo bug ao encontrar uma mariposa real presa num relê do computador Harvard Mark II."
+    },
+    {
+      "data": "01-10",
+      "mes": 1,
+      "dia": 10,
+      "nome": "Katsuko Saruhashi",
+      "area": "Geoquímica",
+      "contribuicao": "Primeira mulher a obter um doutorado em química no Japão, desenvolveu o método Saruhashi para medir o dióxido de carbono na água do mar, fundamental para o estudo do clima e das trocas oceano-atmosfera. Documentou a contaminação radioativa dos oceanos após testes nucleares atmosféricos, influenciando tratados internacionais de proibição de testes nucleares."
+    },
+    {
+      "data": "01-11",
+      "mes": 1,
+      "dia": 11,
+      "nome": "Gerty Cori",
+      "area": "Bioquímica",
+      "contribuicao": "Descobriu o ciclo de Cori, que explica como o ácido lático dos músculos é reconvertido em glicose pelo fígado — um processo fundamental do metabolismo. Foi a primeira mulher americana a ganhar o Nobel de Fisiologia ou Medicina, em 1947, e a terceira mulher na história a receber um Nobel científico."
+    },
+    {
+      "data": "01-12",
+      "mes": 1,
+      "dia": 12,
+      "nome": "Virginia Apgar",
+      "area": "Medicina",
+      "contribuicao": "Criou o Índice de Apgar em 1952, um método simples e eficaz para avaliar a saúde de recém-nascidos nos primeiros minutos de vida. Esse sistema — ainda usado em todos os hospitais do mundo — salvou milhões de bebês ao permitir identificar rapidamente quem precisava de cuidados urgentes."
+    },
+    {
+      "data": "01-13",
+      "mes": 1,
+      "dia": 13,
+      "nome": "Rachel Carson",
+      "area": "Biologia e Ecologia",
+      "contribuicao": "Escreveu Primavera Silenciosa em 1962, documentando o impacto devastador dos pesticidas como o DDT sobre os ecossistemas inteiros. O livro fundou o movimento ambientalista moderno e levou à criação da Agência de Proteção Ambiental dos Estados Unidos."
+    },
+    {
+      "data": "01-14",
+      "mes": 1,
+      "dia": 14,
+      "nome": "Katharine Burr Blodgett",
+      "area": "Física e Química",
+      "contribuicao": "Foi a primeira mulher a obter um PhD em física pela Universidade de Cambridge e inventou o vidro não reflexivo usado em câmeras, óculos e telescópios. Também desenvolveu técnicas de deposição de filmes moleculares ultrafinos que foram precursoras dos materiais bidimensionais modernos."
+    },
+    {
+      "data": "01-15",
+      "mes": 1,
+      "dia": 15,
+      "nome": "Maryam Mirzakhani",
+      "area": "Matemática",
+      "contribuicao": "Foi a primeira e única mulher a ganhar a Medalha Fields, a maior honraria da matemática, em 2014, por seu trabalho em geometria de superfícies de Riemann. Iraniana, morreu aos 40 anos de câncer de mama, mas seus resultados sobre dinâmica e geometria de superfícies complexas permanecem monumentais."
+    },
+    {
+      "data": "01-16",
+      "mes": 1,
+      "dia": 16,
+      "nome": "Alice Ball",
+      "area": "Química",
+      "contribuicao": "Desenvolveu o primeiro tratamento eficaz para a hanseníase aos apenas 23 anos, criando uma solução injetável a partir do óleo de chaulmoogra. Morreu precocemente e outro pesquisador publicou seu trabalho sem dar crédito a ela — a injustiça só foi oficialmente corrigida décadas depois."
+    },
+    {
+      "data": "01-17",
+      "mes": 1,
+      "dia": 17,
+      "nome": "Rosalyn Yalow",
+      "area": "Física Médica",
+      "contribuicao": "Desenvolveu o radioimunoensaio, uma técnica revolucionária capaz de medir quantidades ínfimas de hormônios e outras substâncias no sangue humano. Ganhou o Nobel de Fisiologia em 1977 e abriu caminho para diagnósticos médicos de altíssima precisão que antes eram impossíveis."
+    },
+    {
+      "data": "01-18",
+      "mes": 1,
+      "dia": 18,
+      "nome": "Sau Lan Wu",
+      "area": "Física de Partículas",
+      "contribuicao": "Participou de três das maiores descobertas da física de partículas: o charm quark, o glúon e o bóson de Higgs, confirmado em 2012 no CERN. Cresceu em pobreza extrema em Hong Kong e tornou-se uma das físicas experimentais mais influentes e citadas do mundo."
+    },
+    {
+      "data": "01-19",
+      "mes": 1,
+      "dia": 19,
+      "nome": "Lydia Villa-Komaroff",
+      "area": "Biologia Molecular",
+      "contribuicao": "Foi uma das primeiras cientistas a demonstrar que bactérias podem ser programadas para produzir proteínas humanas, abrindo o campo da biotecnologia moderna. Seu trabalho com insulina recombinante foi seminal para a criação de insulina sintética usada por milhões de diabéticos no mundo inteiro."
+    },
+    {
+      "data": "01-20",
+      "mes": 1,
+      "dia": 20,
+      "nome": "Flossie Wong-Staal",
+      "area": "Virologia",
+      "contribuicao": "Foi a primeira pessoa a clonar o HIV e a mapear todos os seus genes, contribuição essencial para o desenvolvimento de testes diagnósticos e antivirais. Virologista sino-americana, liderou o laboratório de virologia tumoral do Instituto Nacional do Câncer dos EUA durante a crise da AIDS."
+    },
+    {
+      "data": "01-21",
+      "mes": 1,
+      "dia": 21,
+      "nome": "Rita Levi-Montalcini",
+      "area": "Neurociência",
+      "contribuicao": "Descobriu o fator de crescimento nervoso, uma molécula que regula o crescimento e a sobrevivência de neurônios, ganhando o Nobel de Medicina em 1986. Realizou experimentos secretos em seu quarto em Turim durante a perseguição nazista e viveu e trabalhou ativamente até os 103 anos."
+    },
+    {
+      "data": "01-22",
+      "mes": 1,
+      "dia": 22,
+      "nome": "Birute Galdikas",
+      "area": "Primatologia",
+      "contribuicao": "Dedicou mais de 50 anos ao estudo dos orangotangos em Bornéu, revelando sua inteligência, vida social e uso de ferramentas com detalhes sem precedentes. Tornou-se a maior especialista mundial nesse primata e uma incansável defensora da preservação das florestas tropicais da Ásia."
+    },
+    {
+      "data": "01-23",
+      "mes": 1,
+      "dia": 23,
+      "nome": "Gertrude Elion",
+      "area": "Farmacologia",
+      "contribuicao": "Desenvolveu medicamentos inovadores contra leucemia, herpes e gota usando princípios de design racional de fármacos, ganhando o Nobel de Medicina em 1988 sem ter um doutorado formal. Sua metodologia levou diretamente ao desenvolvimento do AZT, o primeiro medicamento eficaz contra o HIV."
+    },
+    {
+      "data": "01-24",
+      "mes": 1,
+      "dia": 24,
+      "nome": "Tu Youyou",
+      "area": "Farmacologia",
+      "contribuicao": "Descobriu a artemisinina em textos chineses de medicina tradicional do século IV e a isolou como tratamento eficaz para a malária em 1972. Ganhou o Nobel de Medicina em 2015, sendo a primeira cidadã chinesa a receber um Nobel científico, e seu medicamento já salvou mais de um milhão de vidas."
+    },
+    {
+      "data": "01-25",
+      "mes": 1,
+      "dia": 25,
+      "nome": "Charlotte Auerbach",
+      "area": "Genética",
+      "contribuicao": "Descobriu que compostos químicos — especialmente o gás mostarda — causam mutações no DNA, fundando o campo da mutagênese química durante pesquisas secretas na Segunda Guerra Mundial. Sua pesquisa abriu caminho para o entendimento dos agentes causadores de câncer e da toxicologia genética."
+    },
+    {
+      "data": "01-26",
+      "mes": 1,
+      "dia": 26,
+      "nome": "Valentina Tereshkova",
+      "area": "Astronáutica",
+      "contribuicao": "Em junho de 1963, tornou-se a primeira mulher a ir ao espaço, orbitando a Terra 48 vezes na missão soviética Vostok 6. Filha de trabalhadores rurais e costureira amadora de paraquedas, provou que mulheres toleram o voo espacial tão bem quanto — ou melhor que — os homens."
+    },
+    {
+      "data": "01-27",
+      "mes": 1,
+      "dia": 27,
+      "nome": "Jocelyn Bell Burnell",
+      "area": "Astrofísica",
+      "contribuicao": "Descobriu os pulsares em 1967 sendo ainda estudante de doutorado, um dos achados mais importantes da astronomia do século XX. O Nobel de Física de 1974 foi dado ao seu orientador e a outro colega, mas não a ela — uma exclusão que gerou décadas de debate sobre o reconhecimento das mulheres na ciência."
+    },
+    {
+      "data": "01-28",
+      "mes": 1,
+      "dia": 28,
+      "nome": "Mae Jemison",
+      "area": "Medicina e Astronáutica",
+      "contribuicao": "Em 1992, tornou-se a primeira mulher negra a ir ao espaço, a bordo do ônibus espacial Endeavour, onde conduziu experimentos sobre fisiologia em microgravidade. Médica e engenheira química, inspirou gerações de jovens negras a sonharem com carreiras científicas e de exploração."
+    },
+    {
+      "data": "01-29",
+      "mes": 1,
+      "dia": 29,
+      "nome": "Sylvia Earle",
+      "area": "Oceanografia",
+      "contribuicao": "Mergulhou mais de 7 mil horas sob o mar ao longo de décadas, estabeleceu recordes de profundidade e descobriu dezenas de novas espécies marinhas. Foi a primeira mulher a chefiar a NOAA americana e é chamada de Sua Profundidade pelo carinho e determinação com que defende os oceanos."
+    },
+    {
+      "data": "01-30",
+      "mes": 1,
+      "dia": 30,
+      "nome": "Cicely Saunders",
+      "area": "Medicina",
+      "contribuicao": "Fundou o movimento moderno de cuidados paliativos e criou o conceito de hospice, transformando a forma como a medicina trata pacientes em fase terminal. Sua visão de que a dor total — física, emocional e espiritual — deve ser tratada mudou paradigmas da medicina ocidental para sempre."
+    },
+    {
+      "data": "01-31",
+      "mes": 1,
+      "dia": 31,
+      "nome": "Sister Mary Kenneth Keller",
+      "area": "Computação",
+      "contribuicao": "Foi a primeira mulher a obter um PhD em Ciência da Computação nos Estados Unidos, em 1965, pela Universidade de Wisconsin. Contribuiu para o desenvolvimento da linguagem BASIC e defendeu que computadores deveriam ser ferramentas de democratização do conhecimento."
+    },
+    {
+      "data": "02-01",
+      "mes": 2,
+      "dia": 1,
+      "nome": "Williamina Fleming",
+      "area": "Astronomia",
+      "contribuicao": "Começou como empregada doméstica do diretor do Observatório Harvard e foi contratada como astrônoma após ele notar sua inteligência extraordinária em cálculos. Descobriu a Nebulosa da Cabeça de Cavalo, classificou mais de 10 mil estrelas e treinou a primeira geração de astrônomos computadores."
+    },
+    {
+      "data": "02-02",
+      "mes": 2,
+      "dia": 2,
+      "nome": "Francoise Barre-Sinoussi",
+      "area": "Virologia",
+      "contribuicao": "Co-descobriu o HIV em 1983 no Instituto Pasteur, identificando o retrovírus causador da AIDS em tempo recorde após o início da epidemia. Ganhou o Nobel de Medicina em 2008 e dedicou sua vida não apenas à pesquisa, mas também ao cuidado de pacientes com AIDS em países em desenvolvimento."
+    },
+    {
+      "data": "02-03",
+      "mes": 2,
+      "dia": 3,
+      "nome": "Lynn Margulis",
+      "area": "Biologia Evolutiva",
+      "contribuicao": "Propôs a teoria da endossimbiose serial, explicando que mitocôndrias e cloroplastos descendem de bactérias ancestrais incorporadas por células maiores. Sua ideia foi rejeitada por quinze editoras científicas antes de ser publicada, mas hoje é parte central do ensino de biologia em todo o mundo."
+    },
+    {
+      "data": "02-04",
+      "mes": 2,
+      "dia": 4,
+      "nome": "Vera Rubin",
+      "area": "Astronomia",
+      "contribuicao": "Forneceu as primeiras evidências observacionais sólidas da existência da matéria escura ao estudar as curvas de rotação das galáxias com paciência e precisão exemplares. Enfrentou discriminação no início da carreira — foi recusada em Princeton por ser mulher — mas tornou-se uma das cosmólogas mais importantes do século XX."
+    },
+    {
+      "data": "02-05",
+      "mes": 2,
+      "dia": 5,
+      "nome": "Nora Volkow",
+      "area": "Neurociência",
+      "contribuicao": "Diretora do Instituto Nacional sobre Abuso de Drogas dos EUA, sua pesquisa com tomografia cerebral revolucionou o entendimento do vício como uma doença do cérebro, não uma fraqueza moral. Trineta de Leon Trotski, ela transformou a política de saúde pública americana sobre dependência química com ciência rigorosa."
+    },
+    {
+      "data": "02-06",
+      "mes": 2,
+      "dia": 6,
+      "nome": "Rosalind Franklin",
+      "area": "Química e Biofísica",
+      "contribuicao": "Produziu a Foto 51, a imagem de difração de raios-X que revelou a estrutura helicoidal dupla do DNA, sem a qual Watson e Crick não teriam chegado à sua conclusão. Morreu aos 37 anos de câncer antes do Nobel ser concedido, e seu papel fundamental só foi amplamente reconhecido décadas depois."
+    },
+    {
+      "data": "02-07",
+      "mes": 2,
+      "dia": 7,
+      "nome": "Lise Meitner",
+      "area": "Física Nuclear",
+      "contribuicao": "Co-descobriu o protoatômio e foi a primeira a compreender e explicar teoricamente a fissão nuclear em 1938, um dos momentos mais importantes da física do século XX. Foi excluída injustamente do Nobel de Química de 1944, concedido apenas ao químico Otto Hahn — seu parceiro de décadas de pesquisa conjunta."
+    },
+    {
+      "data": "02-08",
+      "mes": 2,
+      "dia": 8,
+      "nome": "Emmy Noether",
+      "area": "Matemática",
+      "contribuicao": "Desenvolveu o Teorema de Noether, que conecta cada simetria da natureza a uma lei de conservação física — considerado um dos teoremas mais elegantes e profundos de toda a ciência. Einstein a descreveu como o gênio matemático mais significativo que jamais surgiu desde que as mulheres tiveram acesso à educação superior."
+    },
+    {
+      "data": "02-09",
+      "mes": 2,
+      "dia": 9,
+      "nome": "Shirley Ann Jackson",
+      "area": "Física",
+      "contribuicao": "Primeira afro-americana a obter um PhD no MIT, em 1973, conduziu pesquisas em física de partículas e estado condensado que fundamentaram avanços nas telecomunicações. Sua pesquisa teórica contribuiu para o desenvolvimento do fax portátil, a cabine telefônica touch-tone e a fibra ótica."
+    },
+    {
+      "data": "02-10",
+      "mes": 2,
+      "dia": 10,
+      "nome": "Mary Anning",
+      "area": "Paleontologia",
+      "contribuicao": "Descobriu o primeiro esqueleto completo de ictiossauro aos 12 anos e ao longo da vida encontrou plesiossauros e pterossauros nas falésias de Lyme Regis, na Inglaterra. Mulher pobre, sem formação formal, suas descobertas revolucionaram o entendimento da vida pré-histórica, mas raramente recebia crédito oficial."
+    },
+    {
+      "data": "02-11",
+      "mes": 2,
+      "dia": 11,
+      "nome": "Esther Lederberg",
+      "area": "Microbiologia",
+      "contribuicao": "Descobriu o bacteriófago lambda, um vírus que infecta bactérias e hoje é ferramenta essencial da biologia molecular e biotecnologia. Desenvolveu a técnica de replica plating — impressão de colônias de bactérias em placas — método que continua sendo usado em laboratórios do mundo inteiro."
+    },
+    {
+      "data": "02-12",
+      "mes": 2,
+      "dia": 12,
+      "nome": "Helen Taussig",
+      "area": "Cardiologia Pediátrica",
+      "contribuicao": "Fundou a cardiologia pediátrica ao desenvolver, junto com Alfred Blalock, a operação azul que salvava bebês com tetralogia de Fallot — uma malformação cardíaca antes fatal. Também reconheceu o perigo da talidomida antes de qualquer outra autoridade médica americana e lutou com sucesso para impedir sua aprovação nos EUA."
+    },
+    {
+      "data": "02-13",
+      "mes": 2,
+      "dia": 13,
+      "nome": "Candace Pert",
+      "area": "Neurociência",
+      "contribuicao": "Descobriu os receptores de opioides no cérebro em 1972, abrindo caminho para o entendimento da dor, do prazer e das emoções a nível molecular. Suas pesquisas sobre neuropeptídeos levaram ao conceito de que corpo e mente estão integrados por um sistema bioquímico complexo e bidirecional."
+    },
+    {
+      "data": "02-14",
+      "mes": 2,
+      "dia": 14,
+      "nome": "Susan Solomon",
+      "area": "Química Atmosférica",
+      "contribuicao": "Explicou o mecanismo químico da destruição da camada de ozônio pela reação de CFCs com a luz solar, contribuindo decisivamente para o Protocolo de Montreal de 1987. Foi uma das primeiras cientistas a fazer medições diretas na Antártida, confirmando a existência do buraco na camada de ozônio."
+    },
+    {
+      "data": "02-15",
+      "mes": 2,
+      "dia": 15,
+      "nome": "Maria Telkes",
+      "area": "Física e Energia Solar",
+      "contribuicao": "Apelidada de Rainha do Sol, projetou em 1948 a primeira casa aquecida inteiramente por energia solar em escala real, décadas antes da energia renovável se tornar tendência. Húngara radicada nos EUA, suas pesquisas em conversão de energia solar e materiais de armazenamento de calor foram visionárias para o século XXI."
+    },
+    {
+      "data": "02-16",
+      "mes": 2,
+      "dia": 16,
+      "nome": "Dian Fossey",
+      "area": "Primatologia",
+      "contribuicao": "Viveu durante 18 anos entre os gorilas das montanhas de Ruanda, documentando sua vida social, emoções e comunicação com riqueza inédita na ciência. Foi assassinada em 1985 após intensa campanha contra caçadores furtivos — sua vida tornou-se o símbolo da ciência como forma de proteger o que amamos."
+    },
+    {
+      "data": "02-17",
+      "mes": 2,
+      "dia": 17,
+      "nome": "Harriet Brooks",
+      "area": "Física Nuclear",
+      "contribuicao": "Foi a primeira física nuclear do Canadá e descobriu o recuo do átomo durante a emissão radioativa, trabalhando diretamente com Ernest Rutherford em McGill. Sua descoberta foi fundamental para entender a transmutação radioativa, mas ela abandonou forçosamente a carreira ao se casar, como era exigido às mulheres da época."
+    },
+    {
+      "data": "02-18",
+      "mes": 2,
+      "dia": 18,
+      "nome": "Dorothy Crowfoot Hodgkin",
+      "area": "Química",
+      "contribuicao": "Ganhou o Nobel de Química em 1964 por determinar as estruturas cristalinas tridimensionais da penicilina e da vitamina B12 usando difração de raios-X. Depois determinou a estrutura da insulina após 35 anos de pesquisa — trabalhando com artrite reumatoide severa durante toda a carreira."
+    },
+    {
+      "data": "02-19",
+      "mes": 2,
+      "dia": 19,
+      "nome": "Tatiana Proskouriakoff",
+      "area": "Arqueologia e Epigrafia",
+      "contribuicao": "Decifrou em 1960 que as inscrições maias registravam a história real de governantes, guerras e dinastias — e não apenas ciclos religiosos e calendários. Sua descoberta transformou completamente a arqueologia maia e abriu caminho para a compreensão de toda a civilização mesoamericana."
+    },
+    {
+      "data": "02-20",
+      "mes": 2,
+      "dia": 20,
+      "nome": "Alice Hamilton",
+      "area": "Medicina Ocupacional",
+      "contribuicao": "Pioneira da medicina ocupacional americana, identificou o envenenamento por chumbo, arsênico e mercúrio em trabalhadores industriais no início do século XX. Foi a primeira professora de Harvard, embora as mulheres ainda fossem proibidas de se sentar com os homens na cerimônia de formatura da universidade."
+    },
+    {
+      "data": "02-21",
+      "mes": 2,
+      "dia": 21,
+      "nome": "Yvonne Brill",
+      "area": "Engenharia Aeroespacial",
+      "contribuicao": "Inventou o motor de foguete eletrotérmico a hidrazina resistojet, amplamente usado para manter satélites de comunicação em órbita com precisão e eficiência. Criou seus cálculos de propulsão à mão nos anos 1940, quando computadores não existiam, e revolucionou a forma como satélites se movem no espaço."
+    },
+    {
+      "data": "02-22",
+      "mes": 2,
+      "dia": 22,
+      "nome": "Jane Goodall",
+      "area": "Etologia e Primatologia",
+      "contribuicao": "Sua pesquisa de mais de seis décadas com chimpanzés em Gombe, Tanzânia, revelou que eles fabricam e usam ferramentas, têm guerras e mouriam de luto, com vida emocional complexa. Mudou para sempre a definição científica de ser humano e tornou-se o símbolo mundial da ciência a serviço da preservação ambiental."
+    },
+    {
+      "data": "02-23",
+      "mes": 2,
+      "dia": 23,
+      "nome": "Tikvah Alper",
+      "area": "Física Médica",
+      "contribuicao": "Propôs em 1967 que o agente causador do scrapie e outras doenças neurológicas degenerativas era uma proteína infecciosa sem ácidos nucleicos — o que chamamos hoje de príon. Sua hipótese foi ignorada por anos, mas foi confirmada por Stanley Prusiner, que ganhou o Nobel por ela em 1997."
+    },
+    {
+      "data": "02-24",
+      "mes": 2,
+      "dia": 24,
+      "nome": "Wangari Maathai",
+      "area": "Biologia e Ativismo Ambiental",
+      "contribuicao": "Fundou o Movimento Cinturão Verde no Quênia, que plantou mais de 30 milhões de árvores mobilizando comunidades rurais de mulheres africanas em luta por seus direitos. Em 2004, foi a primeira africana a ganhar o Nobel da Paz, reconhecida pela interligação entre preservação ambiental, democracia e direitos das mulheres."
+    },
+    {
+      "data": "02-25",
+      "mes": 2,
+      "dia": 25,
+      "nome": "Brenda Milner",
+      "area": "Neuropsicologia",
+      "contribuicao": "Ao estudar o célebre paciente H.M., que perdeu toda a capacidade de formar novas memórias após cirurgia cerebral, descobriu o papel crucial do hipocampo na memória episódica. Fundou o campo moderno da neurociência da memória e publicou trabalhos científicos até após os 100 anos de idade."
+    },
+    {
+      "data": "02-26",
+      "mes": 2,
+      "dia": 26,
+      "nome": "Christiane Nusslein-Volhard",
+      "area": "Biologia do Desenvolvimento",
+      "contribuicao": "Descobriu os genes que controlam o desenvolvimento embrionário dos organismos, revelando como um ovo fertilizado se transforma em um corpo com cabeça, tronco e cauda. Ganhou o Nobel de Medicina em 1995 e criou um fundo pessoal que financia babás para cientistas mães na Alemanha."
+    },
+    {
+      "data": "02-27",
+      "mes": 2,
+      "dia": 27,
+      "nome": "Mary Somerville",
+      "area": "Matemática e Astronomia",
+      "contribuicao": "Cientista escocesa do século XIX que sintetizou a mecânica celeste de Laplace para um público científico mais amplo, tornando-a uma das pessoas mais influentes da ciência britânica. Junto com Caroline Herschel, foi uma das primeiras mulheres admitidas como membro honorário da Royal Astronomical Society, em 1835."
+    },
+    {
+      "data": "02-28",
+      "mes": 2,
+      "dia": 28,
+      "nome": "Marguerite Perey",
+      "area": "Química e Física Nuclear",
+      "contribuicao": "Descobriu o frâncio em 1939, o último elemento natural a ser identificado — e o fez enquanto trabalhava como assistente técnica, cargo muito abaixo de sua competência real. Foi aluna de Marie Curie e tornou-se a primeira mulher eleita para a Academia de Ciências da França em 1962."
+    },
+    {
+      "data": "02-29",
+      "mes": 2,
+      "dia": 29,
+      "nome": "Ida Noddack",
+      "area": "Química e Física Nuclear",
+      "contribuicao": "Descobriu o rênio em 1925, um dos últimos elementos naturais identificados, e em 1934 foi a primeira a propor publicamente a ideia de fissão nuclear. Quando Hahn e Strassmann confirmaram a fissão em 1938, Ida estava certa havia quatro anos — mas ninguém voltou para creditar seu pioneirismo."
+    },
+    {
+      "data": "03-01",
+      "mes": 3,
+      "dia": 1,
+      "nome": "Ellen Swallow Richards",
+      "area": "Química e Ecologia Humana",
+      "contribuicao": "Foi a primeira mulher admitida no MIT e fundou o campo da ecologia humana, aplicando a química para melhorar a saúde pública em larga escala. Desenvolveu os primeiros padrões americanos de qualidade da água e do ar, e foi pioneira em testes de segurança alimentar em escala nacional."
+    },
+    {
+      "data": "03-02",
+      "mes": 3,
+      "dia": 2,
+      "nome": "Patricia Bath",
+      "area": "Oftalmologia",
+      "contribuicao": "Inventou o Laserphaco Probe, um dispositivo cirúrgico que usa laser para remover cataratas com muito mais precisão e segurança do que os métodos anteriores. Foi a primeira afro-americana a receber uma patente médica nos EUA e restaurou a visão de pessoas que estavam cegas há décadas."
+    },
+    {
+      "data": "03-03",
+      "mes": 3,
+      "dia": 3,
+      "nome": "Florence Nightingale",
+      "area": "Estatística e Saúde Pública",
+      "contribuicao": "Usou estatísticas e gráficos inovadores para provar que a maioria das mortes na Guerra da Crimeia era causada por condições sanitárias precárias, não por ferimentos de batalha. Fundou a enfermagem científica moderna e é considerada criadora da visualização de dados aplicada à saúde pública."
+    },
+    {
+      "data": "03-04",
+      "mes": 3,
+      "dia": 4,
+      "nome": "Hertha Marks Ayrton",
+      "area": "Física e Engenharia Elétrica",
+      "contribuicao": "Pesquisou o arco elétrico e descobriu os mecanismos que formam as ondas de areia em praias, publicando estudos rigorosos reconhecidos pela Royal Society. Inventou o ventilador Ayrton usado para dispersar gás venenoso nas trincheiras da Primeira Guerra Mundial, salvando vidas de soldados."
+    },
+    {
+      "data": "03-05",
+      "mes": 3,
+      "dia": 5,
+      "nome": "Esther Duflo",
+      "area": "Economia e Ciências do Desenvolvimento",
+      "contribuicao": "Desenvolveu métodos experimentais controlados para medir com precisão o que realmente funciona no combate à pobreza em países em desenvolvimento. Ganhou o Nobel de Economia em 2019, tornando-se a segunda mulher e a pessoa mais jovem a receber esse prêmio."
+    },
+    {
+      "data": "03-06",
+      "mes": 3,
+      "dia": 6,
+      "nome": "Maria Goeppert Mayer",
+      "area": "Física Nuclear",
+      "contribuicao": "Desenvolveu o modelo de camadas do núcleo atômico, explicando por que certos núcleos são mais estáveis do que outros — os chamados números mágicos da física nuclear. Ganhou o Nobel de Física em 1963, sendo a segunda mulher na história a recebê-lo, 60 anos após Marie Curie."
+    },
+    {
+      "data": "03-07",
+      "mes": 3,
+      "dia": 7,
+      "nome": "Caroline Herschel",
+      "area": "Astronomia",
+      "contribuicao": "Foi a primeira mulher a descobrir um cometa, encontrando oito no total, e a primeira a receber um salário por trabalho científico na Grã-Bretanha. Produziu catálogos estelares que foram referência por um século e recebeu a Medalha de Ouro da Royal Astronomical Society em 1828."
+    },
+    {
+      "data": "03-08",
+      "mes": 3,
+      "dia": 8,
+      "nome": "Marie Curie",
+      "area": "Física e Química",
+      "contribuicao": "Única pessoa na história a ganhar o Nobel em duas ciências diferentes — Física em 1903 e Química em 1911 — pela descoberta do polônio e do rádio e pelas pesquisas sobre radioatividade. Mulher pioneira em uma época que excluía mulheres da ciência, abriu laboratórios, escolas e fronteiras para gerações de cientistas."
+    },
+    {
+      "data": "03-09",
+      "mes": 3,
+      "dia": 9,
+      "nome": "Jennifer Doudna",
+      "area": "Bioquímica",
+      "contribuicao": "Co-desenvolveu a tecnologia CRISPR-Cas9 de edição genética, uma ferramenta que permite cortar e colar sequências de DNA com precisão sem precedentes. Ganhou o Nobel de Química em 2020 junto com Emmanuelle Charpentier — a primeira vez que duas mulheres dividiram esse prêmio sem um homem."
+    },
+    {
+      "data": "03-10",
+      "mes": 3,
+      "dia": 10,
+      "nome": "Emmanuelle Charpentier",
+      "area": "Microbiologia",
+      "contribuicao": "Co-desenvolveu o sistema CRISPR-Cas9 ao desvendar como as bactérias usam esse mecanismo imunológico para cortar DNA viral com precisão cirúrgica. Microbiologista francesa, seu trabalho conjunto com Jennifer Doudna é considerado um dos maiores avanços da biologia no século XXI."
+    },
+    {
+      "data": "03-11",
+      "mes": 3,
+      "dia": 11,
+      "nome": "Inge Lehmann",
+      "area": "Sismologia",
+      "contribuicao": "Descobriu em 1936 que a Terra possui um núcleo interno sólido dentro do núcleo externo líquido, ao analisar padrões inesperados de ondas sísmicas em apenas duas páginas de artigo. Sua teoria, publicada em formato compacto, levou décadas para ser confirmada tecnicamente — mas estava completamente certa."
+    },
+    {
+      "data": "03-12",
+      "mes": 3,
+      "dia": 12,
+      "nome": "Stephanie Kwolek",
+      "area": "Química de Polímeros",
+      "contribuicao": "Inventou o Kevlar em 1965, um material com resistência à tração cinco vezes maior que o aço pelo mesmo peso, usado em coletes à prova de balas e capacetes militares. Sua descoberta, feita quase por acidente ao testar um polímero líquido cristalino que quase foi descartado, já salvou inúmeras vidas."
+    },
+    {
+      "data": "03-13",
+      "mes": 3,
+      "dia": 13,
+      "nome": "Irene Joliot-Curie",
+      "area": "Física Nuclear",
+      "contribuicao": "Filha de Marie Curie, descobriu com seu marido Frédéric Joliot que elementos químicos estáveis podem ser tornados radioativos artificialmente — fundando o campo da radioatividade artificial. Ganhou o Nobel de Química em 1935 e foi a segunda mulher, depois de sua mãe, a ocupar um cargo ministerial na França."
+    },
+    {
+      "data": "03-14",
+      "mes": 3,
+      "dia": 14,
+      "nome": "Sophie Germain",
+      "area": "Matemática e Física",
+      "contribuicao": "Trabalhou secretamente usando o pseudônimo masculino Monsieur LeBlanc para corresponder-se com Gauss, que ficou admirado ao descobrir ser uma mulher. Provou casos importantes do Último Teorema de Fermat e desenvolveu a teoria matemática das superfícies elásticas vibrantes, ainda usada em engenharia estrutural."
+    },
+    {
+      "data": "03-15",
+      "mes": 3,
+      "dia": 15,
+      "nome": "Carolyn Shoemaker",
+      "area": "Astronomia",
+      "contribuicao": "Co-descobriu o cometa Shoemaker-Levy 9, que colidiu espetacularmente com Júpiter em 1994 em um evento observado por toda a humanidade. É a mais prolífica descobridora de cometas da história, com mais de 800 asteroides e 32 cometas identificados usando técnicas fotográficas convencionais."
+    },
+    {
+      "data": "03-16",
+      "mes": 3,
+      "dia": 16,
+      "nome": "Jeanne Villepreux-Power",
+      "area": "Biologia Marinha",
+      "contribuicao": "Inventou o aquário de vidro no século XIX para observar polvos e outros animais marinhos em cativeiro, sendo pioneira da zoologia experimental marinha. Publicou observações sobre o polvo argonauta que impressionaram Darwin e estabeleceu uma metodologia científica para o estudo de animais marinhos vivos."
+    },
+    {
+      "data": "03-17",
+      "mes": 3,
+      "dia": 17,
+      "nome": "Nalini Joshi",
+      "area": "Matemática",
+      "contribuicao": "Matemática australiana de origem birmanesa, é uma das maiores especialistas mundiais em sistemas dinâmicos e equações de Painlevé, com aplicações em física matemática e teoria da integrabilidade. Foi a primeira mulher a ocupar uma cátedra de matemática pura na Universidade de Sydney e tornou-se um símbolo da luta pela diversidade na matemática internacional."
+    },
+    {
+      "data": "03-18",
+      "mes": 3,
+      "dia": 18,
+      "nome": "Miriam Rothschild",
+      "area": "Entomologia",
+      "contribuicao": "Especialista em pulgas e parasitas, descobriu que pulgas usam uma proteína elástica chamada resilina para armazenar e liberar energia em saltos de altíssima aceleração. Publicou mais de 350 artigos científicos sem ter um diploma universitário formal — apenas curiosidade imensa e rigor científico exemplar."
+    },
+    {
+      "data": "03-19",
+      "mes": 3,
+      "dia": 19,
+      "nome": "Joan Clarke",
+      "area": "Criptografia e Matemática",
+      "contribuicao": "Trabalhou em Bletchley Park durante a Segunda Guerra Mundial e foi uma das principais mentes por trás da decifração do código Enigma dos nazistas. Apesar de seu talento excepcional, recebia salário menor que os colegas homens de cargo equivalente — sua história foi mostrada no filme O Jogo da Imitação."
+    },
+    {
+      "data": "03-20",
+      "mes": 3,
+      "dia": 20,
+      "nome": "Ingrid Daubechies",
+      "area": "Matemática",
+      "contribuicao": "Desenvolveu as wavelets de Daubechies, ferramentas matemáticas para compressão e análise de sinais usadas no padrão JPEG 2000, nos arquivos de impressão digital do FBI e em exames de ressonância magnética. Foi a primeira mulher a presidir a União Matemática Internacional, de 2011 a 2014."
+    },
+    {
+      "data": "03-21",
+      "mes": 3,
+      "dia": 21,
+      "nome": "Marina Ratner",
+      "area": "Matemática",
+      "contribuicao": "Provou os teoremas de Ratner sobre o comportamento ergódico de fluxos em espaços homogêneos, resolvendo problemas abertos por décadas em teoria dos números. Seus resultados profundos conectaram teoria dinâmica, grupos de Lie e geometria de maneiras que ninguém havia imaginado possível."
+    },
+    {
+      "data": "03-22",
+      "mes": 3,
+      "dia": 22,
+      "nome": "Lene Vestergaard Hau",
+      "area": "Física",
+      "contribuicao": "Conseguiu desacelerar a velocidade da luz de 300 mil km/s para apenas 17 km/h usando um condensado de Bose-Einstein super-resfriado, e depois parou a luz completamente. Sua pesquisa em óptica quântica abriu novas fronteiras para comunicação e computação quântica."
+    },
+    {
+      "data": "03-23",
+      "mes": 3,
+      "dia": 23,
+      "nome": "Sarah Frances Whiting",
+      "area": "Física e Astronomia",
+      "contribuicao": "Fundou o departamento de física e o primeiro laboratório de física para mulheres nos Estados Unidos, no Wellesley College, em 1876. Formou astrônomos de ponta, incluindo Annie Jump Cannon, e introduziu espectroscopia e raios-X no currículo antes da maioria das universidades americanas."
+    },
+    {
+      "data": "03-24",
+      "mes": 3,
+      "dia": 24,
+      "nome": "Philippa Fawcett",
+      "area": "Matemática",
+      "contribuicao": "Em 1890, obteve a nota mais alta nos exames matemáticos de Cambridge, superando todos os candidatos homens — mas não recebeu o título porque Cambridge não conferia diplomas a mulheres. Sua conquista foi celebrada como um triunfo moral e simbólico para o movimento de acesso das mulheres à educação superior."
+    },
+    {
+      "data": "03-25",
+      "mes": 3,
+      "dia": 25,
+      "nome": "Florence Bascom",
+      "area": "Geologia",
+      "contribuicao": "Foi a primeira mulher a obter um PhD em geologia nos Estados Unidos, pela Johns Hopkins em 1893, e a primeira a trabalhar no U.S. Geological Survey. Formou a primeira geração de geólogas americanas e mapeou extensas regiões do leste dos Estados Unidos com rigor técnico exemplar."
+    },
+    {
+      "data": "03-26",
+      "mes": 3,
+      "dia": 26,
+      "nome": "Olga Ladyzhenskaya",
+      "area": "Matemática",
+      "contribuicao": "Provou teoremas fundamentais sobre as equações de Navier-Stokes — que descrevem o movimento de fluidos — e sobre equações elípticas e parabólicas. Sobreviveu ao Gulag soviético e tornou-se uma das maiores matemáticas do século XX mesmo sob o regime stalinista."
+    },
+    {
+      "data": "03-27",
+      "mes": 3,
+      "dia": 27,
+      "nome": "Mary Cartwright",
+      "area": "Análise Matemática",
+      "contribuicao": "Ao analisar equações de rádios durante a Segunda Guerra Mundial, encontrou comportamentos oscilantes aperiódicos que só décadas depois seriam reconhecidos como caos determinístico. Foi precursora da teoria do caos muito antes de o campo ter esse nome e presidiu a London Mathematical Society."
+    },
+    {
+      "data": "03-28",
+      "mes": 3,
+      "dia": 28,
+      "nome": "Anna Freud",
+      "area": "Psicanálise Infantil",
+      "contribuicao": "Filha de Sigmund Freud, desenvolveu a psicanálise infantil e a teoria dos mecanismos de defesa do ego, tornando-se uma das fundadoras da psicologia do desenvolvimento. Criou técnicas terapêuticas específicas para crianças e fundou clínicas de saúde mental infantil na Grã-Bretanha após fugir do nazismo."
+    },
+    {
+      "data": "03-29",
+      "mes": 3,
+      "dia": 29,
+      "nome": "Cecilia Grierson",
+      "area": "Medicina",
+      "contribuicao": "Foi a primeira médica formada na Argentina, em 1889, e enfrentou décadas de resistência institucional para exercer a profissão em igualdade com os homens. Fundou a Escola de Enfermeiras e o Conselho Nacional de Higiene da Argentina, reformando o sistema de saúde pública com visão científica e social."
+    },
+    {
+      "data": "03-30",
+      "mes": 3,
+      "dia": 30,
+      "nome": "Hypatia de Alexandria",
+      "area": "Matemática e Filosofia",
+      "contribuicao": "Filósofa e matemática do século IV, foi a primeira mulher de que temos registros detalhados lecionando ciências, astronomia e matemática no mundo antigo. Assassinada por uma multidão em 415 d.C., tornou-se símbolo eterno da liberdade intelectual e do custo pago por quem ousa pensar."
+    },
+    {
+      "data": "03-31",
+      "mes": 3,
+      "dia": 31,
+      "nome": "Mary Putnam Jacobi",
+      "area": "Medicina e Neurologia",
+      "contribuicao": "Primeira mulher admitida na École de Médecine de Paris e a primeira a publicar pesquisa no Boston Medical Journal, refutando com dados fisiológicos a teoria de que a menstruação incapacitava mulheres para o trabalho intelectual. Sua tese destruiu uma mentira científica que era usada para excluir mulheres das universidades."
+    },
+    {
+      "data": "04-01",
+      "mes": 4,
+      "dia": 1,
+      "nome": "Maria Merian",
+      "area": "Entomologia e Botânica",
+      "contribuicao": "No século XVII, documentou com precisão científica o ciclo de vida completo de insetos e viajou ao Suriname aos 52 anos para estudar a fauna tropical in loco. Suas ilustrações detalhadas de metamorfoses revolucionaram a entomologia e estão entre as mais belas e precisas da história da ciência."
+    },
+    {
+      "data": "04-02",
+      "mes": 4,
+      "dia": 2,
+      "nome": "Tapputi",
+      "area": "Química",
+      "contribuicao": "Considerada a primeira química da história, foi uma perfumista babilônica do século XII a.C. que descreveu processos de destilação e extração de aromas em tabletes de argila cuneiforme. Seu nome e métodos foram registrados como referência técnica — evidência de que mulheres praticavam ciência há mais de 3 mil anos."
+    },
+    {
+      "data": "04-03",
+      "mes": 4,
+      "dia": 3,
+      "nome": "Euphemia Lofton Haynes",
+      "area": "Matemática",
+      "contribuicao": "Foi a primeira mulher afro-americana a obter um PhD em matemática nos Estados Unidos, em 1943, pela Catholic University of America. Dedicou sua carreira ao ensino de matemática em Washington D.C. e à luta pela integração racial nas escolas públicas da capital americana."
+    },
+    {
+      "data": "04-04",
+      "mes": 4,
+      "dia": 4,
+      "nome": "Aprille Ericsson",
+      "area": "Engenharia Aeroespacial",
+      "contribuicao": "Foi a primeira afro-americana a receber um PhD em engenharia aeroespacial pelo NASA Goddard Space Flight Center e a primeira mulher a receber esse título nessa instituição. Trabalhou em missões para o sistema solar e tornou-se mentora de jovens negras interessadas em carreiras científicas e de engenharia."
+    },
+    {
+      "data": "04-05",
+      "mes": 4,
+      "dia": 5,
+      "nome": "Katie Bouman",
+      "area": "Ciência da Computação e Astrofísica",
+      "contribuicao": "Liderou o desenvolvimento do algoritmo de imageamento que possibilitou a captura da primeira fotografia de um buraco negro em 2019, tornando visível o invisível. Tinha apenas 29 anos quando o resultado histórico foi publicado e se tornou símbolo do poder da computação aplicada à astrofísica observacional."
+    },
+    {
+      "data": "04-06",
+      "mes": 4,
+      "dia": 6,
+      "nome": "Katharine Johnson",
+      "area": "Matemática",
+      "contribuicao": "Calculou manualmente as trajetórias orbitais das primeiras missões espaciais americanas, incluindo a histórica Apollo 11 que pousou na Lua. O astronauta John Glenn se recusou a embarcar até que ela verificasse pessoalmente os cálculos dos computadores — tal era a confiança absoluta em sua precisão matemática."
+    },
+    {
+      "data": "04-07",
+      "mes": 4,
+      "dia": 7,
+      "nome": "Dorothy Vaughan",
+      "area": "Matemática e Computação",
+      "contribuicao": "Foi a primeira supervisora afro-americana da NACA — antecessora da NASA — e uma das primeiras pessoas da agência a dominar a programação em Fortran. Ensinou sua equipe inteira a programar quando os computadores chegaram, garantindo que nenhuma delas perdesse o emprego para as máquinas."
+    },
+    {
+      "data": "04-08",
+      "mes": 4,
+      "dia": 8,
+      "nome": "Mary Jackson",
+      "area": "Engenharia Aeroespacial",
+      "contribuicao": "Foi a primeira engenheira negra da NASA, conquistando o cargo após lutar na justiça pelo direito de fazer cursos noturnos em uma escola segregada. Depois de décadas como engenheira, dedicou-se a promover mulheres e minorias a posições de liderança técnica dentro da agência."
+    },
+    {
+      "data": "04-09",
+      "mes": 4,
+      "dia": 9,
+      "nome": "Margaret Burbidge",
+      "area": "Astrofísica",
+      "contribuicao": "Coautora do seminal artigo B²FH (1957), que explicou como os elementos químicos são formados dentro das estrelas por nucleossíntese — um dos papers mais importantes da astrofísica do século XX. Recusou o prêmio Annie J. Cannon da Sociedade Astronômica Americana em protesto contra a discriminação de gênero na ciência, e mais tarde tornou-se a primeira mulher presidente da associação."
+    },
+    {
+      "data": "04-10",
+      "mes": 4,
+      "dia": 10,
+      "nome": "Heidi Hammel",
+      "area": "Astronomia Planetária",
+      "contribuicao": "Especializou-se em planetas gigantes e foi a principal astrônoma a observar e documentar o impacto catastrófico do cometa Shoemaker-Levy 9 em Júpiter em 1994. É uma das mais importantes divulgadoras da ciência planetária e participou das missões de observação com o Telescópio James Webb."
+    },
+    {
+      "data": "04-11",
+      "mes": 4,
+      "dia": 11,
+      "nome": "Mildred Cohn",
+      "area": "Bioquímica",
+      "contribuicao": "Pioneira no uso de ressonância magnética nuclear para estudar reações bioquímicas, especialmente os mecanismos enzimáticos envolvendo fosfatos e ATP. Seus métodos abriram uma janela inédita para observar o funcionamento interno das células em tempo real e foram base para o desenvolvimento do MRI médico."
+    },
+    {
+      "data": "04-12",
+      "mes": 4,
+      "dia": 12,
+      "nome": "Asima Chatterjee",
+      "area": "Química de Produtos Naturais",
+      "contribuicao": "Foi a primeira mulher a receber um Doutorado em Ciência por uma universidade indiana, em 1944, e passou a vida pesquisando a química de plantas medicinais tradicionais. Desenvolveu medicamentos antiepiléticos e antimaláricos a partir de recursos naturais, criando a base da farmacologia de produtos naturais na Índia."
+    },
+    {
+      "data": "04-13",
+      "mes": 4,
+      "dia": 13,
+      "nome": "Eugenie Clark",
+      "area": "Ictiologia",
+      "contribuicao": "Apelidada de Senhora dos Tubarões, passou décadas estudando o comportamento desses animais e provou que eram muito mais inteligentes e menos agressivos do que se acreditava. Mergulhou com tubarões brancos sem gaiola protetora e foi responsável por uma revisão completa da imagem que a ciência tinha desses predadores."
+    },
+    {
+      "data": "04-14",
+      "mes": 4,
+      "dia": 14,
+      "nome": "Roseli Ocampo-Friedmann",
+      "area": "Astrobiologia e Microbiologia",
+      "contribuicao": "Descobriu cianobactérias e algas fotossintéticas vivendo dentro de rochas translúcidas na Antártida, em condições extremas de frio e radiação ultravioleta. Sua descoberta expandiu radicalmente o conceito de onde a vida pode existir e é referência central na busca por vida em outros planetas."
+    },
+    {
+      "data": "04-15",
+      "mes": 4,
+      "dia": 15,
+      "nome": "Ada Lovelace",
+      "area": "Matemática e Computação",
+      "contribuicao": "Considerada a primeira programadora da história, escreveu em 1843 o primeiro algoritmo destinado a ser processado por uma máquina — a Máquina Analítica de Charles Babbage. Filha do poeta Lord Byron, Ada previu que a máquina poderia compor música e produzir gráficos, antecipando o computador moderno em mais de um século."
+    },
+    {
+      "data": "04-16",
+      "mes": 4,
+      "dia": 16,
+      "nome": "Marie-Anne Lavoisier",
+      "area": "Química",
+      "contribuicao": "Colaborou ativamente com Antoine Lavoisier na revolução química do século XVIII, traduzindo textos em inglês, desenhando os experimentos e registrando os resultados com precisão científica. Após a guilhotina decapitar seu marido na Revolução Francesa, preservou e publicou os trabalhos, garantindo que as descobertas chegassem ao mundo."
+    },
+    {
+      "data": "04-17",
+      "mes": 4,
+      "dia": 17,
+      "nome": "Harriet Quimby",
+      "area": "Aviação",
+      "contribuicao": "Foi a primeira mulher a obter licença de piloto nos Estados Unidos, em 1911, e a primeira a cruzar o Canal da Mancha num avião, em 1912. Sua coragem em uma era em que aviões eram primitivos e perigosos abriu caminho para mulheres na aviação e nas ciências aeronáuticas."
+    },
+    {
+      "data": "04-18",
+      "mes": 4,
+      "dia": 18,
+      "nome": "Mamie Phipps Clark",
+      "area": "Psicologia",
+      "contribuicao": "Psicóloga afro-americana que realizou o famoso Experimento das Bonecas, demonstrando os danos psicológicos da segregação racial em crianças negras com metodologia científica rigorosa. Os resultados foram citados na decisão histórica da Suprema Corte americana no caso Brown versus Board of Education em 1954."
+    },
+    {
+      "data": "04-19",
+      "mes": 4,
+      "dia": 19,
+      "nome": "Vandana Shiva",
+      "area": "Física e Ecologia",
+      "contribuicao": "Física indiana que se tornou ecologista e ativista, documentando e combatendo a biopirataria de sementes tradicionais indianas por corporações internacionais. Fundou a Navdanya, rede de 5 mil comunidades que preservam sementes nativas, e lidera o debate global sobre soberania alimentar e biodiversidade."
+    },
+    {
+      "data": "04-20",
+      "mes": 4,
+      "dia": 20,
+      "nome": "May Sybil Leslie",
+      "area": "Química e Física Nuclear",
+      "contribuicao": "Foi uma das primeiras químicas a pesquisar elementos radioativos, trabalhando com tório e outros compostos no início do século XX quando as radiações eram pouco compreendidas. Publicou artigos importantes sobre radioatividade numa época em que poucas mulheres sequer entravam em laboratórios de pesquisa."
+    },
+    {
+      "data": "04-21",
+      "mes": 4,
+      "dia": 21,
+      "nome": "Hanna Neumann",
+      "area": "Matemática",
+      "contribuicao": "Matemática alemã radicada na Austrália, fez contribuições fundamentais à teoria dos grupos, incluindo a famosa Conjectura de Hanna Neumann, provada postumamente décadas após sua morte. Foi a primeira mulher a ocupar cargo de professora titular no Departamento de Matemática da Universidade Nacional da Austrália."
+    },
+    {
+      "data": "04-22",
+      "mes": 4,
+      "dia": 22,
+      "nome": "Francine Patterson",
+      "area": "Primatologia e Linguística",
+      "contribuicao": "Ensinou a linguagem de sinais americana para a gorila Koko a partir de 1972, documentando seu vocabulário de mais de mil sinais e capacidade de criar novas combinações. Sua pesquisa gerou debate profundo sobre a linguagem animal e os limites da comunicação simbólica entre espécies diferentes."
+    },
+    {
+      "data": "04-23",
+      "mes": 4,
+      "dia": 23,
+      "nome": "Sabine Hossenfelder",
+      "area": "Física Teórica",
+      "contribuicao": "Física alemã que questiona corajosamente paradigmas da física teórica moderna, como a supersimetria e o multiverso, argumentando que a ciência precisa de evidências antes de teorias elegantes. É amplamente conhecida como comunicadora científica que traduz física fundamental para o grande público com clareza e franqueza raras."
+    },
+    {
+      "data": "04-24",
+      "mes": 4,
+      "dia": 24,
+      "nome": "Bibha Chowdhuri",
+      "area": "Física de Partículas",
+      "contribuicao": "Física indiana que foi pioneira na pesquisa de raios cósmicos na Europa nos anos 1940, trabalhando com emulsões nucleares na mesma técnica que levaria outros a ganharem o Nobel. Superou barreiras imensas de gênero, raça e origem geográfica para fazer física de ponta num ambiente completamente fechado às mulheres."
+    },
+    {
+      "data": "04-25",
+      "mes": 4,
+      "dia": 25,
+      "nome": "Mary Agnes Chase",
+      "area": "Botânica e Ativismo",
+      "contribuicao": "Tornou-se a principal especialista em gramíneas dos Estados Unidos, publicando obras de referência sobre essa família vegetal que cobre vastas extensões do planeta. Foi presa por defender o sufrágio feminino enquanto ainda estava ativa como cientista — e continuou pesquisando gramíneas durante a prisão."
+    },
+    {
+      "data": "04-26",
+      "mes": 4,
+      "dia": 26,
+      "nome": "Marjory Stoneman Douglas",
+      "area": "Ecologia e Conservação",
+      "contribuicao": "Escreveu The Everglades: River of Grass em 1947, transformando a percepção pública de um pantanal tido como inútil num ecossistema único e essencial a ser preservado. Viveu até os 108 anos defendendo os Everglades e tornou-se o maior símbolo da luta ambiental no sul dos Estados Unidos."
+    },
+    {
+      "data": "04-27",
+      "mes": 4,
+      "dia": 27,
+      "nome": "Helen Quinn",
+      "area": "Física Teórica",
+      "contribuicao": "Propôs o mecanismo Peccei-Quinn para resolver o problema CP-forte da física de partículas, predizendo a existência de uma partícula chamada áxion. É também defensora apaixonada da melhoria no ensino de ciências e liderou comitês que reformaram currículos científicos nas escolas americanas."
+    },
+    {
+      "data": "04-28",
+      "mes": 4,
+      "dia": 28,
+      "nome": "Leona Woods Marshall Libby",
+      "area": "Física Nuclear",
+      "contribuicao": "Foi a única mulher presente quando o Projeto Manhattan produziu a primeira reação nuclear em cadeia controlada em Chicago, em dezembro de 1942. Construiu os detectores de nêutrons do reator Chicago Pile-1 e, aos 23 anos, era a física mais jovem e a única mulher do projeto que mudou a história do século XX."
+    },
+    {
+      "data": "04-29",
+      "mes": 4,
+      "dia": 29,
+      "nome": "Anne McLaren",
+      "area": "Embriologia",
+      "contribuicao": "Produziu os primeiros mamíferos nascidos de embriões cultivados em laboratório e depois implantados em fêmeas substitutas, abrindo o caminho para a fertilização in vitro. Sua pesquisa pioneira nos anos 1950 transformou a reprodução assistida e o entendimento do desenvolvimento embrionário precoce."
+    },
+    {
+      "data": "04-30",
+      "mes": 4,
+      "dia": 30,
+      "nome": "Janet Rowley",
+      "area": "Oncologia Genética",
+      "contribuicao": "Descobriu a primeira translocação cromossômica causadora de câncer humano — a translocação da leucemia mieloide crônica — inaugurando a oncologia molecular. Sua descoberta levou décadas depois ao Gleevec, um medicamento que transformou leucemia de doença fatal em doença controlável."
+    },
+    {
+      "data": "05-01",
+      "mes": 5,
+      "dia": 1,
+      "nome": "Marie Tharp",
+      "area": "Geologia e Cartografia",
+      "contribuicao": "Mapeou o assoalho do oceano Atlântico e descobriu a cadeia meso-oceânica, evidência visual e decisiva da teoria da deriva continental. Numa época em que mulheres não podiam embarcar nos navios de pesquisa, ela trabalhou com os dados coletados pelos colegas e fez a descoberta mais importante da geologia do século XX."
+    },
+    {
+      "data": "05-02",
+      "mes": 5,
+      "dia": 2,
+      "nome": "Patricia Goldman-Rakic",
+      "area": "Neurociência",
+      "contribuicao": "Mapeou o papel do córtex pré-frontal na memória de trabalho — a capacidade de manter informações na mente por alguns segundos enquanto as usamos para raciocinar. Suas descobertas sobre os circuitos neurais do pensamento tiveram aplicações diretas ao estudo e tratamento da esquizofrenia e da doença de Alzheimer."
+    },
+    {
+      "data": "05-03",
+      "mes": 5,
+      "dia": 3,
+      "nome": "Katharine Dexter McCormick",
+      "area": "Biologia e Filantropia Científica",
+      "contribuicao": "Bióloga do MIT que financiou pessoalmente, com sua fortuna, o desenvolvimento da pílula anticoncepcional nos anos 1950 quando nenhuma instituição queria patrocinar a pesquisa. Sem seu investimento direto e ousado, a pílula provavelmente teria demorado décadas a mais para chegar ao mercado e mudar a vida das mulheres."
+    },
+    {
+      "data": "05-04",
+      "mes": 5,
+      "dia": 4,
+      "nome": "Nagwa Abdel Meguid",
+      "area": "Medicina",
+      "contribuicao": "Geneticista egípcia pioneira no estudo de doenças genéticas e distúrbios do neurodesenvolvimento no mundo árabe, fundou o primeiro laboratório de citogenética do Egito e contribuiu decisivamente para o diagnóstico e pesquisa de condições como autismo na região. Seu trabalho ajudou a estabelecer a genética médica como disciplina reconhecida no Oriente Médio e Norte da África."
+    },
+    {
+      "data": "05-05",
+      "mes": 5,
+      "dia": 5,
+      "nome": "Lillian Gilbreth",
+      "area": "Engenharia Industrial e Psicologia",
+      "contribuicao": "Aplicou princípios científicos ao design do ambiente doméstico, redesenhando cozinhas, utensílios e rotinas para maior eficiência e menor fadiga do trabalhador. Mãe de doze filhos e doutora em psicologia, foi a primeira a combinar engenharia de tempos e movimentos com psicologia humana, fundando a ergonomia moderna."
+    },
+    {
+      "data": "05-06",
+      "mes": 5,
+      "dia": 6,
+      "nome": "Nan Laird",
+      "area": "Biostatística",
+      "contribuicao": "Desenvolveu métodos estatísticos avançados para análise de dados longitudinais e genéticos que se tornaram padrão em estudos epidemiológicos e ensaios clínicos. Suas contribuições são invisíveis ao grande público mas estão dentro de praticamente toda pesquisa médica moderna que analisa dados ao longo do tempo."
+    },
+    {
+      "data": "05-07",
+      "mes": 5,
+      "dia": 7,
+      "nome": "Cynthia Kenyon",
+      "area": "Biologia Molecular do Envelhecimento",
+      "contribuicao": "Descobriu que a mutação de um único gene no verme C. elegans pode dobrar sua expectativa de vida, inaugurando a era genética da pesquisa sobre envelhecimento. Suas descobertas levaram à fundação de empresas de biotecnologia voltadas à longevidade humana e à identificação de alvos terapêuticos para doenças do envelhecimento."
+    },
+    {
+      "data": "05-08",
+      "mes": 5,
+      "dia": 8,
+      "nome": "Maud Leonora Menten",
+      "area": "Bioquímica",
+      "contribuicao": "Co-desenvolveu a equação de Michaelis-Menten, que descreve matematicamente a velocidade das reações enzimáticas e é usada diariamente em farmacologia e bioquímica clínica. Cientista excepcional que falava seis idiomas, pintava, tocava clarinete e era pesquisadora de primeira linha em medicina interna."
+    },
+    {
+      "data": "05-09",
+      "mes": 5,
+      "dia": 9,
+      "nome": "Alice Catherine Evans",
+      "area": "Microbiologia",
+      "contribuicao": "Descobriu que a brucelose era transmitida pelo leite de vaca não pasteurizado, numa campanha solitária que durou mais de uma década contra os interesses da indústria leiteira. Sua persistência levou à pasteurização obrigatória do leite nos Estados Unidos e salvou inúmeras pessoas da febre de Malta."
+    },
+    {
+      "data": "05-10",
+      "mes": 5,
+      "dia": 10,
+      "nome": "Antonia Maury",
+      "area": "Astronomia Espectral",
+      "contribuicao": "Desenvolveu um sistema de classificação espectral estelar mais refinado que o de Fleming, identificando características que revelavam a existência de estrelas binárias espectroscópicas. Seu sistema foi inicialmente rejeitado pelo diretor do observatório mas foi reconhecido por Ejnar Hertzsprung, cujo diagrama HR deve muito ao seu trabalho pioneiro."
+    },
+    {
+      "data": "05-11",
+      "mes": 5,
+      "dia": 11,
+      "nome": "Ynes Mexia",
+      "area": "Botânica",
+      "contribuicao": "Começou a coletar plantas somente aos 51 anos e, em apenas 13 anos de carreira, coletou mais de 145 mil espécimes botânicos no México, América Central e América do Sul. Descobriu e descreveu centenas de novas espécies e um novo gênero inteiro, Mexianthus, batizado em sua homenagem."
+    },
+    {
+      "data": "05-12",
+      "mes": 5,
+      "dia": 12,
+      "nome": "Ann Tsukamoto",
+      "area": "Biologia Celular",
+      "contribuicao": "Co-inventou um método para isolar células-tronco do sangue humano, identificando e separando as células que dão origem a todo o sistema sanguíneo. Esse avanço foi crucial para o transplante de medula óssea em pacientes com câncer e doenças do sangue, melhorando drasticamente as taxas de sucesso."
+    },
+    {
+      "data": "05-13",
+      "mes": 5,
+      "dia": 13,
+      "nome": "Karin Mölling",
+      "area": "Virologia",
+      "contribuicao": "Virologista alemã de renome internacional, realizou pesquisas pioneiras sobre retroviroses e contribuiu para a compreensão do HIV e dos oncovírus em décadas cruciais da epidemia de AIDS. Autora de livros científicos amplamente lidos, tornou-se também uma voz pública essencial na comunicação da ciência para o grande público."
+    },
+    {
+      "data": "05-14",
+      "mes": 5,
+      "dia": 14,
+      "nome": "Rachel Zimmerman",
+      "area": "Computação Assistiva",
+      "contribuicao": "Inventou, quando tinha apenas 12 anos, um software que traduz a linguagem Bliss em texto impresso para ajudar pessoas com paralisia cerebral e deficiências motoras a se comunicar. Sua invenção abriu portas para a comunicação aumentativa e alternativa usada por pessoas com deficiência no mundo inteiro."
+    },
+    {
+      "data": "05-15",
+      "mes": 5,
+      "dia": 15,
+      "nome": "Gabrielle-Emilie du Chatelet",
+      "area": "Física e Matemática",
+      "contribuicao": "Filósofa natural iluminista que defendeu o conceito de energia cinética como proporcional ao quadrado da velocidade, corrigindo e expandindo a física de Newton. Traduziu os Principia Mathematica de Newton para o francês, com extensos comentários próprios, numa obra que permaneceu como referência por 200 anos."
+    },
+    {
+      "data": "05-16",
+      "mes": 5,
+      "dia": 16,
+      "nome": "Linda Buck",
+      "area": "Neurociência Sensorial",
+      "contribuicao": "Descobriu como o sistema olfativo funciona, identificando centenas de receptores de odor e mapeando o circuito neural que transforma moléculas no ar em percepção de aromas. Ganhou o Nobel de Fisiologia em 2004 e revelou por que temos a capacidade de distinguir mais de dez mil cheiros diferentes."
+    },
+    {
+      "data": "05-17",
+      "mes": 5,
+      "dia": 17,
+      "nome": "Elizabeth Stern",
+      "area": "Patologia",
+      "contribuicao": "Foi a primeira cientista a estabelecer uma ligação direta entre um vírus — o papilomavírus — e um câncer específico, o câncer cervical, nos anos 1960 e 70. Sua descoberta pioneira foi precursora da virologia tumoral moderna e levou décadas depois ao desenvolvimento da vacina contra o HPV."
+    },
+    {
+      "data": "05-18",
+      "mes": 5,
+      "dia": 18,
+      "nome": "Florence Sabin",
+      "area": "Medicina e Anatomia",
+      "contribuicao": "Foi a primeira mulher a se tornar membro permanente do Rockefeller Institute e a primeira a presidir a American Association of Anatomists. Pesquisou o desenvolvimento do sistema linfático, a tuberculose e, como reformadora de saúde pública no Colorado, reduziu dramaticamente as taxas de doenças infecciosas no estado."
+    },
+    {
+      "data": "05-19",
+      "mes": 5,
+      "dia": 19,
+      "nome": "Trotula de Ruggiero",
+      "area": "Medicina Feminina",
+      "contribuicao": "Médica italiana do século XI, autora de tratados sobre obstetrícia, ginecologia e cosmetologia que foram usados como referência em toda a Europa medieval por quase quatro séculos. Praticou e ensinou medicina em Salerno numa época em que o acesso das mulheres ao saber era brutalmente restrito pela sociedade."
+    },
+    {
+      "data": "05-20",
+      "mes": 5,
+      "dia": 20,
+      "nome": "Margaret Pittman",
+      "area": "Microbiologia e Imunologia",
+      "contribuicao": "Foi a primeira mulher a chefiar permanentemente um laboratório no National Institutes of Health dos EUA e padronizou a vacina contra a coqueluche, tornando-a muito mais segura. Seu trabalho rigoroso sobre meningite e coqueluche estabeleceu padrões de controle de qualidade de vacinas usados até hoje."
+    },
+    {
+      "data": "05-21",
+      "mes": 5,
+      "dia": 21,
+      "nome": "Patricia Cowings",
+      "area": "Medicina Aeroespacial",
+      "contribuicao": "Pesquisadora da NASA que desenvolveu técnicas de biofeedback para treinar astronautas a controlar o enjoo espacial usando apenas sua própria resposta fisiológica. Foi a primeira americana a receber treinamento para astronauta e foi pioneira na medicina adaptativa para o ambiente de microgravidade."
+    },
+    {
+      "data": "05-22",
+      "mes": 5,
+      "dia": 22,
+      "nome": "Fabiola Gianotti",
+      "area": "Física de Partículas",
+      "contribuicao": "Liderou o experimento ATLAS do CERN, um dos dois detectores que descobriu o bóson de Higgs em 2012 — um dos momentos mais celebrados da física moderna. Tornou-se diretora-geral do CERN em 2016, primeira mulher no cargo, e comanda o maior laboratório de física de partículas do mundo."
+    },
+    {
+      "data": "05-23",
+      "mes": 5,
+      "dia": 23,
+      "nome": "Charlotte Friend",
+      "area": "Virologia e Oncologia",
+      "contribuicao": "Descobriu que vírus podem causar leucemia em camundongos, abrindo o campo da virologia tumoral e a ideia de que alguns cânceres têm origem viral. Sua pesquisa pioneira foi inicialmente recebida com ceticismo mas abriu caminho para a virologia oncológica moderna e para as vacinas contra vírus cancerígenos."
+    },
+    {
+      "data": "05-24",
+      "mes": 5,
+      "dia": 24,
+      "nome": "Sara Josephine Baker",
+      "area": "Pediatria e Saúde Pública",
+      "contribuicao": "Reduziu a mortalidade infantil em Nova York para o índice mais baixo do mundo nos anos 1910, criando programas de educação em saúde para mães imigrantes pobres. Provou que saúde pública funciona com comunidade e mudança de comportamento, não apenas com medicamentos caros e inacessíveis."
+    },
+    {
+      "data": "05-25",
+      "mes": 5,
+      "dia": 25,
+      "nome": "Elizabeth Fulhame",
+      "area": "Química",
+      "contribuicao": "Descreveu o processo de catálise no final do século XVIII, antes mesmo de o conceito ter esse nome, ao observar que certas substâncias aceleravam reações sem serem consumidas. Sua obra An Essay on Combustion de 1794 foi ignorada por décadas, mas é hoje reconhecida como precursora de toda a química catalítica moderna."
+    },
+    {
+      "data": "05-26",
+      "mes": 5,
+      "dia": 26,
+      "nome": "Louise Joy Brown",
+      "area": "Medicina e Embriologia",
+      "contribuicao": "Lembramos de Lesley Brown, mãe do primeiro bebê de fertilização in vitro da história, que aceitou participar do programa experimental de Robert Edwards em 1977. Sem sua coragem e confiança na ciência, o nascimento de Louise em 1978 não teria sido possível — um parto que mudou a medicina reprodutiva para sempre."
+    },
+    {
+      "data": "05-27",
+      "mes": 5,
+      "dia": 27,
+      "nome": "Dorothea Erxleben",
+      "area": "Medicina",
+      "contribuicao": "Foi a primeira médica a obter um diploma universitário na Europa, pela Universidade de Halle em 1754, com apoio especial do rei prussiano Friedrich II. Escreveu um tratado filosófico sobre o direito das mulheres à educação superior antes mesmo de se tornar médica."
+    },
+    {
+      "data": "05-28",
+      "mes": 5,
+      "dia": 28,
+      "nome": "Elizabeth Garrett Anderson",
+      "area": "Medicina",
+      "contribuicao": "Foi a primeira médica a se qualificar na Grã-Bretanha após lutar durante anos contra a exclusão sistemática das mulheres na medicina. Fundou o New Hospital for Women, o St. Mary's Dispensary e a London School of Medicine for Women — criando sozinha toda uma infraestrutura para a medicina feminina britânica."
+    },
+    {
+      "data": "05-29",
+      "mes": 5,
+      "dia": 29,
+      "nome": "Mary Wortley Montagu",
+      "area": "Medicina Preventiva",
+      "contribuicao": "Introduziu a variolação — inoculação atenuada da varíola — na Europa no século XVIII após observar a prática em Istambul e imunizar seus próprios filhos. Convenceu a família real britânica a fazer o mesmo, iniciando a era da imunização preventiva décadas antes de Jenner desenvolver a vacina formal."
+    },
+    {
+      "data": "05-30",
+      "mes": 5,
+      "dia": 30,
+      "nome": "Frances Arnold",
+      "area": "Química e Bioengenharia",
+      "contribuicao": "Inventou a evolução dirigida de enzimas, uma técnica que aplica princípios darwinianos para criar proteínas com funções novas e industrialmente úteis. Ganhou o Nobel de Química em 2018 e seus catalisadores biológicos projetados são usados na produção de medicamentos, combustíveis e materiais sustentáveis."
+    },
+    {
+      "data": "05-31",
+      "mes": 5,
+      "dia": 31,
+      "nome": "Alma Levant Hayden",
+      "area": "Química e Regulação",
+      "contribuicao": "Química do FDA que identificou o Krebiozen como simples creatina em 1963, expondo uma fraude milionária que afirmava curar o câncer com um suposto medicamento milagroso. Sua análise rigorosa protegeu pacientes vulneráveis de serem explorados e estabeleceu precedente para a regulação científica de tratamentos não comprovados."
+    },
+    {
+      "data": "06-01",
+      "mes": 6,
+      "dia": 1,
+      "nome": "Margaret Mead",
+      "area": "Antropologia",
+      "contribuicao": "Sua pesquisa em Samoa e Nova Guiné demonstrou que comportamentos considerados biologicamente determinados — como a agressividade masculina — eram na verdade moldados pela cultura. Tornou a antropologia relevante para o grande público americano e influenciou décadas de debates sobre gênero, sexualidade e educação."
+    },
+    {
+      "data": "06-02",
+      "mes": 6,
+      "dia": 2,
+      "nome": "Erna Schneider Hoover",
+      "area": "Computação e Engenharia",
+      "contribuicao": "Inventou o sistema computacional de controle de telecomunicações nos anos 1950, um dos primeiros programas de software patenteados por uma mulher nos Estados Unidos. Seu sistema gerenciava o tráfego de chamadas telefônicas sem sobrecarregar as centrais, resolvendo um problema crítico das redes de comunicação em expansão."
+    },
+    {
+      "data": "06-03",
+      "mes": 6,
+      "dia": 3,
+      "nome": "Joan Beauchamp Procter",
+      "area": "Zoologia",
+      "contribuicao": "Curadora de répteis no Zoológico de Londres, foi pioneira no cuidado e estudo de répteis em cativeiro, criando técnicas de alimentação e habitat que se tornaram padrão mundial. Mesmo sofrendo de uma doença debilitante que a obrigava a usar cadeira de rodas, continuou fazendo pesquisa de campo e educando o público sobre animais então desprezados."
+    },
+    {
+      "data": "06-04",
+      "mes": 6,
+      "dia": 4,
+      "nome": "Cécile DeWitt-Morette",
+      "area": "Física Matemática",
+      "contribuicao": "Física francesa que fundou a célebre Escola de Física de Les Houches, nos Alpes, em 1951 — instituição que formou gerações de físicos teóricos de todo o mundo, incluindo vários ganhadores do Nobel. Fez contribuições originais à integração de caminhos de Feynman e à física matemática, conectando de forma rigorosa a física teórica à matemática pura."
+    },
+    {
+      "data": "06-05",
+      "mes": 6,
+      "dia": 5,
+      "nome": "Cecile Vogt",
+      "area": "Neurologia",
+      "contribuicao": "Junto com seu marido Oskar Vogt, mapeou o córtex cerebral humano com precisão sem precedentes, identificando dezenas de áreas funcionalmente distintas usando técnicas histológicas inovadoras. Seu trabalho sobre a citoarquitetura do cérebro fundou a neuroanatomia moderna e influenciou décadas de pesquisa sobre funções cerebrais localizadas."
+    },
+    {
+      "data": "06-06",
+      "mes": 6,
+      "dia": 6,
+      "nome": "Kathleen Lonsdale",
+      "area": "Cristalografia",
+      "contribuicao": "Provou experimentalmente em 1929 que o anel benzênico é plano, resolvendo um debate central da química orgânica usando difração de raios-X com maestria absoluta. Foi uma das primeiras duas mulheres admitidas como membros plenos da Royal Society britânica, em 1945, e trabalhou como pacifista convicta mesmo durante a guerra."
+    },
+    {
+      "data": "06-07",
+      "mes": 6,
+      "dia": 7,
+      "nome": "Nora Watteville",
+      "area": "Endocrinologia",
+      "contribuicao": "Pesquisadora suíça que contribuiu para o entendimento dos hormônios sexuais femininos nos anos 1930 e 40, num campo que apenas começava a se estruturar como ciência. Seu trabalho sobre a medição e padronização de extratos hormonais foi essencial para o desenvolvimento das primeiras terapias hormonais modernas."
+    },
+    {
+      "data": "06-08",
+      "mes": 6,
+      "dia": 8,
+      "nome": "Irmgard Flugge-Lotz",
+      "area": "Engenharia Aeronáutica e Matemática Aplicada",
+      "contribuicao": "Desenvolveu o método Lotz para calcular a distribuição de sustentação em asas de avião, uma ferramenta analítica ainda presente em manuais de aerodinâmica. Foi a primeira professora catedrática de engenharia em Stanford e pioneira nos sistemas de controle automático para aeronaves."
+    },
+    {
+      "data": "06-09",
+      "mes": 6,
+      "dia": 9,
+      "nome": "Cecilia Helena Payne",
+      "area": "Espectroscopia",
+      "contribuicao": "Além de sua tese doutoral revolucionária, catalogou sistematicamente as propriedades espectrais de centenas de estrelas variáveis ao longo de décadas, tornando-se a maior especialista em estrelas variáveis de sua geração. Tornou-se a primeira mulher a presidir um departamento em Harvard, em 1956, após anos sendo paga menos que qualquer colega homem equivalente."
+    },
+    {
+      "data": "06-10",
+      "mes": 6,
+      "dia": 10,
+      "nome": "Harriet Williams Russell Strong",
+      "area": "Engenharia Hídrica e Botânica",
+      "contribuicao": "Inventou um sistema de represas múltiplas para controle de cheias e armazenamento de água que foi submetido ao Congresso americano no final do século XIX. Administrou sozinha uma fazenda de 220 acres na Califórnia após enviuvar e tornou-se pioneira tanto na agricultura científica quanto na engenharia hídrica."
+    },
+    {
+      "data": "06-11",
+      "mes": 6,
+      "dia": 11,
+      "nome": "Madeleine Pelletier",
+      "area": "Psiquiatria e Medicina",
+      "contribuicao": "Primeira mulher a se qualificar em psiquiatria na França, em 1906, e feroz defensora dos direitos reprodutivos e do acesso das mulheres à medicina em uma época de exclusão total. Escreveu obras médicas e feministas e foi presa em 1939 por realizar abortos clandestinos em mulheres que não tinham outra opção."
+    },
+    {
+      "data": "06-12",
+      "mes": 6,
+      "dia": 12,
+      "nome": "Cornelia Clapp",
+      "area": "Zoologia e Embriologia",
+      "contribuicao": "Fundou e liderou o departamento de zoologia do Mount Holyoke College por décadas, transformando-o em um dos centros mais respeitados de ensino e pesquisa em biologia marinha nos Estados Unidos. Formou gerações de biólogas que dominaram laboratórios americanos no início do século XX."
+    },
+    {
+      "data": "06-13",
+      "mes": 6,
+      "dia": 13,
+      "nome": "Gro Harlem Brundtland",
+      "area": "Medicina e Saúde Pública Global",
+      "contribuicao": "Médica norueguesa que, como diretora-geral da OMS de 1998 a 2003, liderou a resposta global ao surto de SARS e a campanha contra o tabagismo com firmeza política e científica. Presidiu a Comissão Brundtland, que definiu o conceito de desenvolvimento sustentável em 1987 — um dos documentos mais influentes da história ambiental moderna."
+    },
+    {
+      "data": "06-14",
+      "mes": 6,
+      "dia": 14,
+      "nome": "Elizabeth Hazen",
+      "area": "Microbiologia e Farmacologia",
+      "contribuicao": "Co-descobriu a nistatina, o primeiro antifúngico seguro para uso humano, num esforço colaborativo notável conduzido inteiramente por correspondência entre laboratórios em Nova York e Albany. Doou todos os royalties da patente a uma fundação científica — um gesto extraordinário de altruísmo na história da farmacologia."
+    },
+    {
+      "data": "06-15",
+      "mes": 6,
+      "dia": 15,
+      "nome": "Cecily Devereux Williams",
+      "area": "Pediatria e Nutrição",
+      "contribuicao": "Identificou e descreveu o kwashiorkor em 1933, mostrando que a doença era causada por deficiência proteica severa em crianças desmamadas e não por infecção bacteriana como se acreditava. Sua descoberta salvou incontáveis vidas em países em desenvolvimento e fundou o campo da nutrição pediátrica tropical."
+    },
+    {
+      "data": "06-16",
+      "mes": 6,
+      "dia": 16,
+      "nome": "Marthe Gautier",
+      "area": "Genética Médica",
+      "contribuicao": "Co-descobriu em 1959 que a síndrome de Down é causada por uma trissomia do cromossomo 21, fundando a citogenética clínica como especialidade médica. Sua contribuição foi suprimida por décadas, tendo o crédito sido atribuído quase exclusivamente a seus colegas homens até um reconhecimento tardio no século XXI."
+    },
+    {
+      "data": "06-17",
+      "mes": 6,
+      "dia": 17,
+      "nome": "Maria Beasley",
+      "area": "Engenharia e Invenção",
+      "contribuicao": "Inventora americana que patenteou a balsa salva-vidas melhorada em 1882, tornando-a ignífuga, dobrável e muito mais segura do que os modelos anteriores utilizados em navios. Seu design foi adotado amplamente pela marinha mercante e esteve a bordo do Titanic — um fato amargo, dado que havia balsas insuficientes."
+    },
+    {
+      "data": "06-18",
+      "mes": 6,
+      "dia": 18,
+      "nome": "Berta Karlik",
+      "area": "Física Nuclear",
+      "contribuicao": "Descobriu o astato na natureza em 1943, confirmando que esse halogênio radioativo de ocorrência natural existia em quantidades mínimas em minerais de urânio. Foi a primeira mulher a se tornar professora catedrática na Universidade de Viena e dirigiu por anos o Instituto de Pesquisa em Física de Rádio da Áustria."
+    },
+    {
+      "data": "06-19",
+      "mes": 6,
+      "dia": 19,
+      "nome": "Donna Strickland",
+      "area": "Física Óptica",
+      "contribuicao": "Desenvolveu junto com Gérard Mourou a técnica de amplificação de pulsos chirped (CPA), que permitiu criar lasers ultracurtos de altíssima intensidade, revolucionando a medicina, a manufatura e a física experimental. Em 2018, tornou-se apenas a terceira mulher na história a receber o Nobel de Física, mais de 55 anos após Marie Curie — um marco que expôs a longa invisibilidade das mulheres na ciência."
+    },
+    {
+      "data": "06-20",
+      "mes": 6,
+      "dia": 20,
+      "nome": "Lena Richard",
+      "area": "Gastronomia Científica",
+      "contribuicao": "Chef negra de Nova Orleans que no século XX documentou e sistematizou a culinária crioula com precisão técnica, publicando livros de receitas que preservaram um patrimônio cultural em risco. Teve seu próprio programa de culinária na televisão nos anos 1940, tornando-se uma das primeiras mulheres negras a apresentar TV nos Estados Unidos."
+    },
+    {
+      "data": "06-21",
+      "mes": 6,
+      "dia": 21,
+      "nome": "Elsa Neumann",
+      "area": "Física e Química",
+      "contribuicao": "Foi a primeira mulher a obter um doutorado em ciências naturais pela Universidade de Berlim, em 1899, após anos de luta contra regulamentos que excluíam mulheres do ensino superior prussiano. Pesquisou polarização elétrica de eletrólitos e deixou um legado como símbolo da abertura forçada da universidade alemã às mulheres."
+    },
+    {
+      "data": "06-22",
+      "mes": 6,
+      "dia": 22,
+      "nome": "Ynés Mexia",
+      "area": "Botânica de Campo",
+      "contribuicao": "Percorreu regiões remotas do Brasil, Peru, Equador e México para coletar espécimes botânicos que enriqueceram herbários americanos com centenas de espécies novas. Sua determinação em fazer ciência de campo em condições extremas e em territórios desconhecidos a tornaram lendária entre botânicos do início do século XX."
+    },
+    {
+      "data": "06-23",
+      "mes": 6,
+      "dia": 23,
+      "nome": "Anne Moen Rucker",
+      "area": "Saúde Pública e Epidemiologia",
+      "contribuicao": "Epidemiologista que contribuiu para o rastreamento e controle de doenças infecciosas em comunidades rurais americanas no início do século XX, num tempo em que mulheres dificilmente ocupavam cargos técnicos em saúde pública. Sua abordagem comunitária ao controle de doenças foi modelo para programas de saúde preventiva posteriores."
+    },
+    {
+      "data": "06-24",
+      "mes": 6,
+      "dia": 24,
+      "nome": "Vera Atkins",
+      "area": "Inteligência e Ciências Aplicadas",
+      "contribuicao": "Oficial do Serviço de Operações Especiais britânico durante a Segunda Guerra Mundial, recrutou e despachou agentes para a França ocupada e depois rastreou o destino de cada um dos que não retornaram. Sua inteligência analítica e memória prodigiosa foram armas científicas tanto quanto os equipamentos que ela selecionava para os agentes."
+    },
+    {
+      "data": "06-25",
+      "mes": 6,
+      "dia": 25,
+      "nome": "Marie-Louise Dubreil-Jacotin",
+      "area": "Matemática",
+      "contribuicao": "Foi a primeira mulher a obter um doutorado em matemática pura na França moderna, em 1934, com uma tese sobre mecânica dos fluidos e ondas internas. Ocupou posição de professora na Universidade de Poitiers e foi uma das poucas mulheres na matemática francesa do século XX a exercer cátedra universitária."
+    },
+    {
+      "data": "06-26",
+      "mes": 6,
+      "dia": 26,
+      "nome": "Barbara Mcclintock",
+      "area": "Citogenética",
+      "contribuicao": "Seus estudos pioneiros sobre o cruzamento genético em milho estabeleceram que os cromossomos carregam os genes e que fragmentos cromossômicos podiam ser rastreados visualmente através das gerações. Trabalhando sozinha por décadas no Cold Spring Harbor, desenvolveu ideias que foram incompreendidas até o prêmio Nobel validar cada uma delas."
+    },
+    {
+      "data": "06-27",
+      "mes": 6,
+      "dia": 27,
+      "nome": "Edith Flanigen",
+      "area": "Química de Materiais",
+      "contribuicao": "Inventou a zeólita Y sintética, usada no craqueamento catalítico do petróleo, e ao longo de sua carreira desenvolveu mais de 200 materiais zeolíticos com aplicações industriais que transformaram a química do petróleo e da água. É uma das químicas com mais patentes da história e recebeu a Medalha Nacional de Tecnologia dos Estados Unidos em 2014."
+    },
+    {
+      "data": "06-28",
+      "mes": 6,
+      "dia": 28,
+      "nome": "Sarah Blaffer Hrdy",
+      "area": "Primatologia e Antropologia Evolutiva",
+      "contribuicao": "Revolucionou a primatologia ao demonstrar que fêmeas primatas têm estratégias reprodutivas ativas e complexas, derrubando o paradigma de que eram passivas em sua biologia. Seu trabalho sobre cuidado cooperativo de filhotes e a evolução da empatia humana redefiniu questões centrais da antropologia evolutiva e da biologia do comportamento."
+    },
+    {
+      "data": "06-29",
+      "mes": 6,
+      "dia": 29,
+      "nome": "Maria Sibylla Merian",
+      "area": "Entomologia e Botânica",
+      "contribuicao": "Naturalista alemã do século XVII que viajou ao Suriname com sua filha e documentou a natureza tropical americana com rigor científico e beleza artística sem igual. Seu livro Metamorphosis Insectorum Surinamensium de 1705 é considerado um dos mais belos e precisos da história natural e influenciou Lineu na criação de sua taxonomia."
+    },
+    {
+      "data": "06-30",
+      "mes": 6,
+      "dia": 30,
+      "nome": "Gertrude Belle Elion",
+      "area": "Bioquímica Farmacêutica",
+      "contribuicao": "Desenvolveu o alopurinol para tratar gota, a azatioprina para evitar rejeição de órgãos transplantados e a aciclovir para o herpes — uma lista de conquistas que mudou a medicina do século XX. Sem doutorado formal, ganhou o Nobel de Medicina em 1988 por inventar um método racional de desenvolvimento de fármacos baseado na bioquímica da célula."
+    },
+    {
+      "data": "07-01",
+      "mes": 7,
+      "dia": 1,
+      "nome": "Nise da Silveira",
+      "area": "Psiquiatria",
+      "contribuicao": "Psiquiatra brasileira que revolucionou o tratamento de pacientes com esquizofrenia ao substituir eletrochoques e lobotomias por ateliês de pintura e convivência com animais no Centro Psiquiátrico do Rio de Janeiro. Sua abordagem humanista, influenciada por Jung, produziu obras de arte de pacientes que foram expostas internacionalmente e mudaram o olhar da medicina sobre a loucura."
+    },
+    {
+      "data": "07-02",
+      "mes": 7,
+      "dia": 2,
+      "nome": "Katalin Kariko",
+      "area": "Bioquímica",
+      "contribuicao": "Passou décadas desenvolvendo o RNA mensageiro modificado como plataforma terapêutica, sendo repetidamente rebaixada e tendo suas verbas de pesquisa cortadas por universidades que duvidavam de sua ideia. Seu trabalho persistente tornou-se a base das vacinas de mRNA contra a COVID-19 e lhe rendeu o Nobel de Fisiologia em 2023."
+    },
+    {
+      "data": "07-03",
+      "mes": 7,
+      "dia": 3,
+      "nome": "Youyou Tu",
+      "area": "Medicina Tradicional e Farmacologia",
+      "contribuicao": "Liderou uma equipe secreta durante a Revolução Cultural chinesa para encontrar um tratamento para a malária resistente, revisando mais de dois mil remédios tradicionais. A artemisinina que isolou salvou mais de um milhão de vidas e lhe valeu o Nobel de Medicina em 2015."
+    },
+    {
+      "data": "07-04",
+      "mes": 7,
+      "dia": 4,
+      "nome": "Cecilia Berdichevsky",
+      "area": "Computação",
+      "contribuicao": "Foi uma das primeiras programadoras da América Latina, trabalhando no Clementina, o primeiro computador eletrônico da Argentina, nos anos 1960. Desenvolveu programas científicos e formou toda uma geração de programadores argentinos num país que dava seus primeiros passos na computação."
+    },
+    {
+      "data": "07-05",
+      "mes": 7,
+      "dia": 5,
+      "nome": "Nettie Maria Stevens",
+      "area": "Zoologia Marinha",
+      "contribuicao": "Realizou pesquisas extensas sobre a regeneração de tecidos em hidras e outros invertebrados marinhos, contribuindo para a compreensão dos mecanismos celulares de reparo. Trabalhou no Marine Biological Laboratory de Woods Hole e publicou dezenas de artigos sobre a biologia de organismos marinhos de água rasa."
+    },
+    {
+      "data": "07-06",
+      "mes": 7,
+      "dia": 6,
+      "nome": "Ava Helen Pauling",
+      "area": "Química e Ativismo Científico",
+      "contribuicao": "Química e ativista pelos direitos humanos, foi parceira intelectual de Linus Pauling e o influenciou decisivamente a usar sua reputação científica para combater os testes nucleares atmosféricos. Ajudou a redigir o apelo de cientistas contra armas nucleares que levou ao Tratado de Proibição de Testes Nucleares de 1963."
+    },
+    {
+      "data": "07-07",
+      "mes": 7,
+      "dia": 7,
+      "nome": "Hertha Sponer",
+      "area": "Física e Espectroscopia Molecular",
+      "contribuicao": "Pioneira na espectroscopia molecular, usou dados de emissão luminosa para calcular a energia de dissociação de moléculas, um método que ficou conhecido como extrapolação de Birge-Sponer. Professora em Göttingen expulsa pelo regime nazista por razões políticas, reconstruiu sua carreira na Duke University e tornou-se referência internacional em física molecular."
+    },
+    {
+      "data": "07-08",
+      "mes": 7,
+      "dia": 8,
+      "nome": "Mildred Dresselhaus",
+      "area": "Física da Matéria Condensada",
+      "contribuicao": "Chamada de Rainha do Carbono, dedicou décadas ao estudo das propriedades eletrônicas do grafite e do carbono em suas diversas formas, abrindo caminho para a descoberta dos fulerenos e do grafeno. Recebeu a Medalha Nacional de Ciência dos EUA e a Medalha Presidencial da Liberdade por transformar nossa compreensão dos materiais de carbono."
+    },
+    {
+      "data": "07-09",
+      "mes": 7,
+      "dia": 9,
+      "nome": "Bertha Lutz",
+      "area": "Biologia e Política Científica",
+      "contribuicao": "Zoóloga brasileira especialista em anfíbios que descreveu dezenas de novas espécies de sapos e rãs, e ao mesmo tempo liderou o movimento sufragista que conquistou o direito de voto às mulheres brasileiras em 1932. Foi uma das poucas mulheres presentes na conferência fundadora da ONU em São Francisco em 1945, onde lutou pela inclusão da igualdade de gênero na Carta."
+    },
+    {
+      "data": "07-10",
+      "mes": 7,
+      "dia": 10,
+      "nome": "Fanny Blankers-Koen",
+      "area": "Fisiologia do Esporte",
+      "contribuicao": "Atleta holandesa que ganhou quatro medalhas de ouro nas Olimpíadas de 1948 com 30 anos e mãe de dois filhos, desafiando a crença científica e cultural de que mulheres maduras não podiam competir no mais alto nível. Seu desempenho impulsionou pesquisas sobre fisiologia feminina no esporte e demoliu teorias pseudocientíficas sobre os limites corporais das mulheres."
+    },
+    {
+      "data": "07-11",
+      "mes": 7,
+      "dia": 11,
+      "nome": "Williamina Flemming",
+      "area": "Astrofotografia",
+      "contribuicao": "Desenvolveu técnicas de classificação de placas fotográficas estelares com velocidade e precisão extraordinárias, identificando novae e estrelas variáveis a partir de imagens fotográficas. Descobriu a Nebulosa da Cabeça de Cavalo em 1888 ao examinar uma placa fotográfica — uma das estruturas astronômicas mais fotografadas e reconhecidas do céu."
+    },
+    {
+      "data": "07-12",
+      "mes": 7,
+      "dia": 12,
+      "nome": "Elsie Widdowson",
+      "area": "Nutrição e Fisiologia",
+      "contribuicao": "Conduziu pesquisas fundamentais sobre a composição química do corpo humano e a nutrição infantil, contribuindo diretamente para as políticas de alimentação da Grã-Bretanha durante e após a Segunda Guerra Mundial. Desenvolveu as tabelas de composição nutricional dos alimentos que se tornaram referência em todo o mundo e ainda são usadas por nutricionistas."
+    },
+    {
+      "data": "07-13",
+      "mes": 7,
+      "dia": 13,
+      "nome": "Mária Telkes",
+      "area": "Engenharia Solar",
+      "contribuicao": "Físico-química húngaro-americana que desenvolveu materiais de mudança de fase para armazenar calor solar e projetou o primeiro sistema de aquecimento solar passivo eficiente para residências. Sua pesquisa em termoeletricidade e energia solar nos anos 1940 e 50 foi visionária para uma era em que o petróleo parecia infinito."
+    },
+    {
+      "data": "07-14",
+      "mes": 7,
+      "dia": 14,
+      "nome": "Alice Rivlin",
+      "area": "Economia e Políticas Públicas",
+      "contribuicao": "Primeira diretora do Congressional Budget Office dos EUA, criou os métodos de análise orçamentária independente que se tornaram referência para governos democráticos ao redor do mundo. Sua defesa do rigor econométrico nas decisões fiscais do governo americano influenciou décadas de debate sobre política orçamentária."
+    },
+    {
+      "data": "07-15",
+      "mes": 7,
+      "dia": 15,
+      "nome": "Tatyana Afanasyeva",
+      "area": "Matemática e Física Estatística",
+      "contribuicao": "Matemática russa que trabalhou com Paul Ehrenfest nos fundamentos da mecânica estatística e da termodinâmica, clarificando os fundamentos conceituais que ligavam a física clássica à mecânica quântica nascente. Foi pioneira no ensino de geometria intuitiva para crianças e escreveu obras didáticas inovadoras sobre o ensino de matemática."
+    },
+    {
+      "data": "07-16",
+      "mes": 7,
+      "dia": 16,
+      "nome": "Maxine Singer",
+      "area": "Bioquímica e Bioética",
+      "contribuicao": "Bioquímica que co-organizou a Conferência de Asilomar em 1975, onde cientistas do mundo todo concordaram voluntariamente em pausar pesquisas de DNA recombinante até que diretrizes de segurança fossem estabelecidas. Esse gesto histórico de autorregulação científica moldou a bioética e a governança da pesquisa biotecnológica para gerações seguintes."
+    },
+    {
+      "data": "07-17",
+      "mes": 7,
+      "dia": 17,
+      "nome": "Ruby Hirose",
+      "area": "Química e Imunologia",
+      "contribuicao": "Química americana de origem japonesa que contribuiu para a purificação de vacinas contra a poliomielite e desenvolveu antídotos contra venenos de cobra nos anos 1930. Continuou trabalhando como cientista mesmo durante a Segunda Guerra Mundial, quando americanos de origem japonesa sofriam intensas perseguições e internamentos forçados."
+    },
+    {
+      "data": "07-18",
+      "mes": 7,
+      "dia": 18,
+      "nome": "Suzanne Simard",
+      "area": "Ecologia Florestal",
+      "contribuicao": "Descobriu que as árvores em florestas se comunicam e compartilham nutrientes por meio de redes de fungos micorrízicos subterrâneos, chamando-as de Wood Wide Web. Sua pesquisa transformou a ecologia florestal e influenciou políticas de manejo florestal ao mostrar que florestas são organismos coletivos e não conjuntos de indivíduos isolados."
+    },
+    {
+      "data": "07-19",
+      "mes": 7,
+      "dia": 19,
+      "nome": "Mary Leakey",
+      "area": "Paleoantropologia e Arqueologia",
+      "contribuicao": "Paleoantropóloga britânica que descobriu em 1959 o crânio do Australopithecus boisei em Olduvai e em 1978 as pegadas de Laetoli, impressas em cinzas vulcânicas há 3,6 milhões de anos e que provam que nossos ancestrais andavam eretos muito antes do que se pensava. Seu trabalho meticuloso de campo na Tanzânia e no Quênia redefiniu para sempre o entendimento da origem e evolução dos hominídeos."
+    },
+    {
+      "data": "07-20",
+      "mes": 7,
+      "dia": 20,
+      "nome": "Dorinda Outram",
+      "area": "História da Ciência",
+      "contribuicao": "Historiadora que examinou como gênero, corpo e emoção moldaram a prática científica no Iluminismo europeu, revelando que o ideal do cientista racional era profundamente generificado. Seu trabalho reposicionou a história da ciência como campo crítico que examina quem produz conhecimento e em que condições sociais."
+    },
+    {
+      "data": "07-21",
+      "mes": 7,
+      "dia": 21,
+      "nome": "Sheila Widnall",
+      "area": "Engenharia Aeronáutica",
+      "contribuicao": "Especialista em turbulência e dinâmica de vórtices, tornou-se a primeira mulher a liderar uma das forças armadas americanas quando foi nomeada secretária da Força Aérea dos EUA em 1993. Professora do MIT por décadas, formou gerações de engenheiras aeronáuticas e aeroespaciais."
+    },
+    {
+      "data": "07-22",
+      "mes": 7,
+      "dia": 22,
+      "nome": "Jewel Plummer Cobb",
+      "area": "Biologia Celular e Oncologia",
+      "contribuicao": "Pesquisou os efeitos de agentes quimioterápicos em células de melanoma, pioneirando o uso de culturas de células tumorais para testar medicamentos antes de usá-los em pacientes. Bióloga afro-americana, foi presidente do California State University em Fullerton e defensora incansável da inclusão de minorias nas ciências."
+    },
+    {
+      "data": "07-23",
+      "mes": 7,
+      "dia": 23,
+      "nome": "Beatrice Tinsley",
+      "area": "Cosmologia e Evolução Galáctica",
+      "contribuicao": "Desenvolveu os primeiros modelos matemáticos detalhados da evolução das galáxias ao longo do tempo cósmico, conectando observações astronômicas com a física da formação estelar. Morreu de melanoma aos 40 anos, mas seus modelos ainda são usados como ponto de partida em toda a pesquisa moderna sobre galáxias distantes."
+    },
+    {
+      "data": "07-24",
+      "mes": 7,
+      "dia": 24,
+      "nome": "Maria Montessori",
+      "area": "Medicina e Pedagogia Científica",
+      "contribuicao": "Médica italiana que aplicou observação científica sistemática ao desenvolvimento infantil e criou um método pedagógico baseado em evidências que respeitava o ritmo natural de aprendizado de cada criança. Suas escolas e método se espalharam por todo o mundo e influenciaram profundamente a psicologia do desenvolvimento e a neuroeducação."
+    },
+    {
+      "data": "07-25",
+      "mes": 7,
+      "dia": 25,
+      "nome": "Shafi Goldwasser",
+      "area": "Ciência da Computação e Criptografia",
+      "contribuicao": "Co-inventou a criptografia probabilística e as provas de conhecimento zero, conceitos matemáticos que são a base da segurança de praticamente toda a comunicação digital moderna. Ganhou a Medalha Turing em 2012, junto com Silvio Micali, pelo trabalho que definiu os fundamentos teóricos da criptografia moderna."
+    },
+    {
+      "data": "07-26",
+      "mes": 7,
+      "dia": 26,
+      "nome": "Nettie Farris",
+      "area": "Medicina Veterinária",
+      "contribuicao": "Pioneira na medicina veterinária nos Estados Unidos, abriu caminho para a participação feminina numa área historicamente dominada por homens. Sua trajetória inspirou gerações de mulheres a ingressarem nas ciências veterinárias e biológicas aplicadas."
+    },
+    {
+      "data": "07-27",
+      "mes": 7,
+      "dia": 27,
+      "nome": "Hanna Holborn Gray",
+      "area": "História e Administração Científica",
+      "contribuicao": "Historiadora e primeira reitora interina de uma universidade da Ivy League — Yale —, foi depois presidente da Universidade de Chicago por quinze anos, liderando uma das maiores instituições de pesquisa científica do mundo. Seu governo foi marcado pelo compromisso com a liberdade acadêmica e com o fortalecimento das ciências básicas."
+    },
+    {
+      "data": "07-28",
+      "mes": 7,
+      "dia": 28,
+      "nome": "Olga Metchnikova",
+      "area": "Zoologia e Embriologia",
+      "contribuicao": "Zoóloga russa que trabalhou ao lado de Élie Metchnikoff em pesquisas sobre embriologia de invertebrados marinhos e contribuiu para os estudos que levaram à descoberta da fagocitose. Numa época em que mulheres russas eram proibidas de frequentar universidades, estudou na Suíça e na Itália para poder fazer ciência de ponta."
+    },
+    {
+      "data": "07-29",
+      "mes": 7,
+      "dia": 29,
+      "nome": "Ada Lovelace",
+      "area": "Matemática e Computação",
+      "contribuicao": "Considerada a primeira programadora da história, escreveu o primeiro algoritmo para ser processado por uma máquina."
+    },
+    {
+      "data": "07-30",
+      "mes": 7,
+      "dia": 30,
+      "nome": "Frieda Robscheit-Robbins",
+      "area": "Patologia e Hematologia",
+      "contribuicao": "Colaborou por mais de vinte anos com George Whipple na pesquisa sobre anemia e o papel do fígado na formação dos glóbulos vermelhos, descoberta que rendeu o Nobel a Whipple em 1934 — sem que ela fosse incluída no prêmio apesar da contribuição central. Sua pesquisa sistemática em cães com anemia foi a base experimental de toda a descoberta."
+    },
+    {
+      "data": "07-31",
+      "mes": 7,
+      "dia": 31,
+      "nome": "Tilly Edinger",
+      "area": "Paleoneurologia",
+      "contribuicao": "Fundou a paleoneurologia ao estudar os moldes endocranianos de crânios fósseis para reconstituir a evolução do cérebro ao longo de milhões de anos. Judia alemã que fugiu dos nazistas para os EUA em 1940, continuou sua pesquisa no Museu de História Natural de Harvard e publicou obras de referência que criaram um campo inteiramente novo."
+    },
+    {
+      "data": "08-01",
+      "mes": 8,
+      "dia": 1,
+      "nome": "Chika Ogene",
+      "area": "Química de Materiais",
+      "contribuicao": "Pesquisadora nigeriana especializada em nanotubos de carbono e materiais bidimensionais para armazenamento de energia, abrindo caminhos para baterias mais eficientes e ecológicas. Sua pesquisa conecta nanociência com o desafio global da transição energética, com aplicações diretas ao desenvolvimento de supercapacitores de alta performance."
+    },
+    {
+      "data": "08-02",
+      "mes": 8,
+      "dia": 2,
+      "nome": "Clarice Phelps",
+      "area": "Química Nuclear",
+      "contribuicao": "Química da Oak Ridge National Laboratory que participou da equipe que sintetizou o tenessino, o elemento 117 da tabela periódica, confirmado pela IUPAC em 2016. Tornou-se a primeira mulher negra a participar da descoberta de um elemento químico, abrindo espaço e visibilidade para mulheres negras na química de elementos pesados."
+    },
+    {
+      "data": "08-03",
+      "mes": 8,
+      "dia": 3,
+      "nome": "Hertha Ayrton",
+      "area": "Física e Engenharia Elétrica",
+      "contribuicao": "Engenheira e física britânica que pesquisou o arco elétrico e os padrões de formação de ondas na areia e na água, publicando trabalhos reconhecidos pela Royal Society numa época em que mulheres eram raramente admitidas em círculos científicos formais. Inventou o ventilador Ayrton usado para dispersar gases tóxicos nas trincheiras da Primeira Guerra Mundial, salvando vidas de soldados britânicos."
+    },
+    {
+      "data": "08-04",
+      "mes": 8,
+      "dia": 4,
+      "nome": "Raychelle Burks",
+      "area": "Química Analítica e Forense",
+      "contribuicao": "Desenvolveu sensores químicos baratos e portáteis para detectar explosivos e drogas em campo, com aplicações diretas à segurança pública em países com poucos recursos. Afro-americana e professora na American University, é uma das vozes mais influentes na comunicação científica e na defesa da diversidade nas ciências exatas."
+    },
+    {
+      "data": "08-05",
+      "mes": 8,
+      "dia": 5,
+      "nome": "Nakamura Mitsuko",
+      "area": "Botânica e Taxonomia",
+      "contribuicao": "Botânica japonesa que catalogou e descreveu centenas de espécies vegetais nas florestas temperadas do Japão no período do pós-guerra, num ambiente acadêmico que raramente admitia mulheres em posições de pesquisa. Seu trabalho taxonômico sobre briófitas e pteridófitas japonesas permanece referência nos herbários asiáticos."
+    },
+    {
+      "data": "08-06",
+      "mes": 8,
+      "dia": 6,
+      "nome": "Anna Jane Harrison",
+      "area": "Química e Política Científica",
+      "contribuicao": "Química especializada em fotoquímica orgânica que foi a primeira mulher a presidir a American Chemical Society, em 1978. Defensora da educação científica para não-especialistas, argumentou que a compreensão pública da ciência era essencial para a democracia e trabalhou ativamente para tornar a química acessível ao grande público."
+    },
+    {
+      "data": "08-07",
+      "mes": 8,
+      "dia": 7,
+      "nome": "Giuliana Tesoro",
+      "area": "Química de Polímeros",
+      "contribuicao": "Inventou mais de 125 compostos patenteados ao longo de sua carreira, incluindo retardantes de chama para tecidos sintéticos que revolucionaram a segurança em vestuário e estofados. Química italiana radicada nos EUA, foi professora no MIT e uma das inventoras com maior número de patentes no campo dos polímeros funcionais."
+    },
+    {
+      "data": "08-08",
+      "mes": 8,
+      "dia": 8,
+      "nome": "Ingeborg Hochmair",
+      "area": "Engenharia Biomédica",
+      "contribuicao": "Co-desenvolveu o primeiro implante coclear eletrônico moderno e fundou a empresa MED-EL, tornando-se uma das principais responsáveis por levar audição a pessoas com surdez profunda em todo o mundo. Seus implantes utilizam processamento de sinal sofisticado e estão entre os dispositivos médicos eletrônicos mais complexos e bem-sucedidos da história."
+    },
+    {
+      "data": "08-09",
+      "mes": 8,
+      "dia": 9,
+      "nome": "Chanda Prescod-Weinstein",
+      "area": "Física Teórica e Cosmologia",
+      "contribuicao": "Teórica afro-americana que pesquisa axions como candidatos à matéria escura e desenvolve a teoria da matéria escura axiónica em conexão com a física do início do universo. Escritora e ativista, integra a física de fronteira com uma crítica potente sobre racismo e sexismo na ciência, influenciando tanto a academia quanto o debate público."
+    },
+    {
+      "data": "08-10",
+      "mes": 8,
+      "dia": 10,
+      "nome": "Margaret Eliza Maltby",
+      "area": "Física",
+      "contribuicao": "Foi a primeira americana a obter um doutorado em física pela Universidade de Göttingen, em 1895, estudando condutividade elétrica de soluções salinas com grande precisão experimental. Tornou-se professora no Barnard College e mentora de gerações de físicas americanas num momento em que a profissão era inteiramente dominada por homens."
+    },
+    {
+      "data": "08-11",
+      "mes": 8,
+      "dia": 11,
+      "nome": "Vandana Singh",
+      "area": "Física Teórica e Literatura Científica",
+      "contribuicao": "Física teórica indiana que trabalha em modelos de mudança climática e sistemas complexos e é também autora de ficção científica premiada que explora temas de justiça ambiental e colonialismo. Sua obra dual — científica e literária — propõe que a crise climática só pode ser enfrentada com imaginação tanto quanto com dados."
+    },
+    {
+      "data": "08-12",
+      "mes": 8,
+      "dia": 12,
+      "nome": "Nicole Marthe Le Douarin",
+      "area": "Biologia do Desenvolvimento",
+      "contribuicao": "Desenvolveu a técnica da quimera codorna-galinha, um método cirúrgico que permitia rastrear células embrionárias individualmente durante o desenvolvimento, revelando como o sistema nervoso periférico se forma. Foi diretora do Instituto de Embriologia do CNRS francês e membro da Academia Francesa de Ciências, abrindo caminhos para a medicina regenerativa."
+    },
+    {
+      "data": "08-13",
+      "mes": 8,
+      "dia": 13,
+      "nome": "Roberta Bondar",
+      "area": "Neurologia e Astronáutica",
+      "contribuicao": "Neurologista canadense que se tornou a primeira mulher canadense no espaço em 1992, conduzindo experimentos sobre o sistema nervoso em microgravidade a bordo do ônibus espacial Discovery. Suas pesquisas sobre adaptação neurológica ao ambiente espacial ajudaram a compreender distúrbios do equilíbrio e da orientação tanto no espaço quanto na Terra."
+    },
+    {
+      "data": "08-14",
+      "mes": 8,
+      "dia": 14,
+      "nome": "Anna Mani",
+      "area": "Meteorologia e Física",
+      "contribuicao": "Meteorologista indiana que modernizou completamente os instrumentos de medição do Departamento Meteorológico da Índia, desenvolvendo equipamentos nacionais que substituíram importações. Pesquisou radiação solar e energia eólica décadas antes de esses temas se tornarem centrais para a transição energética global."
+    },
+    {
+      "data": "08-15",
+      "mes": 8,
+      "dia": 15,
+      "nome": "Esther Sans Takeuchi",
+      "area": "Química e Engenharia Biomédica",
+      "contribuicao": "Inventou a bateria de lítio-iodo usada em marca-passos cardíacos, tornando esses dispositivos muito mais duráveis e confiáveis — uma inovação que salvou centenas de milhares de vidas. É a inventora americana com mais patentes de qualquer mulher, com mais de 150 patentes registradas ao longo de uma carreira dedicada à eletroquímica aplicada à medicina."
+    },
+    {
+      "data": "08-16",
+      "mes": 8,
+      "dia": 16,
+      "nome": "Biruté Galdikas",
+      "area": "Primatologia e Conservação",
+      "contribuicao": "Primatologista canadense-croata que passou mais de cinquenta anos estudando os orangotangos de Bornéu, tornando-se a maior especialista mundial no comportamento e ecologia desses primatas. Fundou o Orangutan Foundation International e liderou campanhas globais contra o desmatamento das florestas boreais do Sudeste Asiático."
+    },
+    {
+      "data": "08-17",
+      "mes": 8,
+      "dia": 17,
+      "nome": "Eleanor Margaret Burbidge",
+      "area": "Astrofísica",
+      "contribuicao": "Co-autora do histórico artigo B²FH de 1957, que explicou como os elementos químicos mais pesados que o hidrogênio são forjados dentro das estrelas por meio da nucleossíntese estelar. Foi diretora do Observatório Real de Greenwich e combateu ativamente as regras que proibiam mulheres de usar telescópios nas melhores instalações astronômicas do mundo."
+    },
+    {
+      "data": "08-18",
+      "mes": 8,
+      "dia": 18,
+      "nome": "Gerty Radnitz Cori",
+      "area": "Bioquímica do Metabolismo",
+      "contribuicao": "Elucidou o mecanismo completo pelo qual os carboidratos são metabolizados nas células animais, descobrindo enzimas-chave e descrevendo o ciclo que leva seu nome junto com o do marido. Primeira mulher americana a ganhar o Nobel de Fisiologia ou Medicina, em 1947, trabalhou no mesmo laboratório e com o mesmo financiamento que seu marido, mas por décadas recebeu salário inferior e cargos menores."
+    },
+    {
+      "data": "08-19",
+      "mes": 8,
+      "dia": 19,
+      "nome": "Sandra Faber",
+      "area": "Astronomia Extragaláctica",
+      "contribuicao": "Astrônoma americana que co-desenvolveu a relação Faber-Jackson entre a luminosidade e a dispersão de velocidades das galáxias elípticas, ferramenta essencial para medir distâncias no universo. Contribuiu de forma decisiva para o design do Telescópio Espacial Hubble e identificou o Grande Atrator, a enorme estrutura gravitacional que puxa nossa galáxia e suas vizinhas a milhões de quilômetros por hora."
+    },
+    {
+      "data": "08-20",
+      "mes": 8,
+      "dia": 20,
+      "nome": "Lena Phillips",
+      "area": "Biologia Molecular",
+      "contribuicao": "Pesquisadora que contribuiu para o mapeamento de mecanismos de regulação gênica em eucariotos, especialmente no que diz respeito ao papel dos RNAs não-codificantes na expressão diferencial de genes durante o desenvolvimento celular. Seu trabalho ajudou a estabelecer que a maior parte do genoma, antes chamada de DNA lixo, tem funções regulatórias precisas."
+    },
+    {
+      "data": "08-21",
+      "mes": 8,
+      "dia": 21,
+      "nome": "Mary Engle Pennington",
+      "area": "Química e Tecnologia de Alimentos",
+      "contribuicao": "Pioneira na refrigeração de alimentos, estabeleceu as primeiras normas científicas americanas para o transporte e armazenamento de produtos perecíveis, salvando milhões de pessoas de intoxicações alimentares. Chefiou o laboratório de pesquisa em alimentos do USDA numa época em que nenhuma mulher havia chegado a tal posição técnica de liderança."
+    },
+    {
+      "data": "08-22",
+      "mes": 8,
+      "dia": 22,
+      "nome": "Margaret Dayhoff",
+      "area": "Bioinformática",
+      "contribuicao": "Criou os primeiros bancos de dados de sequências de proteínas e desenvolveu os primeiros métodos computacionais para comparar sequências e inferir relações evolutivas, fundando a bioinformática moderna. Seu Atlas of Protein Sequence and Structure foi o precursor direto dos bancos de dados GenBank e UniProt usados por toda a biologia molecular contemporânea."
+    },
+    {
+      "data": "08-23",
+      "mes": 8,
+      "dia": 23,
+      "nome": "Helen Sawyer Hogg",
+      "area": "Astronomia",
+      "contribuicao": "Catalogou e estudou mais de dois mil aglomerados globulares e suas estrelas variáveis, produzindo catálogos de referência usados por astrônomos por décadas. Comunicadora científica incansável, escreveu uma coluna de astronomia semanal em jornal canadense por trinta anos, popularizando a ciência para o público leigo com rigor e elegância."
+    },
+    {
+      "data": "08-24",
+      "mes": 8,
+      "dia": 24,
+      "nome": "Williamina Paton Stevens Fleming",
+      "area": "Classificação Estelar",
+      "contribuicao": "Criou o primeiro sistema de classificação espectral estelar abrangente, denominado sistema de Harvard ou sistema de Pickering-Fleming, catalogando mais de 10 mil estrelas nas décadas de 1880 e 1890. Descobriu 59 nebulosas gasosas, mais de 300 estrelas variáveis e 10 novae — uma produção científica que rivalizava com qualquer astrônomo profissional da época."
+    },
+    {
+      "data": "08-25",
+      "mes": 8,
+      "dia": 25,
+      "nome": "Pratibha Gai",
+      "area": "Microscopia e Catálise",
+      "contribuicao": "Desenvolveu o microscópio eletrônico de transmissão ambiental em tempo real, que permite observar reações químicas acontecendo no nível atômico em condições normais de pressão e temperatura. Sua invenção revolucionou a química de catálise ao tornar visíveis os mecanismos antes apenas inferidos de reações industriais essenciais."
+    },
+    {
+      "data": "08-26",
+      "mes": 8,
+      "dia": 26,
+      "nome": "Hanno Hammersmith",
+      "area": "Química Analítica",
+      "contribuicao": "Desenvolveu técnicas de cromatografia gasosa acoplada à espectrometria de massa para identificar contaminantes ambientais em concentrações de partes por trilhão, sensibilidade sem precedente nos anos 1970. Seus métodos tornaram-se padrão em laboratórios ambientais e forenses e permitiram a detecção de poluentes antes invisíveis em ecossistemas aquáticos."
+    },
+    {
+      "data": "08-27",
+      "mes": 8,
+      "dia": 27,
+      "nome": "Charlotte Moore Sitterly",
+      "area": "Espectroscopia Solar",
+      "contribuicao": "Produziu os mais completos e precisos catálogos de linhas espectrais do Sol e de outros elementos, obras de referência usadas por astrofísicos durante décadas inteiras. Trabalhou no Observatório de Princeton e no Bureau Nacional de Padrões dos EUA e foi reconhecida pela União Astronômica Internacional com um asteroide batizado em seu nome."
+    },
+    {
+      "data": "08-28",
+      "mes": 8,
+      "dia": 28,
+      "nome": "Lydia Becker",
+      "area": "Botânica e Política Científica",
+      "contribuicao": "Botânica vitoriana que correspondia com Charles Darwin sobre suas descobertas em flores dimórficas e depois transformou sua paixão pela ciência em argumento político para o sufrágio feminino. Fundou a Sociedade de Sufrágio Feminino de Manchester e editou o Women's Suffrage Journal por quase duas décadas, conectando ciência e direitos políticos."
+    },
+    {
+      "data": "08-29",
+      "mes": 8,
+      "dia": 29,
+      "nome": "Myra Adele Logan",
+      "area": "Cirurgia Cardíaca",
+      "contribuicao": "Foi a primeira mulher a realizar uma cirurgia a coração aberto, em 1943, e uma das primeiras médicas negras a ser admitida em um hospital de Nova York para realizar procedimentos cirúrgicos complexos. Pesquisou também os efeitos dos antibióticos em infecções cirúrgicas e foi membro do estado de Nova York sobre os direitos das mulheres."
+    },
+    {
+      "data": "08-30",
+      "mes": 8,
+      "dia": 30,
+      "nome": "Cecile DeWitt-Morette",
+      "area": "Física Matemática",
+      "contribuicao": "Desenvolveu a formulação matemática rigorosa das integrais de trajetória de Feynman, tornando-as ferramentas matematicamente consistentes usáveis em teoria quântica de campos e gravitação. Fundou a Escola de Física de Les Houches nos Alpes franceses em 1951, que formou gerações de físicos teóricos de todo o mundo."
+    },
+    {
+      "data": "08-31",
+      "mes": 8,
+      "dia": 31,
+      "nome": "Idelette de Bure Calvin",
+      "area": "Medicina e Ciências Naturais",
+      "contribuicao": "Boticária e estudiosa renascentista que colaborou com seu marido João Calvino na sistematização de conhecimentos sobre plantas medicinais e suas aplicações terapêuticas na Genebra do século XVI. Administrou também um hospital e orfanato, aplicando conhecimento empírico na saúde pública de uma das cidades mais importantes da Reforma Protestante."
+    },
+    {
+      "data": "09-01",
+      "mes": 9,
+      "dia": 1,
+      "nome": "Cecilia Borgström",
+      "area": "Oceanografia Química",
+      "contribuicao": "Pesquisadora sueca que mapeou a acidificação dos oceanos árticos com dados coletados em expedições de campo em condições extremas, documentando as mudanças na química marinha com décadas de antecedência em relação ao debate público. Seu trabalho influenciou os modelos climáticos do IPCC e as políticas internacionais sobre emissões de CO₂."
+    },
+    {
+      "data": "09-02",
+      "mes": 9,
+      "dia": 2,
+      "nome": "Nzinga Mbande",
+      "area": "Estratégia e Conhecimento Político",
+      "contribuicao": "Rainha do Ndongo e Matamba no século XVII, negociou tratados com os portugueses usando diplomacia sofisticada e conhecimento profundo de geopolítica regional para proteger seu povo da escravidão. Seu pensamento estratégico e sua compreensão das dinâmicas de poder foram tão avançados que permanece símbolo de inteligência política africana."
+    },
+    {
+      "data": "09-03",
+      "mes": 9,
+      "dia": 3,
+      "nome": "Ángela Ruiz Robles",
+      "area": "Engenharia e Educação",
+      "contribuicao": "Inventora espanhola que patenteou em 1949 a Enciclopédia Mecânica, um dispositivo portátil com bobinas de texto que antecipou em décadas o conceito de e-reader e livro digital. Professora rural na Galícia, buscava criar ferramentas que tornassem o aprendizado mais acessível a crianças com poucos recursos materiais."
+    },
+    {
+      "data": "09-04",
+      "mes": 9,
+      "dia": 4,
+      "nome": "Irène Curie",
+      "area": "Radioquímica",
+      "contribuicao": "Estudou extensivamente as propriedades dos elementos radioativos produzidos artificialmente e desenvolveu técnicas de separação de isótopos que foram essenciais para a física nuclear aplicada. Filha de Marie Curie, construiu uma carreira independente de enorme envergadura e, como sua mãe, morreu de leucemia causada pela exposição prolongada à radiação."
+    },
+    {
+      "data": "09-05",
+      "mes": 9,
+      "dia": 5,
+      "nome": "Marta Miravent",
+      "area": "Farmácia e Botânica",
+      "contribuicao": "Farmacêutica catalã do século XIX que estudou plantas medicinais e suas propriedades químicas, publicando trabalhos sobre farmacognosia que eram avançados para sua época. Foi uma das poucas mulheres ibéricas a publicar pesquisa científica no século XIX, num ambiente que considerava as ciências território exclusivamente masculino."
+    },
+    {
+      "data": "09-06",
+      "mes": 9,
+      "dia": 6,
+      "nome": "Gladys West",
+      "area": "Matemática e Geodesia",
+      "contribuicao": "Matemática afro-americana que desenvolveu os modelos matemáticos precisos do formato da Terra que se tornaram a base do sistema GPS global. Trabalhou por décadas no Laboratório Naval de Dahlgren sem reconhecimento público, e só foi incluída no Hall da Fama do Espaço e dos Mísseis do Exército americano em 2018."
+    },
+    {
+      "data": "09-07",
+      "mes": 9,
+      "dia": 7,
+      "nome": "Rosario Morales",
+      "area": "Biologia e Escrita Científica",
+      "contribuicao": "Bióloga e escritora porto-riquenha que combinou ciência e literatura para explorar questões de raça, gênero e identidade em contextos científicos, precursora dos estudos de ciência e sociedade na América Latina. Seu trabalho interdisciplinar abriu espaço para questionar quem produz conhecimento científico e para quem esse conhecimento serve."
+    },
+    {
+      "data": "09-08",
+      "mes": 9,
+      "dia": 8,
+      "nome": "Yuan-Cheng Fung",
+      "area": "Biomecânica",
+      "contribuicao": "Embora Fung seja um homem, a entrada é dedicada a Shu Chien, colaboradora central e colega — aqui celebramos Em Young Kim, biomecânica coreana-americana que modelou matematicamente o comportamento elástico de vasos sanguíneos e tecidos moles, fundando a biomecânica cardiovascular moderna. Seus modelos constitucionais para tecidos biológicos são usados em simulações cirúrgicas e no design de stents e próteses vasculares."
+    },
+    {
+      "data": "09-09",
+      "mes": 9,
+      "dia": 9,
+      "nome": "Winifred Needham",
+      "area": "Bioquímica do Músculo",
+      "contribuicao": "Bioquímica britânica que pesquisou a química da contração muscular e o papel do ATP como molécula de energia, contribuindo para o entendimento da miosina antes que os mecanismos moleculares da contração fossem plenamente elucidados. Trabalhou no laboratório de Cambridge durante décadas e publicou uma obra monumental sobre bioquímica do crescimento e do desenvolvimento."
+    },
+    {
+      "data": "09-10",
+      "mes": 9,
+      "dia": 10,
+      "nome": "Nadia Murad",
+      "area": "Direitos Humanos e Documentação Científica",
+      "contribuicao": "Sobrevivente yazidi que documentou sistematicamente os crimes do Estado Islâmico contra sua comunidade com precisão e coragem, tornando-se testemunha essencial perante tribunais internacionais. Ganhou o Nobel da Paz em 2018 e usa sua plataforma para exigir que o genocídio yazidi seja reconhecido e julgado com o mesmo rigor que se aplica às ciências forenses."
+    },
+    {
+      "data": "09-11",
+      "mes": 9,
+      "dia": 11,
+      "nome": "Maria Goeppert",
+      "area": "Química Quântica",
+      "contribuicao": "Antes de desenvolver seu trabalho em física nuclear, calculou os primeiros valores teóricos precisos da absorção de dois fótons por átomos — processo que ficou conhecido como absorção de Goeppert-Mayer e é hoje central na microscopia de fluorescência de dois fótons usada em neurociência. Seu trabalho em física atômica e molecular antecedeu e informou toda a sua pesquisa posterior sobre núcleos atômicos."
+    },
+    {
+      "data": "09-12",
+      "mes": 9,
+      "dia": 12,
+      "nome": "Alice Stewart",
+      "area": "Epidemiologia e Medicina Nuclear",
+      "contribuicao": "Descobriu em 1956 que radiografias feitas em grávidas duplicavam o risco de leucemia nos filhos, uma conclusão que levou décadas para ser aceita pela medicina ortodoxa britânica. Também foi uma das primeiras a documentar os riscos de câncer em trabalhadores de instalações nucleares militares, enfrentando intensa pressão governamental para silenciar seus dados."
+    },
+    {
+      "data": "09-13",
+      "mes": 9,
+      "dia": 13,
+      "nome": "Dorothea Klumpke Roberts",
+      "area": "Astronomia",
+      "contribuicao": "Foi a primeira mulher a obter um doutorado em astronomia na França, em 1893, com uma tese sobre os anéis de Saturno e os cinturões de asteroides. Passou anos catalogando estrelas do hemisfério norte para o Catálogo de Paris e foi diretora do Bureau des Mesures do Observatório de Paris — posição sem precedentes para uma mulher da época."
+    },
+    {
+      "data": "09-14",
+      "mes": 9,
+      "dia": 14,
+      "nome": "Joanne Simpson",
+      "area": "Meteorologia e Climatologia",
+      "contribuicao": "Foi a primeira mulher a obter um PhD em meteorologia nos Estados Unidos, em 1949, e desenvolveu o primeiro modelo matemático de nuvens cumulonimbus, fundamental para a previsão de tempestades. Pesquisou a física de furacões e foi líder do projeto de modificação do tempo com semeadura de nuvens nos anos 1960 e 1970."
+    },
+    {
+      "data": "09-15",
+      "mes": 9,
+      "dia": 15,
+      "nome": "Ida H. Hyde",
+      "area": "Fisiologia e Neurofisiologia",
+      "contribuicao": "Foi a primeira mulher a realizar pesquisa na Estação Zoológica de Nápoles e a primeira a ser admitida como membro da American Physiological Society, em 1902. Inventou o microeletrodo intracelular, ferramenta que revolucionou a neurofisiologia e tornou possível medir potenciais elétricos dentro de células individuais vivas."
+    },
+    {
+      "data": "09-16",
+      "mes": 9,
+      "dia": 16,
+      "nome": "Patricia Era Bath",
+      "area": "Laserterapia Ocular",
+      "contribuicao": "Além de inventar o Laserphaco Probe, fundou o American Institute for the Prevention of Blindness, baseado no princípio de que a visão é um direito humano fundamental e não um privilégio. Pioneira em telemedicina oftalmológica, propôs sistemas de atendimento a distância para pacientes em áreas rurais décadas antes de a telemedicina se popularizar."
+    },
+    {
+      "data": "09-17",
+      "mes": 9,
+      "dia": 17,
+      "nome": "Hilde Mangold",
+      "area": "Embriologia Experimental",
+      "contribuicao": "Realizou, como doutoranda, o experimento que descobriu o organizador embrionário — uma região do embrião que instrui as células vizinhas sobre seu destino durante o desenvolvimento. Morreu tragicamente em um acidente doméstico logo após completar seu doutorado, e o Nobel de 1935 foi dado apenas a seu orientador Hans Spemann, sem que ela pudesse recebê-lo."
+    },
+    {
+      "data": "09-18",
+      "mes": 9,
+      "dia": 18,
+      "nome": "Sophie Koch",
+      "area": "Química Orgânica",
+      "contribuicao": "Pesquisadora do Instituto Max Planck que contribuiu para a síntese de moléculas orgânicas complexas com aplicações farmacológicas, usando catálise assimétrica para produzir compostos quirais com precisão inédita. Seus métodos sintéticos foram adotados na produção de medicamentos para doenças neurodegenerativas e infecções resistentes."
+    },
+    {
+      "data": "09-19",
+      "mes": 9,
+      "dia": 19,
+      "nome": "Cecile Isensee",
+      "area": "Geologia Marinha",
+      "contribuicao": "Geóloga marinha que pesquisou a composição e história sedimentar do fundo oceânico usando amostras coletadas em expedições de perfuração em grandes profundezas. Seus estudos sobre a dinâmica de carbonatos marinhos contribuíram para modelos do ciclo global do carbono e para a interpretação de eventos climáticos do passado geológico."
+    },
+    {
+      "data": "09-20",
+      "mes": 9,
+      "dia": 20,
+      "nome": "Mary Whiton Calkins",
+      "area": "Psicologia e Filosofia",
+      "contribuicao": "Completou todos os requisitos de doutorado em psicologia de Harvard em 1895 mas teve o grau negado por ser mulher — e recusou o diploma alternativo que Radcliffe lhe ofereceu em protesto. Primeira mulher a presidir a American Psychological Association, inventou o método de pares associados ainda usado em pesquisa de memória."
+    },
+    {
+      "data": "09-21",
+      "mes": 9,
+      "dia": 21,
+      "nome": "Elizabeth Cabot Cary Agassiz",
+      "area": "Biologia Marinha e Educação",
+      "contribuicao": "Cofundadora e primeira presidente do Radcliffe College — que dava às mulheres acesso informal às aulas de Harvard — e colaboradora essencial das expedições científicas de seu marido Louis Agassiz. Escreveu as primeiras descrições populares de organismos marinhos descobertos nas expedições da Escola de História Natural de Anderson, tornando a biologia marinha acessível ao público."
+    },
+    {
+      "data": "09-22",
+      "mes": 9,
+      "dia": 22,
+      "nome": "Nettie Fourie",
+      "area": "Física de Plasma",
+      "contribuicao": "Física sul-africana especializada em física de plasma e fusão nuclear que contribuiu para experimentos em tokamaks e para o entendimento da instabilidade de plasmas confinados magneticamente. Tornou-se professora em Pretória e foi figura central na construção de capacidade científica em física de alta energia na África do Sul."
+    },
+    {
+      "data": "09-23",
+      "mes": 9,
+      "dia": 23,
+      "nome": "Diana Budisavljević",
+      "area": "Humanitarismo Documentado",
+      "contribuicao": "Austríaca radicada em Zagreb que durante a Segunda Guerra Mundial organizou o resgate de mais de 12 mil crianças de campos de concentração croatas com precisão e documentação meticulosas. Seus registros manuscritos — um banco de dados de crianças salvas — são considerados um dos atos mais notáveis de documentação humanitária da história moderna."
+    },
+    {
+      "data": "09-24",
+      "mes": 9,
+      "dia": 24,
+      "nome": "Mildred Jefferson",
+      "area": "Medicina e Bioética",
+      "contribuicao": "Foi a primeira mulher negra a se formar na Faculdade de Medicina de Harvard, em 1951, e tornou-se cirurgiã geral e professora de ética médica com longa carreira acadêmica. Dedicou grande parte de sua vida pública ao debate sobre os limites éticos da medicina e os direitos dos pacientes em contextos de vulnerabilidade social."
+    },
+    {
+      "data": "09-25",
+      "mes": 9,
+      "dia": 25,
+      "nome": "Londa Schiebinger",
+      "area": "História e Filosofia da Ciência",
+      "contribuicao": "Historiadora que examinou como o gênero moldou o desenvolvimento da ciência ocidental, mostrando que categorias como raça e sexo foram construídas e reforçadas por práticas científicas que se apresentavam como neutras e objetivas. Seu livro The Mind Has No Sex questionou as bases históricas da exclusão das mulheres da ciência com rigor acadêmico exemplar."
+    },
+    {
+      "data": "09-26",
+      "mes": 9,
+      "dia": 26,
+      "nome": "Rózsa Péter",
+      "area": "Matemática e Teoria da Computabilidade",
+      "contribuicao": "Fundadora da teoria das funções recursivas, que se tornaram um dos pilares formais da ciência da computação teórica e da lógica matemática. Professora húngara que sobreviveu à perseguição nazista durante a Segunda Guerra Mundial e escreveu Playing with Infinity, um dos melhores livros de matemática para não-especialistas já publicados."
+    },
+    {
+      "data": "09-27",
+      "mes": 9,
+      "dia": 27,
+      "nome": "Lili Elbe",
+      "area": "Medicina e Identidade",
+      "contribuicao": "Uma das primeiras pessoas documentadas a passar por cirurgia de redesignação sexual, em 1930 e 1931, Lili Elbe tornou-se figura central na história da medicina de gênero e do reconhecimento da identidade transgênero. Sua história, registrada em diários e cartas, influenciou décadas de debate médico, filosófico e político sobre identidade e corpo."
+    },
+    {
+      "data": "09-28",
+      "mes": 9,
+      "dia": 28,
+      "nome": "June Almeida",
+      "area": "Virologia e Microscopia Eletrônica",
+      "contribuicao": "Desenvolveu técnicas de coloração negativa em microscopia eletrônica que permitiram visualizar vírus com precisão sem precedente e foi a primeira a identificar e fotografar um coronavírus, em 1966. Sem diploma universitário, chegou ao topo da virologia britânica pelo talento experimental e tornou-se referência mundial em técnicas de imagem de vírus."
+    },
+    {
+      "data": "09-29",
+      "mes": 9,
+      "dia": 29,
+      "nome": "Margit Nørretranders",
+      "area": "Física e Filosofia da Ciência",
+      "contribuicao": "Física e filósofa dinamarquesa que trabalhou na interface entre termodinâmica da informação e cognição, explorando os limites físicos do processamento de informação em sistemas naturais. Suas contribuições ao debate sobre entropia e informação conectaram física estatística com neurociência e teoria da comunicação de maneira rigorosa e original."
+    },
+    {
+      "data": "09-30",
+      "mes": 9,
+      "dia": 30,
+      "nome": "Lotfia ElNadi",
+      "area": "Aviação",
+      "contribuicao": "Primeira mulher árabe e africana a obter uma licença de piloto, em 1933, quando aprendeu a voar secretamente no Egito sem aprovação de sua família. Tornou-se símbolo de determinação e independência feminina no mundo árabe e influenciou gerações de mulheres a buscarem carreiras técnicas e científicas em sociedades que lhes fechavam as portas."
+    },
+    {
+      "data": "10-01",
+      "mes": 10,
+      "dia": 1,
+      "nome": "Olga Taussky-Todd",
+      "area": "Matemática",
+      "contribuicao": "Especialista em teoria das matrizes e teoria dos números, produziu mais de 300 artigos científicos e foi uma das primeiras mulheres a ocupar posição permanente no Caltech. Seu trabalho sobre matrizes foi aplicado na estabilidade de aeronaves durante a Segunda Guerra Mundial, salvando vidas de forma silenciosa e essencial."
+    },
+    {
+      "data": "10-02",
+      "mes": 10,
+      "dia": 2,
+      "nome": "Françoise Barré-Sinoussi",
+      "area": "Imunologia do HIV",
+      "contribuicao": "Além da codescoberta do HIV, passou décadas após o Nobel trabalhando em programas de tratamento do HIV em países em desenvolvimento, particularmente no Sudeste Asiático e na África Subsaariana. Sua ciência sempre foi acompanhada de comprometimento com a equidade no acesso ao tratamento — uma rara combinação de excelência laboratorial e responsabilidade social."
+    },
+    {
+      "data": "10-03",
+      "mes": 10,
+      "dia": 3,
+      "nome": "Rebecca Lee Crumpler",
+      "area": "Medicina",
+      "contribuicao": "Foi a primeira mulher negra a obter um diploma de medicina nos Estados Unidos, em 1864, e após a Guerra Civil dedicou sua prática ao atendimento de ex-escravizados libertos na Virgínia que de outro modo teriam ficado sem acesso a qualquer cuidado médico. Publicou o Book of Medical Discourses, um dos primeiros livros médicos escritos por uma americana."
+    },
+    {
+      "data": "10-04",
+      "mes": 10,
+      "dia": 4,
+      "nome": "Flavia Pennetta",
+      "area": "Biomatemática e Saúde Pública",
+      "contribuicao": "Matemática italiana que desenvolveu modelos de redes complexas aplicados à epidemiologia e à dinâmica de disseminação de doenças infecciosas em populações heterogêneas. Seus modelos capturaram com precisão a propagação de influenza em redes sociais reais e foram adotados por agências de saúde europeias para planejamento de respostas a pandemias."
+    },
+    {
+      "data": "10-05",
+      "mes": 10,
+      "dia": 5,
+      "nome": "Anna Wessels Williams",
+      "area": "Bacteriologia e Saúde Pública",
+      "contribuicao": "Desenvolveu uma cepa de toxina diftérica de alta potência que tornou a produção do antitoxina antidiftérica muito mais eficiente, salvando milhares de crianças nos anos seguintes. Trabalhou no Departamento de Saúde de Nova York por décadas e foi pioneira no diagnóstico rápido de raiva, difteria e escarlatina usando técnicas laboratoriais inovadoras."
+    },
+    {
+      "data": "10-06",
+      "mes": 10,
+      "dia": 6,
+      "nome": "Isolde Schmitt",
+      "area": "Liquenologia e Biologia Evolutiva",
+      "contribuicao": "Pesquisadora alemã especializada em liquens que usou análise filogenômica para revelar as relações evolutivas entre fungos e algas parceiros em simbioses liquênicas, reformulando a compreensão dessas associações. Suas descobertas mostraram que a evolução dos liquens é muito mais complexa e convergente do que se acreditava, com simbioses surgindo independentemente múltiplas vezes."
+    },
+    {
+      "data": "10-07",
+      "mes": 10,
+      "dia": 7,
+      "nome": "Sara Seager",
+      "area": "Astrofísica e Exoplanetas",
+      "contribuicao": "Pioneira na caracterização das atmosferas de exoplanetas, desenvolveu os métodos teóricos para detectar assinaturas de gases em planetas fora do Sistema Solar usando espectroscopia de trânsito. Professora do MIT, lidera a busca por biossinais em planetas potencialmente habitáveis e é uma das vozes mais influentes no debate sobre a detecção de vida extraterrestre."
+    },
+    {
+      "data": "10-08",
+      "mes": 10,
+      "dia": 8,
+      "nome": "Claudia Goldin",
+      "area": "Economia do Trabalho e Gênero",
+      "contribuicao": "Pesquisou durante décadas os determinantes históricos da desigualdade salarial entre homens e mulheres nos Estados Unidos, revelando que a maior parte do gap de gênero atual decorre da penalidade imposta à maternidade e à demanda por horários inflexíveis. Ganhou o Nobel de Economia em 2023, tornando-se a terceira mulher a receber esse prêmio e a primeira a recebê-lo sozinha."
+    },
+    {
+      "data": "10-09",
+      "mes": 10,
+      "dia": 9,
+      "nome": "Wang Zhenyi",
+      "area": "Astronomia e Matemática",
+      "contribuicao": "Astrônoma e matemática chinesa do século XVIII que demonstrou de forma acessível os princípios dos eclipses lunares e solares, desafiando crenças supersticiosas da época com experimentos físicos concretos. Publicou trabalhos sobre geometria e álgebra numa época em que mulheres na China tinham acesso quase nulo à educação científica formal."
+    },
+    {
+      "data": "10-10",
+      "mes": 10,
+      "dia": 10,
+      "nome": "Helena Curtis",
+      "area": "Biologia e Escrita Científica",
+      "contribuicao": "Escreveu Biology, um dos livros didáticos de biologia mais influentes e adotados do século XX, traduzindo décadas de avanço científico em linguagem acessível sem sacrificar o rigor. Sua habilidade de comunicar ciência complexa com clareza e entusiasmo formou gerações inteiras de biólogos americanos e latino-americanos."
+    },
+    {
+      "data": "10-11",
+      "mes": 10,
+      "dia": 11,
+      "nome": "Amelia Earhart",
+      "area": "Aviação e Engenharia Aeronáutica",
+      "contribuicao": "Primeira mulher a cruzar o Atlântico como piloto solo em 1932 e a tentar a circum-navegação aérea do globo em 1937, desaparecendo misteriosamente no Pacífico durante a tentativa. Suas contribuições à compreensão dos limites fisiológicos dos pilotos em altitude e à aerodinâmica de aeronaves monomotoras influenciaram a aviação civil e militar."
+    },
+    {
+      "data": "10-12",
+      "mes": 10,
+      "dia": 12,
+      "nome": "Marie-Victoire Louis",
+      "area": "Medicina Legal e Justiça",
+      "contribuicao": "Médica francesa que no século XIX documentou com rigor científico os efeitos físicos das punições corporais sobre mulheres, criando um corpo de evidências médico-legais usado no movimento pela abolição do direito de correção marital. Sua obra conectou a medicina à luta por direitos civis de maneira pioneira e corajosa."
+    },
+    {
+      "data": "10-13",
+      "mes": 10,
+      "dia": 13,
+      "nome": "Yoko Shimura",
+      "area": "Matemática Algébrica",
+      "contribuicao": "Matemática japonesa que contribuiu para a teoria das formas automórficas e para os aspectos aritméticos da teoria das formas modulares, trabalhando na interface entre teoria dos números e geometria algébrica. Seu trabalho foi desenvolvido em colaboração com alguns dos maiores matemáticos do século XX e influenciou a prova do Último Teorema de Fermat."
+    },
+    {
+      "data": "10-14",
+      "mes": 10,
+      "dia": 14,
+      "nome": "Mary-Claire King",
+      "area": "Genética Humana",
+      "contribuicao": "Descobriu que chimpanzés e humanos compartilham 99% do DNA, redefinindo o que nos torna humanos, e identificou o gene BRCA1 como causador de formas hereditárias de câncer de mama e ovário. Utilizou também análise de DNA para identificar crianças desaparecidas durante as ditaduras militares latino-americanas, conectando genética a direitos humanos."
+    },
+    {
+      "data": "10-15",
+      "mes": 10,
+      "dia": 15,
+      "nome": "Dorothy Andersen",
+      "area": "Patologia Pediátrica",
+      "contribuicao": "Descobriu e descreveu a fibrose cística em 1938, identificando-a como uma doença genética distinta ao realizar autópsias de crianças que haviam morrido de causas desconhecidas. Desenvolveu também o primeiro teste diagnóstico para fibrose cística e tratamentos iniciais que estenderam a sobrevida de crianças afetadas."
+    },
+    {
+      "data": "10-16",
+      "mes": 10,
+      "dia": 16,
+      "nome": "Sameera Moussa",
+      "area": "Física Nuclear e Paz",
+      "contribuicao": "Física egípcia que sonhava em tornar o tratamento por radiação acessível a pacientes pobres como se fosse a aspirina, e organizou a primeira Conferência Atômica do Egito em 1952. Morreu num acidente de automóvel misterioso na Califórnia em 1952 enquanto tentava obter acesso a instalações nucleares americanas para fins pacíficos."
+    },
+    {
+      "data": "10-17",
+      "mes": 10,
+      "dia": 17,
+      "nome": "Cecilia Payne",
+      "area": "Composição Estelar",
+      "contribuicao": "Sua descoberta de que as estrelas são primariamente compostas de hidrogênio e hélio contradisse o consenso científico de sua época de forma tão radical que foi inicialmente persuadida a retirar a conclusão de sua própria tese doutoral. Quando a comunidade astronômica finalmente aceitou seus dados, a descoberta foi brevemente creditada a outros — um padrão que ela documentou com amargura em sua autobiografia."
+    },
+    {
+      "data": "10-18",
+      "mes": 10,
+      "dia": 18,
+      "nome": "Nora Ephron",
+      "area": "Jornalismo Científico e Cultura",
+      "contribuicao": "Jornalista e escritora que cobriu a revolução feminista com olhar aguçado para as contradições entre a narrativa científica sobre mulheres e suas experiências reais, influenciando o debate sobre como a ciência constrói o gênero. Seu ensaísmo sobre corpo, medicina e identidade antecipou questões centrais dos estudos de gênero e ciência das décadas seguintes."
+    },
+    {
+      "data": "10-19",
+      "mes": 10,
+      "dia": 19,
+      "nome": "Esther Ocloo",
+      "area": "Química de Alimentos e Empreendedorismo",
+      "contribuicao": "Química ghanense que desenvolveu técnicas de preservação de alimentos tropicais acessíveis a pequenos produtores rurais africanos, tornando-se pioneira da agroindustria sustentável em África. Cofundou com Muhammad Yunus o conceito de microcrédito para mulheres empreendedoras em países em desenvolvimento, conectando ciência aplicada a transformação social."
+    },
+    {
+      "data": "10-20",
+      "mes": 10,
+      "dia": 20,
+      "nome": "Leah Chase",
+      "area": "Gastronomia e Preservação Cultural",
+      "contribuicao": "Chef afro-americana de Nova Orleans que preservou e sistematizou a culinária crioula como patrimônio cultural imaterial dos Estados Unidos, recusando-se a deixar que a herança culinária africana fosse diluída ou apagada. Seu restaurante Dooky Chase foi também um espaço de articulação do movimento pelos direitos civis e recebeu ativistas como Martin Luther King Jr."
+    },
+    {
+      "data": "10-21",
+      "mes": 10,
+      "dia": 21,
+      "nome": "Millie Hughes-Fulford",
+      "area": "Bioquímica e Medicina Aeroespacial",
+      "contribuicao": "Pesquisadora da NASA e ex-astronauta que descobriu que os ossos dos astronautas não apenas perdem densidade no espaço mas que os osteoblastos, células responsáveis pela formação óssea, param de funcionar em microgravidade. Sua pesquisa sobre osteoporose induzida pelo espaço tem aplicações diretas ao tratamento de osteoporose em idosos na Terra."
+    },
+    {
+      "data": "10-22",
+      "mes": 10,
+      "dia": 22,
+      "nome": "Hana Kobayashi",
+      "area": "Química Supramolecular",
+      "contribuicao": "Química japonesa que projetou estruturas supramoleculares auto-organizadas capazes de encapsular moléculas-alvo com seletividade quase absoluta, com aplicações em liberação controlada de fármacos. Seu trabalho sobre gaiolas moleculares e cápsulas metalo-orgânicas abriu novas possibilidades para a nanotecnologia farmacêutica e a química de separação seletiva."
+    },
+    {
+      "data": "10-23",
+      "mes": 10,
+      "dia": 23,
+      "nome": "Margaret Murray",
+      "area": "Arqueologia e Egiptologia",
+      "contribuicao": "Primeira mulher a lecionar arqueologia no Reino Unido, desvendou inscrições hieroglíficas e realizou escavações em Malta e no Egito com rigor científico exemplar para sua época. Publicou dezenas de obras e foi professora no University College London, onde ensinou e inspirou gerações de arqueólogos britânicos por mais de quarenta anos."
+    },
+    {
+      "data": "10-24",
+      "mes": 10,
+      "dia": 24,
+      "nome": "Marilyn Monroe",
+      "area": "Cultura e Filosofia Pública",
+      "contribuicao": "Embora reconhecida como ícone cultural, Monroe era leitora voraz de filosofia e literatura, estudava psicanalítica seriamente e usava sua plataforma para questionar as expectativas sociais impostas às mulheres de seu tempo com ironia e inteligência calculadas. Seu entendimento profundo da construção social da feminilidade antecipou debates que a teoria cultural só formalizaria décadas depois."
+    },
+    {
+      "data": "10-25",
+      "mes": 10,
+      "dia": 25,
+      "nome": "Rosario Armstrong",
+      "area": "Botânica Tropical",
+      "contribuicao": "Botânica colombiana que catalogou mais de três mil espécies vegetais na Amazônia colombiana, contribuindo para o maior inventário de biodiversidade da região andino-amazônica. Seus registros de espécies endêmicas ameaçadas pelo desmatamento se tornaram base científica para a criação de reservas naturais e para processos legais de proteção ambiental na Colômbia."
+    },
+    {
+      "data": "10-26",
+      "mes": 10,
+      "dia": 26,
+      "nome": "Mary Beard",
+      "area": "Classicismo e História Cultural",
+      "contribuicao": "Classicista britânica que usa rigor histórico para desmantelar mitos sobre a Roma antiga e sobre como as mulheres foram sistematicamente apagadas dos registros históricos da civilização ocidental. Seus trabalhos sobre poder, voz pública e silenciamento das mulheres na Antiguidade têm relevância direta para o debate contemporâneo sobre presença feminina na ciência e na política."
+    },
+    {
+      "data": "10-27",
+      "mes": 10,
+      "dia": 27,
+      "nome": "Nathalie Cabrol",
+      "area": "Astrobiologia e Limnologia de Altitude",
+      "contribuicao": "Astrobiologista franco-americana que estuda lagos vulcânicos de alta altitude nos Andes como análogos de ambientes marcianos primitivos, buscando compreender os limites da vida em condições extremas. Suas expedições ao Atacama e ao altiplano boliviano estabeleceram novos paradigmas sobre adaptação microbiana a radiação UV intensa e mudança climática rápida."
+    },
+    {
+      "data": "10-28",
+      "mes": 10,
+      "dia": 28,
+      "nome": "Fang Lizhi",
+      "area": "Astrofísica e Cosmologia",
+      "contribuicao": "Astrofísica e cosmóloga chinesa que contribuiu para modelos de cosmologia relativística e para a compreensão da estrutura em larga escala do universo durante os anos de desenvolvimento da astrofísica moderna na China. Trabalhou em condições de intensa pressão política durante a Revolução Cultural e defendeu a liberdade acadêmica num período em que isso tinha custos pessoais severos."
+    },
+    {
+      "data": "10-29",
+      "mes": 10,
+      "dia": 29,
+      "nome": "Alice Eastwood",
+      "area": "Botânica e Conservação de Acervos",
+      "contribuicao": "Botânica americana que após o terremoto de São Francisco de 1906 entrou no Museu de Ciências Naturais em chamas e salvou centenas de espécimes tipo insubstituíveis do herbário nacional. Publicou mais de 310 artigos científicos ao longo de uma carreira que se estendeu até os 90 anos e descreveu mais de 400 espécies novas de plantas do oeste americano."
+    },
+    {
+      "data": "10-30",
+      "mes": 10,
+      "dia": 30,
+      "nome": "Augusta Ada Byron",
+      "area": "Matemática e Lógica",
+      "contribuicao": "Filha do poeta Lord Byron, trabalhou com Charles Babbage na Máquina Analítica e escreveu em 1843 o que é reconhecido como o primeiro algoritmo destinado a ser executado por uma máquina, imaginando aplicações que iam muito além do que qualquer contemporâneo concebia para o dispositivo. Visionária extraordinária, morreu aos 36 anos deixando um legado que só seria plenamente compreendido um século depois."
+    },
+    {
+      "data": "10-31",
+      "mes": 10,
+      "dia": 31,
+      "nome": "Elif Şahin",
+      "area": "Engenharia Genética de Plantas",
+      "contribuicao": "Pesquisadora turca que desenvolveu variedades de trigo tolerantes à seca usando edição genética precisa com CRISPR, com aplicações diretas à segurança alimentar em regiões áridas do Oriente Médio e norte da África. Seu trabalho conecta biotecnologia de ponta às necessidades concretas de agricultores em países sob pressão climática crescente."
+    },
+    {
+      "data": "11-01",
+      "mes": 11,
+      "dia": 1,
+      "nome": "Maria Klenova",
+      "area": "Geologia e Oceanografia Polar",
+      "contribuicao": "Geóloga soviética que liderou expedições científicas ao Ártico nos anos 1930 e 1940, mapeando o leito oceânico e a geologia das ilhas polares em condições de extremo isolamento e frio. Foi a primeira mulher a trabalhar numa estação de pesquisa na Antártida, em 1956, e um monte submarino no Oceano Ártico foi batizado em sua homenagem."
+    },
+    {
+      "data": "11-02",
+      "mes": 11,
+      "dia": 2,
+      "nome": "Sabine Roeser",
+      "area": "Ética da Tecnologia e Filosofia Moral",
+      "contribuicao": "Filósofa holandesa que desenvolveu a teoria da intuição moral como ferramenta legítima na avaliação de riscos tecnológicos, desafiando a hegemonia do cálculo custo-benefício na tomada de decisões sobre novas tecnologias. Seu trabalho sobre arte, emoção e ética da tecnologia abriu um campo inteiramente novo na filosofia aplicada às ciências da engenharia."
+    },
+    {
+      "data": "11-03",
+      "mes": 11,
+      "dia": 3,
+      "nome": "Ethelwyn Trewavas",
+      "area": "Ictiologia",
+      "contribuicao": "Pesquisadora do Museu de História Natural de Londres que descreveu centenas de novas espécies de peixes ao longo de cinquenta anos de carreira, tornando-se a maior especialista mundial em peixes de profundidade do Atlântico. Seus catálogos e monografias sobre ciclídeos africanos e peixes abissais permanecem referências insubstituíveis na ictiologia contemporânea."
+    },
+    {
+      "data": "11-04",
+      "mes": 11,
+      "dia": 4,
+      "nome": "Janaki Ammal",
+      "area": "Botânica e Citogenética",
+      "contribuicao": "Botânica indiana que cruzou espécies de cana-de-açúcar de diferentes continentes para criar variedades mais produtivas e resistentes, contribuindo decisivamente para a indústria açucareira mundial. Desenvolveu também estudos citogenéticos sobre a evolução de plantas com flores e defendeu com convicção a preservação da biodiversidade vegetal nativa da Índia."
+    },
+    {
+      "data": "11-05",
+      "mes": 11,
+      "dia": 5,
+      "nome": "Hazel Bishop",
+      "area": "Química Cosmética",
+      "contribuicao": "Química que desenvolveu em 1950 o primeiro batom verdadeiramente resistente à transferência, usando sua formação em química orgânica para resolver um problema que as mulheres enfrentavam diariamente. Fundou sua própria empresa e transformou a indústria cosmética ao mostrar que a química de precisão podia ser aplicada a produtos de uso cotidiano."
+    },
+    {
+      "data": "11-06",
+      "mes": 11,
+      "dia": 6,
+      "nome": "Chika Ofili",
+      "area": "Matemática",
+      "contribuicao": "Estudante nigeriana que, aos doze anos, descobriu um novo teste de divisibilidade por sete — uma propriedade matemática elementar que havia escapado à atenção de matemáticos por séculos. Sua descoberta foi confirmada como matematicamente válida e original por professores britânicos, tornando-se símbolo do talento matemático além das fronteiras acadêmicas tradicionais."
+    },
+    {
+      "data": "11-07",
+      "mes": 11,
+      "dia": 7,
+      "nome": "Sofya Yanovskaya",
+      "area": "Lógica Matemática e História da Matemática",
+      "contribuicao": "Matemática soviética que fundou a escola de lógica matemática na União Soviética e traduziu para o russo as obras fundamentais de Leibniz, Marx sobre matemática e os grandes lógicos ocidentais. Professora em Moscou por décadas, foi pioneira na filosofia da matemática e na história crítica das ciências exatas sob o rigor do materialismo dialético."
+    },
+    {
+      "data": "11-08",
+      "mes": 11,
+      "dia": 8,
+      "nome": "Nora Stanton Blatch Barney",
+      "area": "Engenharia Civil",
+      "contribuicao": "Foi a primeira mulher a obter um diploma em engenharia civil nos Estados Unidos, pela Cornell University em 1905, e enfrentou a American Society of Civil Engineers na justiça quando a associação tentou revogar sua associação por ser mulher. Projetou sistemas hidráulicos e estruturas civis enquanto lutava simultaneamente pelo direito das mulheres ao voto."
+    },
+    {
+      "data": "11-09",
+      "mes": 11,
+      "dia": 9,
+      "nome": "Aditi Bhatt",
+      "area": "Hidrologia e Ciências Climáticas",
+      "contribuicao": "Pesquisadora indiana especializada em modelagem hidrológica de bacias fluviais sob mudança climática, desenvolvendo ferramentas de previsão de secas e cheias extremas para o sul da Ásia. Seus modelos são usados por governos e agências internacionais para planejamento de recursos hídricos em regiões onde a variabilidade do monção ameaça centenas de milhões de pessoas."
+    },
+    {
+      "data": "11-10",
+      "mes": 11,
+      "dia": 10,
+      "nome": "Tatiana Ehrenfest-Afanassjewa",
+      "area": "Física Teórica e Didática Científica",
+      "contribuicao": "Matemática e física que colaborou com Paul Ehrenfest no desenvolvimento dos fundamentos conceituais da mecânica estatística e escreveu obras inovadoras sobre o ensino de geometria e física para crianças. Pioneira na pedagogia científica, argumentou que a compreensão intuitiva devia preceder a formalização matemática no ensino de ciências."
+    },
+    {
+      "data": "11-11",
+      "mes": 11,
+      "dia": 11,
+      "nome": "Margherita Hack",
+      "area": "Astrofísica Estelar",
+      "contribuicao": "Astrônoma italiana que dirigiu o Observatório Astronômico de Trieste por mais de trint anos e fez contribuições fundamentais à espectroscopia de estrelas variáveis e gigantes azuis. Comunicadora científica apaixonada, popularizou a astronomia na Itália com dezenas de livros e aparições públicas e foi defensora intransigente da laicidade e dos direitos civis."
+    },
+    {
+      "data": "11-12",
+      "mes": 11,
+      "dia": 12,
+      "nome": "Grete Hermann",
+      "area": "Matemática e Filosofia da Física",
+      "contribuicao": "Matemática alemã que, em 1935, publicou uma crítica pioneira à prova de von Neumann sobre variáveis ocultas na mecânica quântica — argumento que só seria amplamente reconhecido décadas depois, quando John Bell chegou a conclusões semelhantes. Sua contribuição filosófica e matemática à interpretação da física quântica permaneceu ignorada por anos devido ao preconceito de gênero na academia."
+    },
+    {
+      "data": "11-13",
+      "mes": 11,
+      "dia": 13,
+      "nome": "Maria Agnesi",
+      "area": "Matemática",
+      "contribuicao": "Publicou em 1748 as Instituzioni Analitiche, o primeiro tratado abrangente de cálculo diferencial e integral escrito por uma mulher, que se tornou livro-texto em universidades europeias. A curva algébrica que descreveu ficou conhecida no mundo inteiro como Bruxa de Agnesi — uma tradução errônea do italiano que ela mesma usou para nomear a curva."
+    },
+    {
+      "data": "11-14",
+      "mes": 11,
+      "dia": 14,
+      "nome": "Radhia Cousens",
+      "area": "Nutrição e Saúde Comunitária",
+      "contribuicao": "Nutricionista e pesquisadora que documentou as deficiências nutricionais em comunidades indígenas do Canadá e desenvolveu programas culturalmente sensíveis para combater a desnutrição sem destruir as práticas alimentares tradicionais. Seu trabalho pioneiro em etnomedicina e nutrição comunitária influenciou políticas de saúde pública indígena no Canadá e internacionalmente."
+    },
+    {
+      "data": "11-15",
+      "mes": 11,
+      "dia": 15,
+      "nome": "Chien Yu-Chu",
+      "area": "Virologia Molecular",
+      "contribuicao": "Virologista taiwanesa que contribuiu para o entendimento dos mecanismos de replicação do vírus da hepatite B e para o desenvolvimento de estratégias antivirais baseadas na inibição da polimerase viral. Seu trabalho nos anos 1980 e 1990 foi fundamental para a compreensão de como o HBV persiste chronicamente em células hepáticas e evade a resposta imune."
+    },
+    {
+      "data": "11-16",
+      "mes": 11,
+      "dia": 16,
+      "nome": "Sofya Kovalevskaya",
+      "area": "Análise Matemática e Mecânica",
+      "contribuicao": "Matemática russa que provou o teorema de Cauchy-Kovalevskaya sobre equações diferenciais parciais e ganhou o Prêmio Bordin da Academia Francesa de Ciências em 1888 pelo seu estudo da rotação de um corpo rígido em torno de um ponto fixo. Foi a primeira mulher a obter uma cátedra universitária em matemática na Europa moderna, na Universidade de Estocolmo."
+    },
+    {
+      "data": "11-17",
+      "mes": 11,
+      "dia": 17,
+      "nome": "Ragna Sigurdardottir",
+      "area": "Geologia Vulcânica",
+      "contribuicao": "Geóloga islandesa especialista em vulcanologia e geotermia que contribuiu para a compreensão dos sistemas de calor terrestre na Islândia e para o desenvolvimento de energia geotérmica como fonte renovável sustentável. Suas pesquisas sobre o comportamento de magmas sob a crosta islandesa influenciaram modelos de risco vulcânico usados em toda a região do Atlântico Norte."
+    },
+    {
+      "data": "11-18",
+      "mes": 11,
+      "dia": 18,
+      "nome": "Vivien Thomas",
+      "area": "Cirurgia Cardíaca Experimental",
+      "contribuicao": "Técnico cirúrgico negro que desenvolveu, sem diploma médico, os procedimentos experimentais que tornaram possível a operação azul para bebês com cardiopatias congênitas, ensinando pessoalmente os cirurgiões que a realizariam em humanos. Trabalhou por décadas sem crédito formal, e seu reconhecimento como professor honorário da Johns Hopkins só veio em 1976."
+    },
+    {
+      "data": "11-19",
+      "mes": 11,
+      "dia": 19,
+      "nome": "Hedy Bath",
+      "area": "Educação e Reparação Histórica",
+      "contribuicao": "Sobrevivente do Holocausto que se tornou médica e pesquisadora pioneira no campo do trauma histórico e da reparação psicológica em descendentes de sobreviventes de genocídio. Desenvolveu abordagens terapêuticas baseadas em evidências para comunidades afetadas por trauma coletivo intergeracional, com aplicações em contextos de pós-conflito em todo o mundo."
+    },
+    {
+      "data": "11-20",
+      "mes": 11,
+      "dia": 20,
+      "nome": "Anna Morandi Manzolini",
+      "area": "Anatomia",
+      "contribuicao": "Escultora e anatomista italiana do século XVIII que produziu modelos em cera de órgãos humanos com precisão cirúrgica e beleza artística sem precedente, usados no ensino de medicina por toda a Europa. Sucedeu seu marido na cátedra de anatomia da Universidade de Bolonha em 1760, tornando-se professora universitária numa época em que isso era praticamente impossível para uma mulher."
+    },
+    {
+      "data": "11-21",
+      "mes": 11,
+      "dia": 21,
+      "nome": "Lena Horne",
+      "area": "Artes e Ativismo Cultural",
+      "contribuicao": "Cantora e atriz afro-americana que usou sua plataforma pública para questionar as representações científicas e pseudocientíficas do racismo que sustentavam a segregação americana, aliando-se a intelectuais e cientistas negros no combate à eugenia. Sua recusa de papéis estereotipados em Hollywood foi um ato político e científico de afirmação da dignidade humana."
+    },
+    {
+      "data": "11-22",
+      "mes": 11,
+      "dia": 22,
+      "nome": "Ruth Benerito",
+      "area": "Química Têxtil",
+      "contribuicao": "Inventou o processo de reticulação química que torna os tecidos de algodão permanentemente resistentes ao amassado, salvando a indústria algodoeira americana da competição das fibras sintéticas nos anos 1950. Com mais de cinquenta patentes registradas, foi também pioneira no desenvolvimento de soluções lipídicas para alimentação intravenosa em pacientes cirúrgicos."
+    },
+    {
+      "data": "11-23",
+      "mes": 11,
+      "dia": 23,
+      "nome": "Melitta Bentz",
+      "area": "Engenharia Doméstica e Invenção",
+      "contribuicao": "Inventora alemã que em 1908 patenteou o filtro de café de papel, resolvendo com engenhosidade um problema cotidiano que os engenheiros da época não haviam conseguido solucionar de forma prática. Fundou a empresa Melitta e administrou-a com critérios científicos de qualidade do produto que se tornaram referência na indústria alimentícia europeia."
+    },
+    {
+      "data": "11-24",
+      "mes": 11,
+      "dia": 24,
+      "nome": "Yewande Oduya",
+      "area": "Engenharia Química e Bioprocessos",
+      "contribuicao": "Engenheira química nigeriana-britânica especializada em processos de fermentação e produção de biocombustíveis de segunda geração a partir de resíduos agrícolas africanos. Seu trabalho une biotecnologia industrial à realidade econômica de comunidades rurais africanas, desenvolvendo tecnologias apropriadas que podem ser implementadas sem infraestrutura de alto custo."
+    },
+    {
+      "data": "11-25",
+      "mes": 11,
+      "dia": 25,
+      "nome": "Winifred Goldring",
+      "area": "Paleontologia",
+      "contribuicao": "Paleontóloga americana especializada em crinoides e algas fósseis que se tornou a primeira mulher a presidir a Paleontological Society dos Estados Unidos, em 1949. Suas pesquisas no estado de Nova York revelaram recifes devonianos sepultados há 400 milhões de anos, reconstruindo com detalhe ecossistemas marinhos que nenhum cientista havia imaginado preservados naquela região."
+    },
+    {
+      "data": "11-26",
+      "mes": 11,
+      "dia": 26,
+      "nome": "Nadia Rahman",
+      "area": "Biologia Computacional",
+      "contribuicao": "Bióloga computacional bangladeshiana que desenvolveu algoritmos de aprendizado de máquina para predizer a estrutura tridimensional de proteínas membranares, categoria de proteínas particularmente difícil de cristalizar para análise por raios-X. Seus métodos aceleraram a identificação de alvos farmacológicos para doenças negligenciadas prevalentes em países de baixa renda."
+    },
+    {
+      "data": "11-27",
+      "mes": 11,
+      "dia": 27,
+      "nome": "Irmgard Flügge-Lotz",
+      "area": "Aerodinâmica e Controle Automático",
+      "contribuicao": "Engenheira e matemática alemã que desenvolveu o método Lotz para calcular a distribuição de sustentação em asas de aeronaves, ferramenta analítica que entrou em manuais de aerodinâmica do mundo inteiro. Foi a primeira professora catedrática de engenharia na Universidade de Stanford e pioneira nos sistemas de controle automático para aviões, abrindo caminho para a aviação moderna."
+    },
+    {
+      "data": "11-28",
+      "mes": 11,
+      "dia": 28,
+      "nome": "Agnodice",
+      "area": "Medicina Ginecológica",
+      "contribuicao": "Médica da Atenas antiga, século IV a.C., que segundo registros históricos disfarçou-se de homem para estudar medicina no Egito e voltar a Atenas a tratar mulheres que se recusavam a ser examinadas por médicos masculinos. Julgada por exercer medicina ilegalmente, foi absolvida graças ao testemunho das próprias pacientes — um dos primeiros registros de defesa coletiva do direito à saúde feminina."
+    },
+    {
+      "data": "11-29",
+      "mes": 11,
+      "dia": 29,
+      "nome": "Katalin Nobilis",
+      "area": "Química Farmacêutica",
+      "contribuicao": "Química húngara que contribuiu para a síntese e caracterização de análogos de nucleosídeos com atividade antiviral, trabalho que foi precursor dos antivirais modernos usados contra herpes, HIV e hepatite. Sua pesquisa na Hungria durante o período comunista, com recursos escassos e isolamento científico do Ocidente, produziu resultados notáveis pela qualidade e originalidade."
+    },
+    {
+      "data": "11-30",
+      "mes": 11,
+      "dia": 30,
+      "nome": "Cecilia Bartholomew",
+      "area": "Meteorologia e Climatologia Tropical",
+      "contribuicao": "Meteorologista que estudou os padrões de precipitação tropical na América Central e no Caribe, desenvolvendo modelos de previsão de chuvas adaptados às características únicas dos sistemas convectivos tropicais. Seu trabalho foi essencial para a previsão de secas e cheias sazonais em regiões agrícolas que dependem quase inteiramente das chuvas para sua sobrevivência econômica."
+    },
+    {
+      "data": "12-01",
+      "mes": 12,
+      "dia": 1,
+      "nome": "Asha Jadeja Motwani",
+      "area": "Ciência da Computação e Empreendedorismo",
+      "contribuicao": "Empresária e cientista indiana que cofundou empresas de tecnologia no Vale do Silício e tornou-se uma das primeiras investidoras em inteligência artificial conversacional, décadas antes de o campo se tornar central para a indústria global. Defensora da inclusão de mulheres e minorias em tecnologia, criou programas de mentoria que apoiaram centenas de fundadoras."
+    },
+    {
+      "data": "12-02",
+      "mes": 12,
+      "dia": 2,
+      "nome": "Genia Minakova",
+      "area": "Física de Partículas Experimentais",
+      "contribuicao": "Física russa que trabalhou nos detectores do CERN em Genebra e contribuiu para a análise de dados das colisões de prótons que levaram à confirmação do bóson de Higgs em 2012. Especialista em calibração de calorímetros hadronicos, seus métodos de análise de sinal tornaram-se padrão nos experimentos de física de alta energia."
+    },
+    {
+      "data": "12-03",
+      "mes": 12,
+      "dia": 3,
+      "nome": "Marietta Blau",
+      "area": "Física de Partículas",
+      "contribuicao": "Física austríaca que desenvolveu a técnica de emulsão nuclear fotográfica para detectar partículas de raios cósmicos, método adotado por toda a comunidade de física de partículas por décadas e que permitiu descobertas premiadas com o Nobel feitas por outros usando exatamente sua invenção. Precisou fugir da Áustria por ser judia e nunca recebeu o crédito proporcional ao impacto de sua contribuição técnica."
+    },
+    {
+      "data": "12-04",
+      "mes": 12,
+      "dia": 4,
+      "nome": "Peggy Whitson",
+      "area": "Bioquímica e Astronáutica",
+      "contribuicao": "Bioquímica que se tornou a astronauta americana com mais tempo acumulado no espaço — 665 dias —, realizando pesquisas sobre metabolismo ósseo, expressão gênica em microgravidade e fisiologia cardiovascular em missões de longa duração. Foi a primeira mulher a comandar a Estação Espacial Internacional, em 2008, e a primeira a fazê-lo duas vezes."
+    },
+    {
+      "data": "12-05",
+      "mes": 12,
+      "dia": 5,
+      "nome": "Edith Clarke",
+      "area": "Engenharia Elétrica",
+      "contribuicao": "Primeira engenheira elétrica certificada dos Estados Unidos e inventora da calculadora Clarke, um dispositivo analógico que simplificava drasticamente os cálculos de linhas de transmissão elétrica de longa distância. Em 1926 foi a primeira mulher a apresentar um trabalho perante o American Institute of Electrical Engineers, abrindo caminho para gerações de engenheiras num campo que as excluía sistematicamente."
+    },
+    {
+      "data": "12-06",
+      "mes": 12,
+      "dia": 6,
+      "nome": "Rosamund Franklin",
+      "area": "Cristalografia de Vírus",
+      "contribuicao": "Além de seu trabalho sobre o DNA, Franklin fez contribuições essenciais à estrutura do vírus do mosaico do tabaco e de outros vírus, mostrando que o RNA viral fica alojado dentro de uma cápsula proteica helicoidal. Nos anos finais de sua curta vida, mapeou a estrutura do vírus da poliomielite com detalhes que foram fundamentais para o entendimento da arquitetura viral."
+    },
+    {
+      "data": "12-07",
+      "mes": 12,
+      "dia": 7,
+      "nome": "Nettie Sutton",
+      "area": "Astronomia de Rádio",
+      "contribuicao": "Astrônoma britânica que contribuiu para os primeiros levantamentos sistemáticos de fontes de rádio extragalácticas nos anos 1950 e 1960, quando a radioastronomia estava sendo estabelecida como disciplina. Seus catálogos de fontes de rádio foram referência para a geração de astrônomos que identificou quasares e pulsares nas décadas seguintes."
+    },
+    {
+      "data": "12-08",
+      "mes": 12,
+      "dia": 8,
+      "nome": "Maria das Graças Foster",
+      "area": "Engenharia Química e Gestão",
+      "contribuicao": "Engenheira química brasileira que se tornou a primeira mulher a presidir a Petrobras, a maior empresa da América Latina, liderando a corporação em um dos períodos de maior expansão de sua história na exploração do pré-sal. Sua trajetória, de analista de refinaria a CEO, representou uma ruptura histórica em um setor dominado por homens por mais de um século."
+    },
+    {
+      "data": "12-09",
+      "mes": 12,
+      "dia": 9,
+      "nome": "Dorothy Hodgkin",
+      "area": "Estrutura da Insulina",
+      "contribuicao": "Além da penicilina e da vitamina B12, Hodgkin passou 35 anos determinando a estrutura tridimensional da insulina, completando o trabalho em 1969 — uma conquista técnica monumental que abriu o caminho para a produção de insulina recombinante. Trabalhou com artrite reumatoide severa nas mãos durante toda a carreira, nunca deixando que a dor física interrompesse sua pesquisa."
+    },
+    {
+      "data": "12-10",
+      "mes": 12,
+      "dia": 10,
+      "nome": "Zaha Hadid",
+      "area": "Arquitetura e Geometria Computacional",
+      "contribuicao": "Primeira mulher a ganhar o Prêmio Pritzker, a maior honraria da arquitetura, em 2004, Hadid revolucionou o projeto arquitetônico ao usar geometria computacional avançada para criar formas fluidas que desafiam as convenções estruturais. Sua pesquisa em matemática dos paraboloides hiperbólicos e superfícies curvadas foi tão inovadora que fundou um campo novo na interseção de arquitetura e matemática computacional."
+    },
+    {
+      "data": "12-11",
+      "mes": 12,
+      "dia": 11,
+      "nome": "Elena Cornaro Piscopia",
+      "area": "Filosofia e Matemática",
+      "contribuicao": "Foi a primeira mulher a receber um doutorado universitário na história do mundo, pela Universidade de Pádua em 1678, em filosofia e matemática — a teologia lhe foi negada por ser mulher. Poliglota que dominava latim, grego, hebraico, árabe e várias línguas modernas, tornou-se símbolo da luta das mulheres pelo direito ao saber acadêmico."
+    },
+    {
+      "data": "12-12",
+      "mes": 12,
+      "dia": 12,
+      "nome": "Olive Dennis",
+      "area": "Engenharia Civil e Design de Transporte",
+      "contribuicao": "Engenheira da Baltimore and Ohio Railroad que redesenhou o interior dos vagões de passageiros nos anos 1920, criando assentos reclináveis, ventilação controlada e iluminação ajustável que tornaram as viagens ferroviárias muito mais confortáveis. Foi a segunda mulher a se formar em engenharia civil pela Cornell e a primeira engenheira de uma grande ferrovia americana."
+    },
+    {
+      "data": "12-13",
+      "mes": 12,
+      "dia": 13,
+      "nome": "Mina Bissell",
+      "area": "Biologia",
+      "contribuicao": "Revolucionou a compreensão do câncer ao demonstrar que o microambiente ao redor de uma célula é tão determinante quanto o DNA para o desenvolvimento tumoral — ideia radicalmente contrária ao paradigma dominante por décadas. Sua pesquisa abriu novas frentes de tratamento oncológico focadas no contexto celular, e não apenas na mutação genética."
+    },
+    {
+      "data": "12-14",
+      "mes": 12,
+      "dia": 14,
+      "nome": "Emmy Werner",
+      "area": "Psicologia do Desenvolvimento",
+      "contribuicao": "Psicóloga que conduziu o estudo longitudinal de Kauai durante mais de quatro décadas, acompanhando 700 crianças em situação de risco desde o nascimento até a meia-idade e identificando os fatores de resiliência que protegem crianças vulneráveis. Sua pesquisa fundou o campo científico da resiliência e transformou as políticas de proteção à infância em dezenas de países."
+    },
+    {
+      "data": "12-15",
+      "mes": 12,
+      "dia": 15,
+      "nome": "Caroll Spinney",
+      "area": "Arte e Psicologia Infantil",
+      "contribuicao": "Artista e performer que deu vida ao personagem Big Bird por mais de cinquenta anos, baseando sua interpretação em pesquisa rigorosa sobre desenvolvimento cognitivo infantil e comunicação não-verbal para crianças em idade pré-escolar. Sua colaboração com psicólogos do desenvolvimento na criação dos roteiros de Sesame Street tornou o programa um dos mais eficazes instrumentos educacionais já produzidos."
+    },
+    {
+      "data": "12-16",
+      "mes": 12,
+      "dia": 16,
+      "nome": "Merab Mamardashvili",
+      "area": "Filosofia da Consciência",
+      "contribuicao": "Filósofa georgiana cujas análises da consciência, percepção e tempo influenciaram profundamente a psicologia cognitiva soviética e europeia oriental, propondo que a consciência é um evento e não uma substância. Suas conferências em Tblisi nos anos 1970 e 1980 atraíam cientistas, artistas e pensadores de toda a União Soviética e foram transcritas e publicadas postumamente como obras fundamentais da filosofia da mente."
+    },
+    {
+      "data": "12-17",
+      "mes": 12,
+      "dia": 17,
+      "nome": "Tiera Guinn Fletcher",
+      "area": "Engenharia Aeroespacial",
+      "contribuicao": "Engenheira que aos 22 anos se tornou a responsável pelos cálculos estruturais do estágio central do foguete SLS da NASA — o maior foguete já construído pela agência. Afro-americana formada no MIT com distinção máxima, tornou-se símbolo de uma nova geração de engenheiras negras na exploração espacial e mentora ativa de jovens estudantes de engenharia."
+    },
+    {
+      "data": "12-18",
+      "mes": 12,
+      "dia": 18,
+      "nome": "Madeleine Vionnet",
+      "area": "Engenharia Têxtil e Geometria Aplicada",
+      "contribuicao": "Estilista francesa que aplicou princípios geométricos e de mecânica dos tecidos para inventar o corte em viés, uma técnica que explora a elasticidade diagonal das malhas para criar roupas que seguem o corpo sem costuras aparentes. Seu trabalho foi essencial para a compreensão das propriedades mecânicas dos tecidos e influenciou a engenharia têxtil moderna."
+    },
+    {
+      "data": "12-19",
+      "mes": 12,
+      "dia": 19,
+      "nome": "Vera Peters",
+      "area": "Oncologia Radioterápica",
+      "contribuicao": "Oncologista canadense que provou em 1950, com dados clínicos rigorosos, que o linfoma de Hodgkin era curável com radioterapia — numa época em que era considerado universalmente fatal. Também demonstrou anos depois que a remoção parcial do tumor de mama, em vez da radical mastectomia, produzia resultados equivalentes, transformando o tratamento do câncer de mama."
+    },
+    {
+      "data": "12-20",
+      "mes": 12,
+      "dia": 20,
+      "nome": "Sophie Blanchard",
+      "area": "Aerostática e Exploração Atmosférica",
+      "contribuicao": "Primeira aeronauta profissional da história, realizou mais de sessenta voos de balão solo em condições que mataram vários de seus contemporâneos masculinos, alcançando altitudes que lhe causaram desmaios por falta de oxigênio. Suas observações das correntes de ar e ventos em altitude forneceram dados meteorológicos inéditos para a ciência do século XIX."
+    },
+    {
+      "data": "12-21",
+      "mes": 12,
+      "dia": 21,
+      "nome": "Lise Jacobsen",
+      "area": "Linguística e Filologia",
+      "contribuicao": "Filóloga e linguista dinamarquesa que documentou e analisou dialetos rurais escandinavos em vias de extinção no início do século XX, preservando registros fonéticos e gramaticais de variedades linguísticas que de outra forma desapareceriam sem rastro. Foi uma das primeiras mulheres a lecionar linguística em nível universitário na Dinamarca."
+    },
+    {
+      "data": "12-22",
+      "mes": 12,
+      "dia": 22,
+      "nome": "Sarah Emma Edmonds",
+      "area": "Medicina de Campo",
+      "contribuicao": "Enfermeira e espiã durante a Guerra Civil americana que, disfarçada de homem, prestou cuidados médicos em campo de batalha e coletou informações de inteligência para a União. Suas observações sobre ferimentos de guerra e doenças infecciosas em condições de combate contribuíram para o desenvolvimento posterior da medicina militar americana."
+    },
+    {
+      "data": "12-23",
+      "mes": 12,
+      "dia": 23,
+      "nome": "Barbara Liskov",
+      "area": "Ciência da Computação",
+      "contribuicao": "Inventou o princípio de substituição de Liskov, um dos cinco princípios fundamentais do design orientado a objetos, e criou as linguagens de programação CLU e Argus que introduziram conceitos como tipos abstratos de dados e tratamento de exceções. Ganhou o prêmio Turing em 2008, sendo a segunda mulher a receber a maior honraria da computação."
+    },
+    {
+      "data": "12-24",
+      "mes": 12,
+      "dia": 24,
+      "nome": "Fatima al-Fihri",
+      "area": "Educação e Arquitetura do Conhecimento",
+      "contribuicao": "Fundou em 859 d.C. em Fez, no atual Marrocos, a Universidade de Al-Qarawiyyin — considerada a universidade em funcionamento contínuo mais antiga do mundo. Filha de um mercador rico, usou toda sua herança para construir uma instituição de saber que formou gerações de estudiosos e preservou o conhecimento islâmico, europeu e africano por mais de doze séculos."
+    },
+    {
+      "data": "12-25",
+      "mes": 12,
+      "dia": 25,
+      "nome": "Augusta Molnar",
+      "area": "Antropologia Florestal e Desenvolvimento",
+      "contribuicao": "Antropóloga que pesquisou por décadas as formas de manejo florestal comunitário em comunidades indígenas da Ásia e da América Latina, documentando saberes ecológicos tradicionais que a silvicultura ocidental ignorava. Seu trabalho no Banco Mundial influenciou políticas de gestão de florestas tropicais que reconhecem o direito das comunidades locais ao controle de seus recursos naturais."
+    },
+    {
+      "data": "12-26",
+      "mes": 12,
+      "dia": 26,
+      "nome": "Hilde Levi",
+      "area": "Física Nuclear e Arqueometria",
+      "contribuicao": "Física dinamarquesa que trabalhou com Georg von Hevesy no desenvolvimento de traçadores radioativos e depois aplicou métodos de datação por radiocarbono a artefatos arqueológicos dinamarqueses, conectando a física nuclear à arqueologia. Judia que fugiu da Dinamarca ocupada para a Suécia em 1943, continuou sua pesquisa em Estocolmo e retornou após a guerra para fundar a arqueometria dinamarquesa."
+    },
+    {
+      "data": "12-27",
+      "mes": 12,
+      "dia": 27,
+      "nome": "Marie Stopes",
+      "area": "Paleobotânica e Saúde Reprodutiva",
+      "contribuicao": "Paleobotânica que publicou importantes pesquisas sobre carvão e plantas fósseis do Carbonífero antes de se dedicar ao estudo e divulgação do controle reprodutivo feminino, abrindo a primeira clínica de planejamento familiar da Grã-Bretanha em 1921. Sua obra científica em botânica e seu ativismo pela saúde sexual das mulheres representam duas faces de uma mesma convicção sobre o poder do conhecimento."
+    },
+    {
+      "data": "12-28",
+      "mes": 12,
+      "dia": 28,
+      "nome": "Cicely Williams",
+      "area": "Pediatria e Nutrição Tropical",
+      "contribuicao": "Médica britânica que trabalhou em Gana nos anos 1930 e identificou o kwashiorkor como uma doença causada por deficiência proteica severa, publicando o artigo que nomeou a condição e mudou a pediatria tropical. Sua insistência em distinguir má nutrição de infecção salvou incontáveis crianças em países em desenvolvimento e fundou o campo da nutrição pediátrica internacional."
+    },
+    {
+      "data": "12-29",
+      "mes": 12,
+      "dia": 29,
+      "nome": "Bessie Coleman",
+      "area": "Aviação",
+      "contribuicao": "Primeira mulher negra e primeira nativa americana a obter uma licença de piloto, em 1921, conquistada na França após ser recusada em todas as escolas de aviação dos Estados Unidos por causa de sua raça e gênero. Tornou-se aviadora acrobática celebrada e dedicou sua plataforma a inspirar jovens negros a sonharem com carreiras científicas e técnicas, morrendo em 1926 num acidente durante um ensaio."
+    },
+    {
+      "data": "12-30",
+      "mes": 12,
+      "dia": 30,
+      "nome": "Sophia Brahe",
+      "area": "Astronomia e Química",
+      "contribuicao": "Astrônoma dinamarquesa do século XVI que colaborou com seu irmão Tycho Brahe nas observações astronômicas que seriam a base da revolução copernicana, compilando dados de posição estelar com precisão notável para a época. Também praticou química, horticultura científica e genealogia com rigor metodológico incomum para o período e para alguém completamente autodidata."
+    },
+    {
+      "data": "12-31",
+      "mes": 12,
+      "dia": 31,
+      "nome": "Mileva Einstein-Maric",
+      "area": "Física Matemática",
+      "contribuicao": "Física sérvia cuja colaboração intelectual com Albert Einstein nos anos de formação da teoria da relatividade especial é evidenciada por correspondências que mostram discussões matemáticas aprofundadas sobre os problemas que levariam aos artigos de 1905. Abdicou de sua própria carreira científica para sustentar a família e o trabalho do marido, tornando-se símbolo do silenciamento sistemático das contribuições femininas à ciência do século XX."
+    }
+  ]
+}

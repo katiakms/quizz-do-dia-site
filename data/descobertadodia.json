@@ -1,0 +1,916 @@
+{
+  "descobertas": [
+    {
+      "data": "09-09",
+      "mes": 9,
+      "dia": 9,
+      "titulo": "Primeiro bug de computador registrado (Grace Hopper, 1947)",
+      "frase1": "Grace Hopper e sua equipe encontraram uma mariposa real presa em um relé do computador Mark II, registrando o primeiro 'bug' literal da computação e cunhando o termo.",
+      "frase2": "Além do episódio histórico, Hopper desenvolveu o primeiro compilador da história e foi pioneira na criação de linguagens de programação em inglês, democratizando a programação."
+    },
+    {
+      "data": "09-10",
+      "mes": 9,
+      "dia": 10,
+      "titulo": "Grande Colisor de Hádrons inaugurado (CERN, 2008)",
+      "frase1": "O Grande Colisor de Hádrons do CERN foi inaugurado em 10 de setembro de 2008, sendo o maior e mais potente acelerador de partículas já construído pela humanidade.",
+      "frase2": "O LHC confirmou o bóson de Higgs, testa os limites do Modelo Padrão e busca novas partículas que possam explicar a matéria escura e outras questões abertas da física."
+    },
+    {
+      "data": "09-11",
+      "mes": 9,
+      "dia": 11,
+      "titulo": "Terapia de choque elétrico — eletroconvulsoterapia (Cerletti & Bini, 1938)",
+      "frase1": "Ugo Cerletti e Lucio Bini aplicaram pela primeira vez a eletroconvulsoterapia em um paciente humano, induzindo convulsões controladas como tratamento para psicoses graves.",
+      "frase2": "Apesar de controversa, a ECT continua sendo um dos tratamentos mais eficazes para depressão grave resistente a medicamentos, com aplicação moderna segura e refinada."
+    },
+    {
+      "data": "09-12",
+      "mes": 9,
+      "dia": 12,
+      "titulo": "Síntese do primeiro plástico — baquelite (Leo Baekeland, 1907)",
+      "frase1": "Leo Baekeland criou a baquelite ao polimerizar fenol com formaldeído sob pressão, obtendo um material rígido, isolante elétrico e resistente ao calor sem precedente.",
+      "frase2": "A baquelite foi o primeiro plástico totalmente sintético do mundo e inaugurou a era dos polímeros, que hoje incluem milhares de materiais presentes em todos os setores da sociedade."
+    },
+    {
+      "data": "09-13",
+      "mes": 9,
+      "dia": 13,
+      "titulo": "Descoberta dos raios cósmicos (Victor Hess, 1912)",
+      "frase1": "Victor Hess subiu em balões a grandes altitudes e descobriu que a ionização do ar aumentava com a altitude, provando que radiação de alta energia chegava do espaço exterior.",
+      "frase2": "Os raios cósmicos revelaram partículas subatômicas desconhecidas como o múon e o pósitron, e hoje são estudados para entender eventos violentos no cosmos como supernovas e buracos negros."
+    },
+    {
+      "data": "09-14",
+      "mes": 9,
+      "dia": 14,
+      "titulo": "Primeira detecção de ondas gravitacionais (LIGO, 2015)",
+      "frase1": "Em 14 de setembro de 2015, o detector LIGO registrou a primeira onda gravitacional da história, proveniente da fusão de dois buracos negros ocorrida há 1,3 bilhão de anos.",
+      "frase2": "Essa descoberta abriu uma janela completamente nova para o universo, permitindo observar fenômenos cósmicos invisíveis a telescópios convencionais e confirmando previsões de Einstein."
+    },
+    {
+      "data": "09-15",
+      "mes": 9,
+      "dia": 15,
+      "titulo": "Sonda Cassini — orbita Saturno (1997–2017)",
+      "frase1": "A sonda Cassini foi lançada em 1997 e passou 13 anos orbitando Saturno, revelando oceanos de água líquida em Encélado e uma atmosfera densa com lagos de metano em Titã.",
+      "frase2": "As descobertas de Cassini transformaram nossa compreensão das luas de Saturno como potenciais ambientes habitáveis e guiaram o planejamento de futuras missões de busca de vida."
+    },
+    {
+      "data": "09-16",
+      "mes": 9,
+      "dia": 16,
+      "titulo": "Protocolo de Montreal — preservação da camada de ozônio (1987)",
+      "frase1": "O Protocolo de Montreal foi assinado em 16 de setembro de 1987, comprometendo nações a banir os clorofluorcarbonos responsáveis pela destruição da camada de ozônio.",
+      "frase2": "É o tratado ambiental de maior sucesso da história: a camada de ozônio está se recuperando e a iniciativa serviu de modelo para acordos climáticos posteriores."
+    },
+    {
+      "data": "09-17",
+      "mes": 9,
+      "dia": 17,
+      "titulo": "Princípio da exclusão de Pauli (Wolfgang Pauli, 1925)",
+      "frase1": "Wolfgang Pauli formulou o princípio de exclusão, estabelecendo que dois elétrons num átomo não podem ocupar simultaneamente o mesmo estado quântico.",
+      "frase2": "Esse princípio explica a estrutura da tabela periódica, a estabilidade da matéria, o funcionamento dos metais e semicondutores e a existência das estrelas de nêutrons."
+    },
+    {
+      "data": "09-18",
+      "mes": 9,
+      "dia": 18,
+      "titulo": "Google fundado e era da busca na internet (1998)",
+      "frase1": "Larry Page e Sergey Brin fundaram o Google em 4 de setembro de 1998, com um algoritmo de busca baseado em links que revolucionou o acesso à informação na internet.",
+      "frase2": "O Google transformou a forma como a humanidade acessa o conhecimento, indexando bilhões de páginas e tornando-se a porta de entrada para a informação digital de bilhões de pessoas."
+    },
+    {
+      "data": "09-19",
+      "mes": 9,
+      "dia": 19,
+      "titulo": "Descoberta do positrón — antimatéria (Carl Anderson, 1932)",
+      "frase1": "Carl Anderson fotografou em uma câmara de névoa o rastro de uma partícula com a mesma massa do elétron, mas carga positiva, confirmando a existência da antimatéria.",
+      "frase2": "A antimatéria é usada hoje em medicina no exame PET scan, que detecta tumores com precisão, e é objeto de pesquisa para propulsão espacial e física de altas energias."
+    },
+    {
+      "data": "09-20",
+      "mes": 9,
+      "dia": 20,
+      "titulo": "Circuito integrado — chip (Jack Kilby & Robert Noyce, 1958–1959)",
+      "frase1": "Jack Kilby e Robert Noyce desenvolveram independentemente o circuito integrado, colocando múltiplos componentes eletrônicos em um único pedaço de semicondutor.",
+      "frase2": "O chip é o componente central de todos os dispositivos eletrônicos modernos: computadores, celulares, carros, eletrodomésticos e equipamentos médicos dependem de circuitos integrados."
+    },
+    {
+      "data": "09-21",
+      "mes": 9,
+      "dia": 21,
+      "titulo": "Descoberta do éter sulfúrico como solvente e anestésico (Valerius Cordus, 1540)",
+      "frase1": "Valerius Cordus sintetizou o éter sulfúrico e descreveu suas propriedades, incluindo o efeito narcótico que séculos depois seria explorado como anestésico cirúrgico.",
+      "frase2": "A síntese do éter foi o primeiro passo numa longa cadeia de descobertas que culminou na anestesia moderna, tornando a cirurgia um procedimento humano e acessível."
+    },
+    {
+      "data": "09-22",
+      "mes": 9,
+      "dia": 22,
+      "titulo": "Espectrômetro de massa (J.J. Thomson, 1913)",
+      "frase1": "J.J. Thomson desenvolveu o espectrômetro de massa ao separar íons pelo seu peso usando campos elétricos e magnéticos, identificando diferentes isótopos do neônio.",
+      "frase2": "O espectrômetro de massa é hoje indispensável em química analítica, farmácia, geologia isotópica, arqueologia e no controle de qualidade de medicamentos e alimentos."
+    },
+    {
+      "data": "09-23",
+      "mes": 9,
+      "dia": 23,
+      "titulo": "Netuno descoberto por cálculo matemático (Le Verrier & Adams, 1846)",
+      "frase1": "Netuno foi o primeiro planeta descoberto por predição matemática: Urbain Le Verrier calculou sua posição a partir das perturbações na órbita de Urano e Johann Galle o encontrou exatamente onde previsto.",
+      "frase2": "A descoberta de Netuno foi um triunfo da mecânica newtoniana e demonstrou que a matemática pode revelar o que os olhos ainda não viram, inspirando buscas por novos planetas e exoplanetas."
+    },
+    {
+      "data": "09-24",
+      "mes": 9,
+      "dia": 24,
+      "titulo": "Síntese do primeiro hormônio esteróide — cortisol (1949)",
+      "frase1": "Edward Kendall, Philip Hench e Tadeus Reichstein isolaram e sintetizaram o cortisol, revelando que o hormônio adrenal tinha efeitos anti-inflamatórios dramáticos em pacientes com artrite reumatoide.",
+      "frase2": "O cortisol e seus derivados sintéticos são hoje os anti-inflamatórios mais potentes disponíveis, usados em artrite, alergias graves, asma, transplantes e doenças autoimunes."
+    },
+    {
+      "data": "09-25",
+      "mes": 9,
+      "dia": 25,
+      "titulo": "Descoberta da membrana celular como barreira seletiva (Overton, 1899)",
+      "frase1": "Ernest Overton descobriu que a membrana celular era composta principalmente por lipídios ao observar que substâncias lipossolúveis penetravam nas células muito mais facilmente.",
+      "frase2": "Entender a membrana como barreira seletiva foi fundamental para a farmacologia, pois a capacidade de um medicamento atravessar membranas determina sua eficácia e distribuição no organismo."
+    },
+    {
+      "data": "09-26",
+      "mes": 9,
+      "dia": 26,
+      "titulo": "Descoberta dos quarks (Murray Gell-Mann, 1964)",
+      "frase1": "Murray Gell-Mann propôs a existência dos quarks como componentes fundamentais dos prótons e nêutrons, organizando as partículas subatômicas num modelo coerente chamado Modelo de Quarks.",
+      "frase2": "Os quarks são os tijolos mais fundamentais da matéria conhecida e sua descoberta completou o caminho para o Modelo Padrão, a teoria mais testada e precisa da física."
+    },
+    {
+      "data": "09-27",
+      "mes": 9,
+      "dia": 27,
+      "titulo": "Antirretrovirais contra o HIV (zidovudina, AZT, 1987)",
+      "frase1": "A zidovudina foi o primeiro antirretroviral aprovado para tratar o HIV, em 1987, inibindo a replicação do vírus e prolongando significativamente a vida dos pacientes.",
+      "frase2": "Os antirretrovirais transformaram o HIV de sentença de morte em doença crônica controlável, com pacientes vivendo décadas com qualidade de vida comparável à população geral."
+    },
+    {
+      "data": "09-28",
+      "mes": 9,
+      "dia": 28,
+      "titulo": "Primeiro ser humano modificado geneticamente com CRISPR (2018)",
+      "frase1": "He Jiankui anunciou em novembro de 2018 ter editado o genoma de embriões humanos com CRISPR para conferir resistência ao HIV, nascendo os primeiros bebês com DNA editado.",
+      "frase2": "O caso gerou enorme debate ético global e acelerou a criação de marcos regulatórios internacionais para a edição do genoma humano, moldando o futuro da medicina genética."
+    },
+    {
+      "data": "09-29",
+      "mes": 9,
+      "dia": 29,
+      "titulo": "Descoberta da estrutura do vírus do tabaco (Rosalind Franklin, 1955)",
+      "frase1": "Rosalind Franklin determinou a estrutura helicoidal do vírus do mosaico do tabaco por cristalografia de raios X, revelando como os ácidos nucleicos se organizam dentro de vírus.",
+      "frase2": "Esse trabalho pioneiro em virologia estrutural abriu o caminho para o design racional de antivirais e vacinas baseadas na estrutura molecular dos agentes infecciosos."
+    },
+    {
+      "data": "09-30",
+      "mes": 9,
+      "dia": 30,
+      "titulo": "Primeiros antibióticos de última geração — carbapenêmicos (1976)",
+      "frase1": "Os carbapenêmicos foram descobertos na Merck em 1976 como antibióticos de amplo espectro eficazes contra bactérias resistentes a praticamente todas as outras classes.",
+      "frase2": "Os carbapenêmicos são o último recurso terapêutico para infecções bacterianas graves em UTIs e seu uso criterioso é essencial para combater a crise global de resistência antimicrobiana."
+    },
+    {
+      "data": "10-01",
+      "mes": 10,
+      "dia": 1,
+      "titulo": "Descoberta da pilha elétrica (Alessandro Volta, 1800)",
+      "frase1": "Alessandro Volta inventou a pilha voltaica ao empilhar discos alternados de zinco e cobre separados por panos umedecidos em salmoura, produzindo corrente elétrica contínua.",
+      "frase2": "A pilha de Volta foi a primeira fonte de corrente elétrica estável, tornando possíveis os experimentos de Faraday, a eletrólise e toda a eletroquímica que fundamenta as baterias modernas."
+    },
+    {
+      "data": "10-02",
+      "mes": 10,
+      "dia": 2,
+      "titulo": "Descoberta do pósitron confirmada em fotografia (Anderson, 1932)",
+      "frase1": "Carl Anderson registrou fotograficamente o pósitron em câmara de névoa, fornecendo a prova visual definitiva da primeira partícula de antimatéria já detectada.",
+      "frase2": "A confirmação da antimatéria abriu a física de partículas para um universo simétrico e motivou décadas de pesquisa sobre por que o universo é feito de matéria e não de antimatéria."
+    },
+    {
+      "data": "10-03",
+      "mes": 10,
+      "dia": 3,
+      "titulo": "Método científico sistematizado (Francis Bacon, 1620)",
+      "frase1": "Francis Bacon publicou o Novum Organum, propondo a indução científica como método de investigação baseado em observação, experimentação e evidências, em vez de autoridade e especulação.",
+      "frase2": "O método científico de Bacon é o alicerce de toda a ciência moderna, garantindo que hipóteses sejam testadas e resultados sejam reproduzíveis e verificáveis por qualquer pessoa."
+    },
+    {
+      "data": "10-04",
+      "mes": 10,
+      "dia": 4,
+      "titulo": "Sputnik — primeiro satélite artificial (1957)",
+      "frase1": "A União Soviética lançou o Sputnik 1 em 4 de outubro de 1957, o primeiro satélite artificial a orbitar a Terra, emitindo um sinal de rádio detectável em todo o planeta.",
+      "frase2": "O Sputnik inaugurou a era espacial, desencadeou a corrida espacial que levou ao desenvolvimento de satélites meteorológicos, de comunicação, GPS e telescópios orbitais."
+    },
+    {
+      "data": "10-05",
+      "mes": 10,
+      "dia": 5,
+      "titulo": "Descoberta do efeito Hall (Edwin Hall, 1879)",
+      "frase1": "Edwin Hall descobriu que um campo magnético perpendicular a uma corrente elétrica em um condutor gera uma tensão transversal, hoje chamada de tensão Hall.",
+      "frase2": "O efeito Hall é usado em sensores magnéticos em motores elétricos, leitores de disco rígido, smartphones e em instrumentos de medição de corrente elétrica sem contato."
+    },
+    {
+      "data": "10-06",
+      "mes": 10,
+      "dia": 6,
+      "titulo": "Plutônio — síntese do elemento 94 (Seaborg & equipe, 1940)",
+      "frase1": "Glenn Seaborg e sua equipe bombardearam urânio com deutérons no ciclotron de Berkeley, sintetizando o plutônio-238, o primeiro elemento transuraniano produzido em quantidade pesável.",
+      "frase2": "O plutônio tornou-se o combustível preferencial de reatores nucleares de geração IV e alimenta os geradores de radioisótopos de sondas espaciais que exploram o sistema solar exterior."
+    },
+    {
+      "data": "10-07",
+      "mes": 10,
+      "dia": 7,
+      "titulo": "Vacina contra cólera (Waldemar Haffkine, 1892)",
+      "frase1": "Waldemar Haffkine desenvolveu e testou a primeira vacina contra a cólera, inoculando-a em si mesmo antes de aplicá-la em milhares de pessoas na Índia com resultados notáveis.",
+      "frase2": "A vacina antícolérica foi um marco da medicina preventiva tropical e a cólera, antes flagelo de epidemias devastadoras, pode hoje ser controlada com vacinação e saneamento."
+    },
+    {
+      "data": "10-08",
+      "mes": 10,
+      "dia": 8,
+      "titulo": "Fibra de carbono (Roger Bacon, 1958)",
+      "frase1": "Roger Bacon produziu as primeiras fibras de carbono de alta resistência ao aquecer fibras orgânicas em atmosfera inerte, obtendo um material mais resistente que o aço e muito mais leve.",
+      "frase2": "A fibra de carbono é hoje usada em aeronaves, carros de Fórmula 1, próteses, instrumentos cirúrgicos e bicicletas de alta performance, revolucionando a engenharia de materiais."
+    },
+    {
+      "data": "10-09",
+      "mes": 10,
+      "dia": 9,
+      "titulo": "Descoberta das ondas de rádio por Hertz (confirmação, 1888)",
+      "frase1": "Heinrich Hertz publicou em outubro de 1888 a confirmação experimental das ondas eletromagnéticas previstas por Maxwell, demonstrando sua reflexão, refração e polarização.",
+      "frase2": "A confirmação das ondas de rádio abriu a era das comunicações sem fio, sendo o fundamento do rádio AM e FM, televisão, radar, celular e Wi-Fi que conectam o mundo hoje."
+    },
+    {
+      "data": "10-10",
+      "mes": 10,
+      "dia": 10,
+      "titulo": "Primeiro transplante de fígado (Thomas Starzl, 1963)",
+      "frase1": "Thomas Starzl realizou o primeiro transplante de fígado humano em Denver, Colorado, abrindo caminho para um dos procedimentos cirúrgicos mais complexos da medicina.",
+      "frase2": "O transplante de fígado salva hoje mais de 30 mil vidas por ano no mundo e é o único tratamento definitivo para insuficiência hepática grave causada por cirrose, câncer ou doenças metabólicas."
+    },
+    {
+      "data": "10-11",
+      "mes": 10,
+      "dia": 11,
+      "titulo": "Descoberta do vírus Ebola (1976)",
+      "frase1": "O vírus Ebola foi identificado em 1976 durante dois surtos simultâneos no Sudão e no Zaire, recebendo o nome do rio Ebola próximo ao epicentro congolês.",
+      "frase2": "O Ebola impulsionou o desenvolvimento de protocolos de contenção de surtos hemorrágicos, resultando décadas depois em vacinas e antivirais que controlaram o surto de 2014 e epidemias posteriores."
+    },
+    {
+      "data": "10-12",
+      "mes": 10,
+      "dia": 12,
+      "titulo": "Descoberta do DNA como portador de informação hereditária (Griffith, 1928)",
+      "frase1": "Frederick Griffith demonstrou com experimentos em pneumococos que havia um 'princípio transformante' capaz de transferir características hereditárias entre cepas bacterianas.",
+      "frase2": "O experimento de Griffith foi o ponto de partida que levou Avery a identificar o DNA como esse princípio transformante, fundando toda a genética molecular moderna."
+    },
+    {
+      "data": "10-13",
+      "mes": 10,
+      "dia": 13,
+      "titulo": "Polímero de kevlar (Stephanie Kwolek, 1965)",
+      "frase1": "Stephanie Kwolek sintetizou o kevlar nos laboratórios da DuPont, descobrindo uma fibra de poliamida aromática cinco vezes mais resistente que o aço por unidade de peso.",
+      "frase2": "O kevlar está em coletes à prova de balas, capacetes militares, luvas de segurança, cabos de fibra óptica e peças de aeronaves, salvando inúmeras vidas desde sua criação."
+    },
+    {
+      "data": "10-14",
+      "mes": 10,
+      "dia": 14,
+      "titulo": "Barreira do som quebrada (Chuck Yeager, 1947)",
+      "frase1": "Chuck Yeager pilotou o Bell X-1 e superou a velocidade do som em voo horizontal controlado pela primeira vez, atingindo Mach 1,06 a 13 mil metros de altitude.",
+      "frase2": "Quebrar a barreira do som abriu a era da aviação supersônica, levando ao Concorde, a caças militares modernos e ao desenvolvimento de materiais e aerodinâmica que beneficiam toda a aviação."
+    },
+    {
+      "data": "10-15",
+      "mes": 10,
+      "dia": 15,
+      "titulo": "Descoberta da sulfanilamida como antibacteriano (Domagk, 1932–1935)",
+      "frase1": "Gerhard Domagk demonstrou que o prontosil, metabolizado em sulfanilamida no organismo, curava infecções estreptocócicas fatais em ratos e, em seguida, em sua própria filha.",
+      "frase2": "As sulfonamidas foram os primeiros antibacterianos sistêmicos da história e salvaram centenas de milhares de vidas na Segunda Guerra Mundial antes da penicilina estar disponível em escala."
+    },
+    {
+      "data": "10-16",
+      "mes": 10,
+      "dia": 16,
+      "titulo": "Primeiro uso público de anestesia com éter (Morton, Massachusetts, 1846)",
+      "frase1": "William Morton realizou a primeira demonstração pública bem-sucedida de cirurgia sob anestesia geral com éter no anfiteatro do Massachusetts General Hospital, em Boston.",
+      "frase2": "A data é celebrada como o Dia Mundial da Anestesiologia, marcando o fim da era das cirurgias sem analgesia e o início de uma nova era de cirurgias complexas possíveis apenas com o paciente inconsciente."
+    },
+    {
+      "data": "10-17",
+      "mes": 10,
+      "dia": 17,
+      "titulo": "Descoberta do elemento rádon (Friedrich Dorn, 1900)",
+      "frase1": "Friedrich Dorn descobriu o rádon ao observar que o rádio emitia um gás radioativo que também apresentava decaimento, sendo o primeiro gás nobre radioativo identificado.",
+      "frase2": "O rádon é hoje monitorado em edificações pois é a segunda maior causa de câncer de pulmão em países desenvolvidos, gerando importantes pesquisas em saúde ambiental e engenharia de construção."
+    },
+    {
+      "data": "10-18",
+      "mes": 10,
+      "dia": 18,
+      "titulo": "Teoria da seleção sexual (Charles Darwin, 1871)",
+      "frase1": "Darwin publicou 'A Descendência do Homem', introduzindo a teoria da seleção sexual para explicar características como plumagens elaboradas e chifres que não conferem vantagem de sobrevivência direta.",
+      "frase2": "A seleção sexual explica a enorme diversidade de formas e comportamentos no reino animal e é essencial para entender evolução reprodutiva, ecologia e até aspectos do comportamento humano."
+    },
+    {
+      "data": "10-19",
+      "mes": 10,
+      "dia": 19,
+      "titulo": "Descoberta da dopamina (Kathleen Montagu, 1957)",
+      "frase1": "Kathleen Montagu identificou a dopamina no cérebro humano em 1957, revelando que esse neurotransmissor estava concentrado em regiões específicas do sistema nervoso central.",
+      "frase2": "A dopamina regula motivação, prazer, movimento e cognição; seu déficit causa o Parkinson e seu excesso está ligado à esquizofrenia, tornando-a alvo central da neuropsicofarmacologia."
+    },
+    {
+      "data": "10-20",
+      "mes": 10,
+      "dia": 20,
+      "titulo": "Descoberta do tipo sanguíneo AB (Landsteiner & Decastello, 1902)",
+      "frase1": "Alfred von Decastello e Adriano Sturli identificaram o grupo sanguíneo AB, completando o sistema ABO de Landsteiner e tornando possível a compatibilização segura de transfusões.",
+      "frase2": "O sistema ABO completo viabilizou os bancos de sangue modernos, que estocam e distribuem sangue compatível salvando vidas em cirurgias, traumas e doenças hematológicas todos os dias."
+    },
+    {
+      "data": "10-21",
+      "mes": 10,
+      "dia": 21,
+      "titulo": "Lâmpada elétrica de longa duração (Thomas Edison, 1879)",
+      "frase1": "Thomas Edison demonstrou com sucesso uma lâmpada incandescente com filamento de carbono de 13 horas de duração, tornando a iluminação elétrica doméstica uma realidade prática.",
+      "frase2": "A lâmpada de Edison transformou as cidades, estendeu o dia útil humano, impulsionou a eletrificação global e foi o catalisador da infraestrutura elétrica que sustenta a civilização moderna."
+    },
+    {
+      "data": "10-22",
+      "mes": 10,
+      "dia": 22,
+      "titulo": "Descoberta da morfina no ópio (Sertürner — reconhecimento, 1817)",
+      "frase1": "Friedrich Sertürner publicou em 1817 o estudo completo da morfina, o primeiro alcaloide isolado de um vegetal, descrevendo suas propriedades analgésicas com rigor científico.",
+      "frase2": "A morfina estabeleceu a farmacologia como ciência e permanece o padrão ouro para dor intensa em oncologia e cuidados paliativos, apesar dos desafios ligados à dependência."
+    },
+    {
+      "data": "10-23",
+      "mes": 10,
+      "dia": 23,
+      "titulo": "Descoberta do éfedron e aminas simpatomiméticas (Nagai, 1885)",
+      "frase1": "Nagayoshi Nagai isolou a efedrina da planta Ma Huang, identificando o primeiro simpaticomimético natural com efeitos broncodilatadores e vasopressores.",
+      "frase2": "A efedrina e seus derivados sintéticos são usados em descongestionantes, tratamento de hipotensão cirúrgica e inspiraram o desenvolvimento dos broncodilatadores usados em asma e DPOC."
+    },
+    {
+      "data": "10-24",
+      "mes": 10,
+      "dia": 24,
+      "titulo": "Descoberta do elemento zircônio (Martin Klaproth, 1789)",
+      "frase1": "Martin Klaproth identificou o zircônio ao analisar o mineral zircão, descobrindo um novo elemento com propriedades únicas de resistência à corrosão e ao calor.",
+      "frase2": "O zircônio é indispensável em reatores nucleares como revestimento de barras de combustível e em cerâmicas dentárias e implantes biomédicos por sua biocompatibilidade excepcional."
+    },
+    {
+      "data": "10-25",
+      "mes": 10,
+      "dia": 25,
+      "titulo": "Descoberta do efeito Raman (C.V. Raman, 1928)",
+      "frase1": "C.V. Raman descobriu que a luz espalhada por moléculas muda de frequência de forma característica para cada substância, fenômeno que levou seu nome e lhe rendeu o Nobel de 1930.",
+      "frase2": "A espectroscopia Raman é usada hoje para identificar substâncias em tempo real em farmácias, aeroportos, geologia e astroquímica, sem destruir a amostra analisada."
+    },
+    {
+      "data": "10-26",
+      "mes": 10,
+      "dia": 26,
+      "titulo": "Erradicação da varíola certificada (OMS, 1979)",
+      "frase1": "A OMS certificou oficialmente a erradicação global da varíola em 26 de outubro de 1979, após a última campanha de vacinação em massa coordenada internacionalmente.",
+      "frase2": "A erradicação da varíola permanece o maior triunfo da saúde pública da história e o único caso de eliminação total de uma doença humana, servindo de modelo para campanhas contra polio e sarampo."
+    },
+    {
+      "data": "10-27",
+      "mes": 10,
+      "dia": 27,
+      "titulo": "Descoberta do pâncreas como glândula digestiva e endócrina (Langerhans, 1869)",
+      "frase1": "Paul Langerhans identificou os grupos de células no pâncreas que receberam seu nome — as ilhotas de Langerhans — revelando uma estrutura especializada distinta do tecido exócrino.",
+      "frase2": "As ilhotas de Langerhans são as produtoras de insulina e glucagon; seu transplante é pesquisado como cura definitiva do diabetes tipo 1 e é objeto de terapias com células-tronco."
+    },
+    {
+      "data": "10-28",
+      "mes": 10,
+      "dia": 28,
+      "titulo": "Descoberta do tório (Jöns Jacob Berzelius, 1829)",
+      "frase1": "Jöns Jacob Berzelius descobriu o tório ao analisar um mineral norueguês desconhecido, identificando um novo elemento com propriedades químicas distintas.",
+      "frase2": "O tório é estudado como combustível alternativo de reatores nucleares de quarta geração, sendo mais abundante que o urânio, produzindo menos resíduos e com menor risco de proliferação nuclear."
+    },
+    {
+      "data": "10-29",
+      "mes": 10,
+      "dia": 29,
+      "titulo": "ARPANET — primeira mensagem da internet (1969)",
+      "frase1": "Em 29 de outubro de 1969, a primeira mensagem foi enviada pela ARPANET entre computadores da UCLA e do Stanford Research Institute, sendo o embrião da internet moderna.",
+      "frase2": "A ARPANET demonstrou que redes de computadores distribuídas podiam comunicar dados de forma resiliente, princípio que hoje sustenta a internet usada por mais de 5 bilhões de pessoas."
+    },
+    {
+      "data": "10-30",
+      "mes": 10,
+      "dia": 30,
+      "titulo": "Síntese da vitamina B9 — ácido fólico (Yellapragada Subbarao, 1945)",
+      "frase1": "Yellapragada Subbarao sintetizou o ácido fólico, identificando-o como essencial para a divisão celular e a formação do DNA.",
+      "frase2": "A suplementação de ácido fólico na gravidez previne até 70% dos defeitos do tubo neural como a espinha bífida e é uma das intervenções de saúde pública mais custo-efetivas já implementadas."
+    },
+    {
+      "data": "10-31",
+      "mes": 10,
+      "dia": 31,
+      "titulo": "Bitcoin e blockchain (Satoshi Nakamoto, 2008)",
+      "frase1": "Em 31 de outubro de 2008, Satoshi Nakamoto publicou o whitepaper do Bitcoin, propondo uma moeda digital descentralizada baseada em blockchain, um registro distribuído e imutável.",
+      "frase2": "Independentemente do futuro das criptomoedas, a tecnologia blockchain tem aplicações em contratos inteligentes, rastreabilidade de cadeias de suprimentos, saúde e registros governamentais."
+    },
+    {
+      "data": "11-01",
+      "mes": 11,
+      "dia": 1,
+      "titulo": "Descoberta do elemento polônio e rádio (Marie Curie, 1898)",
+      "frase1": "Marie Curie anunciou em novembro de 1898 a descoberta do polônio e do rádio, dois novos elementos radioativos isolados de toneladas de pechblenda após anos de trabalho extenuante.",
+      "frase2": "Além dos Nobel de Física e Química, o trabalho de Curie fundou a medicina nuclear e a radioterapia, que tratam milhões de pacientes com câncer e doenças da tireoide a cada ano."
+    },
+    {
+      "data": "11-02",
+      "mes": 11,
+      "dia": 2,
+      "titulo": "Descoberta do bacilo da tuberculose (Robert Koch, 24 mar. 1882 — publicação)",
+      "frase1": "Robert Koch apresentou à Sociedade de Fisiologia de Berlim a identificação do Mycobacterium tuberculosis como agente causal da tuberculose, usando seus próprios postulados de Koch.",
+      "frase2": "Esse trabalho estabeleceu o paradigma etiológico das doenças infecciosas e forneceu a base para o desenvolvimento de antibióticos, testes tuberculínicos e a vacina BCG."
+    },
+    {
+      "data": "11-03",
+      "mes": 11,
+      "dia": 3,
+      "titulo": "Primeiro ser vivo no espaço — Laika (1957)",
+      "frase1": "A cadela Laika foi lançada ao espaço a bordo do Sputnik 2 em 3 de novembro de 1957, tornando-se o primeiro animal a orbitar a Terra e provar que seres vivos podiam sobreviver ao lançamento espacial.",
+      "frase2": "A missão de Laika forneceu dados fisiológicos essenciais para preparar os voos humanos tripulados e impulsionou o desenvolvimento de sistemas de suporte à vida para astronautas."
+    },
+    {
+      "data": "11-04",
+      "mes": 11,
+      "dia": 4,
+      "titulo": "Descoberta da supercondutividade (Heike Kamerlingh Onnes, 1911)",
+      "frase1": "Heike Kamerlingh Onnes descobriu que o mercúrio perdia completamente sua resistência elétrica ao ser resfriado a 4,2 Kelvin, fenômeno que chamou de supercondutividade.",
+      "frase2": "Supercondutores são essenciais nos poderosos eletroímãs do LHC, nos trens maglev japoneses e nas bobinas de ressonância magnética que geram imagens médicas sem radiação."
+    },
+    {
+      "data": "11-05",
+      "mes": 11,
+      "dia": 5,
+      "titulo": "Descoberta do éter etílico como solvente orgânico (Frobenius, 1730)",
+      "frase1": "August Sigmund Frobenius descreveu as propriedades do éter etílico com rigor científico, incluindo seu ponto de ebulição e capacidade de dissolver substâncias orgânicas.",
+      "frase2": "O éter etílico tornou-se o primeiro anestésico geral prático e é um dos solventes orgânicos mais usados em laboratórios químicos e farmacêuticos até hoje."
+    },
+    {
+      "data": "11-06",
+      "mes": 11,
+      "dia": 6,
+      "titulo": "Telefone celular — primeira chamada (Martin Cooper, 1973)",
+      "frase1": "Martin Cooper da Motorola fez a primeira chamada de um telefone celular portátil em 3 de abril de 1973 pelas ruas de Manhattan, para o rival da AT&T.",
+      "frase2": "O celular transformou a comunicação humana mais radicalmente que qualquer invenção desde a imprensa, tornando bilhões de pessoas permanentemente conectadas e acessíveis em qualquer lugar."
+    },
+    {
+      "data": "11-07",
+      "mes": 11,
+      "dia": 7,
+      "titulo": "Neurotransmissão elétrica — potencial de ação (Hodgkin & Huxley, 1952)",
+      "frase1": "Alan Hodgkin e Andrew Huxley descreveram matematicamente como os neurônios geram e propagam sinais elétricos, o potencial de ação, vencendo o Nobel de 1963.",
+      "frase2": "Esse modelo é a base de toda a neurociência computacional e foi essencial para o desenvolvimento de implantes neurais, próteses biônicas e interfaces cérebro-máquina."
+    },
+    {
+      "data": "11-08",
+      "mes": 11,
+      "dia": 8,
+      "titulo": "Descoberta do Hélio na Terra (William Ramsay, 1895)",
+      "frase1": "William Ramsay isolou o hélio em solo terrestre pela primeira vez ao aquecer um mineral de urânio, décadas depois de o elemento ter sido detectado no Sol.",
+      "frase2": "O hélio é indispensável em ressonância magnética, crioterapia, soldagem de precisão e em balões de sondagem meteorológica usados na previsão do tempo."
+    },
+    {
+      "data": "11-09",
+      "mes": 11,
+      "dia": 9,
+      "titulo": "Síntese do primeiro aminoácido em laboratório (Strecker, 1850)",
+      "frase1": "Adolf Strecker sintetizou a alanina em laboratório a partir de acetaldeído, amônia e ácido cianídrico, criando o primeiro aminoácido produzido artificialmente.",
+      "frase2": "A síntese de aminoácidos abriu caminho para entender as proteínas e para a produção industrial de aminoácidos essenciais usados em nutrição clínica, suplementos e fermentação alimentar."
+    },
+    {
+      "data": "11-10",
+      "mes": 11,
+      "dia": 10,
+      "titulo": "Descoberta do princípio de Arquimedes — versão moderna (Física clássica)",
+      "frase1": "O princípio do empuxo de Arquimedes foi formalizado matematicamente na física clássica, expressando que a força de empuxo é igual ao peso do fluido deslocado pelo corpo imerso.",
+      "frase2": "Esse princípio é a base do design de navios, submarinos, balões de ar quente, plataformas offshore e de qualquer estrutura que precise flutuar ou controlar sua profundidade."
+    },
+    {
+      "data": "11-11",
+      "mes": 11,
+      "dia": 11,
+      "titulo": "Descoberta das vitaminas do complexo B (Funk & McCollum, 1910s)",
+      "frase1": "Casimir Funk e Elmer McCollum identificaram múltiplos fatores nutricionais essenciais no complexo B, prevenindo beribéri, pelagra e outras doenças carenciais.",
+      "frase2": "As vitaminas do complexo B são coenzimas essenciais no metabolismo energético, síntese de DNA e funcionamento do sistema nervoso, com suplementação vital em gestantes e idosos."
+    },
+    {
+      "data": "11-12",
+      "mes": 11,
+      "dia": 12,
+      "titulo": "Descoberta da estrutura do benzeno (August Kekulé, 1865)",
+      "frase1": "August Kekulé propôs a estrutura hexagonal do benzeno após ter sonhado com uma serpente mordendo a própria cauda, resolvendo um dos maiores enigmas da química orgânica.",
+      "frase2": "A estrutura do benzeno é a base de toda a química aromática, incluindo corantes, plásticos, medicamentos, pesticidas e polímeros que formam a espinha dorsal da indústria química moderna."
+    },
+    {
+      "data": "11-13",
+      "mes": 11,
+      "dia": 13,
+      "titulo": "Descoberta da serotonina (Rapport, Green & Page, 1948)",
+      "frase1": "Maurice Rapport, Arda Green e Irvine Page isolaram e identificaram a serotonina do soro sanguíneo, percebendo que era um potente vasoconstritor e neurotransmissor.",
+      "frase2": "A serotonina regula humor, sono, apetite e cognição; sua desregulação está ligada à depressão, e os antidepressivos ISRS que a modulam são os psicofármacos mais prescritos do mundo."
+    },
+    {
+      "data": "11-14",
+      "mes": 11,
+      "dia": 14,
+      "titulo": "Insulina administrada a um paciente humano (Banting, 1922)",
+      "frase1": "Em 11 de janeiro de 1922, Frederick Banting e Charles Best administraram insulina a Leonard Thompson, um jovem diabético de 14 anos que estava morrendo, salvando sua vida.",
+      "frase2": "Em meses, a insulina passou de descoberta a medicamento produzido em escala industrial, convertendo o diabetes de sentença de morte a condição gerenciável para milhões de pessoas."
+    },
+    {
+      "data": "11-15",
+      "mes": 11,
+      "dia": 15,
+      "titulo": "Descoberta do magnésio (Humphry Davy, 1808)",
+      "frase1": "Humphry Davy isolou o magnésio por eletrólise de óxido de magnésio, identificando um novo metal leve com propriedades únicas de leveza e resistência.",
+      "frase2": "O magnésio é essencial em ligas leves para aeronaves, automóveis e dispositivos eletrônicos portáteis, além de ser vital para mais de 300 reações enzimáticas no corpo humano."
+    },
+    {
+      "data": "11-16",
+      "mes": 11,
+      "dia": 16,
+      "titulo": "Descoberta do gene Hox — controle do desenvolvimento (Edward Lewis, 1978)",
+      "frase1": "Edward Lewis descobriu os genes Hox, que controlam o plano corporal dos animais determinando quais estruturas se formam em cada segmento do embrião.",
+      "frase2": "Os genes Hox são conservados de insetos a humanos e sua compreensão é fundamental para entender má-formações congênitas, regeneração de tecidos e o desenvolvimento embrionário."
+    },
+    {
+      "data": "11-17",
+      "mes": 11,
+      "dia": 17,
+      "titulo": "Descoberta do éxon do gene da insulina (Bell et al., 1979)",
+      "frase1": "Graeme Bell e colaboradores clonaram e sequenciaram o gene humano da insulina, revelando sua estrutura de éxons e íntrons e abrindo o caminho para a insulina recombinante.",
+      "frase2": "A clonagem do gene da insulina permitiu produzir insulina humana em bactérias, tornando o suprimento de insulina seguro, ilimitado e independente de fontes animais."
+    },
+    {
+      "data": "11-18",
+      "mes": 11,
+      "dia": 18,
+      "titulo": "Descoberta do hidrogênio (Henry Cavendish, 1766)",
+      "frase1": "Henry Cavendish isolou o hidrogênio ao dissolver metais em ácidos e coletar o gás produzido, caracterizando-o como uma substância inflamável distinta do ar.",
+      "frase2": "O hidrogênio é o elemento mais abundante do universo, o combustível das estrelas e uma das maiores apostas para a descarbonização da economia global no século XXI."
+    },
+    {
+      "data": "11-19",
+      "mes": 11,
+      "dia": 19,
+      "titulo": "Descoberta do nitrogênio (Daniel Rutherford, 1772)",
+      "frase1": "Daniel Rutherford isolou o nitrogênio ao remover oxigênio e dióxido de carbono do ar, identificando o gás restante que não sustentava combustão nem respiração.",
+      "frase2": "O nitrogênio compõe 78% da atmosfera e é essencial para a vida como componente de proteínas e DNA; o processo Haber-Bosch de fixação do nitrogênio alimenta metade da humanidade."
+    },
+    {
+      "data": "11-20",
+      "mes": 11,
+      "dia": 20,
+      "titulo": "Síntese do primeiro material semicondutor — germânio puro (1945)",
+      "frase1": "Pesquisadores dos Bell Labs purificaram o germânio ao nível necessário para criar o primeiro transistor, desenvolvendo técnicas de purificação de zona que transformaram a eletrônica.",
+      "frase2": "O germânio foi o material do primeiro transistor e impulsionou as técnicas de purificação de semicondutores que tornaram possíveis os chips de silício que alimentam a era digital."
+    },
+    {
+      "data": "11-21",
+      "mes": 11,
+      "dia": 21,
+      "titulo": "Descoberta da fotossíntese oxigênica (Jan Ingenhousz, 1779)",
+      "frase1": "Jan Ingenhousz descobriu que plantas liberam oxigênio somente na presença de luz solar, e consomem oxigênio no escuro, revelando a natureza fotoquímica da fotossíntese.",
+      "frase2": "Essa descoberta foi essencial para entender o ciclo do oxigênio na Terra, a base da cadeia alimentar e inspira hoje o desenvolvimento de células solares artificiais baseadas na fotossíntese."
+    },
+    {
+      "data": "11-22",
+      "mes": 11,
+      "dia": 22,
+      "titulo": "Descoberta do éter como propelente aerosol (Rotheim, 1926)",
+      "frase1": "Erik Rotheim patenteou a lata aerossol em 1926, usando gás comprimido para propelir líquidos em spray por uma válvula, criando um sistema de entrega versátil e portátil.",
+      "frase2": "O aerossol revolucionou a administração de medicamentos inalados para asma e DPOC, inseticidas, tintas, produtos de higiene e desinfetantes usados por bilhões de pessoas."
+    },
+    {
+      "data": "11-23",
+      "mes": 11,
+      "dia": 23,
+      "titulo": "Primeira tomografia por emissão de pósitrons — PET scan (Ter-Pogossian, 1975)",
+      "frase1": "Michel Ter-Pogossian e colaboradores desenvolveram o PET scan, que usa a emissão de pósitrons de radioisótopos para criar imagens funcionais do metabolismo de órgãos vivos.",
+      "frase2": "O PET scan detecta tumores, avalia o metabolismo cerebral em doenças como Alzheimer e Parkinson, e guia cirurgias de epilepsia com uma precisão impossível para outros exames de imagem."
+    },
+    {
+      "data": "11-24",
+      "mes": 11,
+      "dia": 24,
+      "titulo": "Origem das Espécies publicada (Charles Darwin, 1859)",
+      "frase1": "Charles Darwin publicou 'A Origem das Espécies' em 24 de novembro de 1859, vendendo todos os 1.250 exemplares da primeira edição no mesmo dia de lançamento.",
+      "frase2": "A teoria da evolução por seleção natural é o conceito unificador de toda a biologia, essencial para medicina, farmacologia, agricultura, ecologia e biotecnologia modernas."
+    },
+    {
+      "data": "11-25",
+      "mes": 11,
+      "dia": 25,
+      "titulo": "Descoberta do Australopithecus — Lucy (1974)",
+      "frase1": "Donald Johanson descobriu Lucy, um esqueleto de Australopithecus afarensis de 3,2 milhões de anos na Etiópia, revelando um ancestral humano que já caminhava ereto.",
+      "frase2": "Lucy redefiniu nossa compreensão da evolução humana, mostrando que a postura ereta precedeu o aumento do cérebro e que nossa linhagem é muito mais antiga do que se pensava."
+    },
+    {
+      "data": "11-26",
+      "mes": 11,
+      "dia": 26,
+      "titulo": "Curiosity rover pousa em Marte (2012)",
+      "frase1": "O rover Curiosity da NASA pousou em Marte em 6 de agosto de 2012 usando um revolucionário sistema de grua aérea, iniciando a exploração do cratéra Gale em busca de condições habitáveis.",
+      "frase2": "O Curiosity confirmou que Marte já teve água líquida e ambientes potencialmente habitáveis para vida microbiana, transformando a astrobiologia e o planejamento de missões humanas ao planeta."
+    },
+    {
+      "data": "11-27",
+      "mes": 11,
+      "dia": 27,
+      "titulo": "Prêmio Nobel instituído (Alfred Nobel, 1895)",
+      "frase1": "Alfred Nobel assinou seu testamento em 27 de novembro de 1895, destinando sua fortuna a prêmios anuais em física, química, medicina, literatura e paz.",
+      "frase2": "O Nobel tornou-se o maior reconhecimento científico do mundo, promovendo e visibilizando descobertas que beneficiam a humanidade e inspirando gerações de cientistas."
+    },
+    {
+      "data": "11-28",
+      "mes": 11,
+      "dia": 28,
+      "titulo": "Descoberta do éter como componente universal (Fresnel — onda da luz, 1818)",
+      "frase1": "Augustin-Jean Fresnel demonstrou matematicamente que a luz se comporta como onda transversal, explicando difração e polarização com uma teoria ondulatória completa.",
+      "frase2": "O trabalho de Fresnel em óptica ondulatória levou ao desenvolvimento de lentes de Fresnel, usadas em faróis, projetores e painéis solares concentradores de alta eficiência."
+    },
+    {
+      "data": "11-29",
+      "mes": 11,
+      "dia": 29,
+      "titulo": "Descoberta do mapa do cérebro por ressonância magnética funcional (Ogawa, 1990)",
+      "frase1": "Seiji Ogawa descobriu o efeito BOLD, base da ressonância magnética funcional, que detecta variações no fluxo sanguíneo associadas à atividade neuronal sem uso de contraste ou radiação.",
+      "frase2": "A fMRI revolucionou a neurociência cognitiva, permitindo mapear funções cerebrais em tempo real e sendo usada em diagnóstico de tumores, epilepsia, AVC e em pesquisa de linguagem e emoção."
+    },
+    {
+      "data": "11-30",
+      "mes": 11,
+      "dia": 30,
+      "titulo": "ChatGPT lançado — era da IA generativa (OpenAI, 2022)",
+      "frase1": "A OpenAI lançou o ChatGPT em 30 de novembro de 2022, um modelo de linguagem de grande escala capaz de dialogar, escrever código, criar textos e responder perguntas com fluência inédita.",
+      "frase2": "O ChatGPT atingiu 100 milhões de usuários em dois meses — o produto de maior adoção da história — e desencadeou uma revolução na inteligência artificial com impactos profundos em todas as áreas do conhecimento."
+    },
+    {
+      "data": "12-01",
+      "mes": 12,
+      "dia": 1,
+      "titulo": "Descoberta do antimônio (Basílio Valentim, séc. XV)",
+      "frase1": "Basílio Valentim descreveu o antimônio e seus compostos no século XV, sendo um dos primeiros elementos a terem suas propriedades documentadas com detalhe na tradição alquímica.",
+      "frase2": "O antimônio é hoje essencial em retardantes de chama para plásticos e eletrônicos, em baterias de chumbo-ácido e em tratamentos de leishmaniose em países tropicais."
+    },
+    {
+      "data": "12-02",
+      "mes": 12,
+      "dia": 2,
+      "titulo": "Primeira reação nuclear em cadeia sustentada (Fermi, 1942)",
+      "frase1": "Enrico Fermi dirigiu a equipe que ativou a Pilha de Chicago 1 em 2 de dezembro de 1942, realizando a primeira reação nuclear em cadeia autossustentada e controlada da história.",
+      "frase2": "Esse experimento provou o conceito que tornaria possíveis usinas nucleares civis que hoje geram 10% da eletricidade mundial com baixíssima emissão de carbono."
+    },
+    {
+      "data": "12-03",
+      "mes": 12,
+      "dia": 3,
+      "titulo": "Coração artificial total implantado (Robert Jarvik, 1982)",
+      "frase1": "Barney Clark recebeu o primeiro coração artificial total permanente, o Jarvik-7, implantado pela equipe do Dr. William DeVries em Salt Lake City, sobrevivendo por 112 dias.",
+      "frase2": "O coração artificial abriu a era dos dispositivos de assistência ventricular e impulsionou décadas de pesquisa em biomateriais, biomecânica e engenharia cardiovascular que salvam milhares de vidas."
+    },
+    {
+      "data": "12-04",
+      "mes": 12,
+      "dia": 4,
+      "titulo": "Descoberta do elemento boro (Davy, Gay-Lussac & Thénard, 1808)",
+      "frase1": "Humphry Davy e independentemente Gay-Lussac e Thénard isolaram o boro em 1808 por redução do ácido bórico, identificando um novo semimetal com propriedades únicas.",
+      "frase2": "O boro é essencial em fibras de boro de alta resistência para aeronaves, em vidro borossilicato (Pyrex), em neutron capture therapy contra tumores e em borax para detergentes."
+    },
+    {
+      "data": "12-05",
+      "mes": 12,
+      "dia": 5,
+      "titulo": "Primeiro bypass coronário (Favaloro, 1967)",
+      "frase1": "René Favaloro realizou o primeiro bypass coronário com enxerto de veia safena, criando um desvio cirúrgico ao redor de artérias coronárias obstruídas para restaurar o fluxo sanguíneo.",
+      "frase2": "O bypass coronário é hoje um dos procedimentos cirúrgicos mais realizados no mundo, com mais de 800 mil operações anuais que salvam pacientes com doença arterial coronariana grave."
+    },
+    {
+      "data": "12-06",
+      "mes": 12,
+      "dia": 6,
+      "titulo": "Descoberta dos pulsares (Jocelyn Bell Burnell, 1967)",
+      "frase1": "Jocelyn Bell Burnell detectou o primeiro pulsar em novembro de 1967 durante seu doutorado em Cambridge, identificando pulsos de rádio tão regulares que inicialmente pareciam de origem artificial.",
+      "frase2": "Os pulsares são usados como relógios cósmicos para testar a relatividade geral, detectar ondas gravitacionais de baixa frequência e estudar a matéria densa em condições impossíveis em laboratório."
+    },
+    {
+      "data": "12-07",
+      "mes": 12,
+      "dia": 7,
+      "titulo": "Energia geotérmica como fonte de eletricidade (Larderello, 1904)",
+      "frase1": "Piero Ginori Conti gerou eletricidade a partir de vapor geotérmico em Larderello, Itália, pela primeira vez na história, iluminando cinco lâmpadas com calor da Terra.",
+      "frase2": "A energia geotérmica é uma fonte renovável disponível 24 horas por dia, independente do clima, e fornece hoje eletricidade e aquecimento para países como Islândia, Quênia e El Salvador."
+    },
+    {
+      "data": "12-08",
+      "mes": 12,
+      "dia": 8,
+      "titulo": "Descoberta do cálcio (Humphry Davy, 1808)",
+      "frase1": "Humphry Davy isolou o cálcio por eletrólise da cal hidratada, identificando o metal por trás do mineral mais abundante nos ossos e dentes dos vertebrados.",
+      "frase2": "O cálcio é essencial para a estrutura óssea, contração muscular, transmissão nervosa e coagulação do sangue; sua suplementação previne osteoporose em milhões de pessoas."
+    },
+    {
+      "data": "12-09",
+      "mes": 12,
+      "dia": 9,
+      "titulo": "Descoberta do mapa genético completo do verme C. elegans (1998)",
+      "frase1": "O sequenciamento completo do genoma do Caenorhabditis elegans em 1998 foi o primeiro para um animal multicelular, revelando 19 mil genes e a base genética do desenvolvimento.",
+      "frase2": "O C. elegans tornou-se o organismo modelo mais importante da biologia molecular, com descobertas nele realizadas levando a três Prêmios Nobel relacionados à apoptose, RNAi e autofagia."
+    },
+    {
+      "data": "12-10",
+      "mes": 12,
+      "dia": 10,
+      "titulo": "Primeiro Nobel de Física entregue (Röntgen, 1901)",
+      "frase1": "Wilhelm Röntgen recebeu o primeiro Prêmio Nobel de Física em 10 de dezembro de 1901 pela descoberta dos raios X, recusando patentear a tecnologia para que toda a humanidade se beneficiasse.",
+      "frase2": "O gesto de Röntgen de não patentear os raios X permitiu que a tecnologia se espalhasse rapidamente por hospitais do mundo todo, salvando vidas desde os primeiros meses após a descoberta."
+    },
+    {
+      "data": "12-11",
+      "mes": 12,
+      "dia": 11,
+      "titulo": "Protocolo TCP/IP padronizado (Cerf & Kahn, 1974)",
+      "frase1": "Vint Cerf e Bob Kahn publicaram o protocolo TCP/IP em 1974, definindo a linguagem comum que permite computadores de qualquer tipo comunicar-se em redes interconectadas.",
+      "frase2": "O TCP/IP é a fundação técnica da internet: todo e-mail, streaming, videochamada e download que acontece hoje no mundo utiliza esse protocolo desenvolvido há meio século."
+    },
+    {
+      "data": "12-12",
+      "mes": 12,
+      "dia": 12,
+      "titulo": "Sintetização do primeiro antibiótico de glicopeptídeo — vancomicina (1953)",
+      "frase1": "Edmund Kornfeld isolou a vancomicina do solo em 1953, identificando um antibiótico eficaz contra bactérias gram-positivas resistentes a outros tratamentos disponíveis.",
+      "frase2": "A vancomicina é ainda hoje o antibiótico de última linha contra MRSA e enterococos resistentes em UTIs, sendo um dos medicamentos mais importantes da medicina de emergência."
+    },
+    {
+      "data": "12-13",
+      "mes": 12,
+      "dia": 13,
+      "titulo": "Descoberta da corrente elétrica de indução (Michael Faraday, 1831)",
+      "frase1": "Michael Faraday descobriu a indução eletromagnética ao observar que um campo magnético variável gera uma corrente elétrica em um condutor próximo, formulando as leis da indução.",
+      "frase2": "A indução eletromagnética é o princípio dos geradores e transformadores elétricos que produzem e distribuem praticamente toda a eletricidade consumida no mundo."
+    },
+    {
+      "data": "12-14",
+      "mes": 12,
+      "dia": 14,
+      "titulo": "Quantum de energia — início da física quântica (Max Planck, 1900)",
+      "frase1": "Max Planck apresentou em 14 de dezembro de 1900 a hipótese de que a energia é emitida em pacotes discretos chamados quanta, resolvendo a catástrofe ultravioleta da física clássica.",
+      "frase2": "A hipótese do quantum de Planck marcou o nascimento da física quântica, que descreve o comportamento da matéria em escala atômica e é base de semicondutores, lasers e MRI."
+    },
+    {
+      "data": "12-15",
+      "mes": 12,
+      "dia": 15,
+      "titulo": "Descoberta da transmissão sináptica química (Loewi, 1921)",
+      "frase1": "Otto Loewi demonstrou que nervos se comunicam por substâncias químicas ao observar que o extrato do fluido cardíaco de uma rã estimulada podia desacelerar outro coração.",
+      "frase2": "A neurotransmissão química é o mecanismo de todo o sistema nervoso, e seu entendimento é a base de anestésicos, antidepressivos, ansiolíticos e medicamentos para Parkinson e Alzheimer."
+    },
+    {
+      "data": "12-16",
+      "mes": 12,
+      "dia": 16,
+      "titulo": "Descoberta do plutônio — isolamento (1942)",
+      "frase1": "Glenn Seaborg e sua equipe isolaram pela primeira vez plutônio em quantidade visível a olho nu em dezembro de 1942, abrindo caminho para sua produção em escala.",
+      "frase2": "Além da aplicação militar, o plutônio-238 alimenta geradores de radioisótopos de missões espaciais como Cassini, New Horizons e Mars Curiosity, funcionando por décadas sem manutenção."
+    },
+    {
+      "data": "12-17",
+      "mes": 12,
+      "dia": 17,
+      "titulo": "Primeiro voo motorizado da história (Wright Brothers, 1903)",
+      "frase1": "Em 17 de dezembro de 1903, Orville Wright realizou o primeiro voo motorizado controlado da história em Kitty Hawk, Carolina do Norte, percorrendo 36 metros em 12 segundos.",
+      "frase2": "Esse voo transformou a civilização: em apenas 66 anos depois, humanos pousavam na Lua, e hoje mais de 100 mil voos comerciais transportam pessoas e mercadorias ao redor do globo diariamente."
+    },
+    {
+      "data": "12-18",
+      "mes": 12,
+      "dia": 18,
+      "titulo": "Descoberta do elemento urânio (Martin Klaproth, 1789)",
+      "frase1": "Martin Klaproth identificou o urânio ao analisar a pechblenda, nomeando o novo elemento em homenagem ao planeta Urano, recém-descoberto por Herschel.",
+      "frase2": "O urânio é o combustível dos reatores nucleares que geram energia elétrica de baixo carbono, e seu estudo levou à descoberta da radioatividade e de toda a física nuclear."
+    },
+    {
+      "data": "12-19",
+      "mes": 12,
+      "dia": 19,
+      "titulo": "Sequenciamento de RNA mensageiro (Matthaei & Nirenberg, 1961)",
+      "frase1": "Marshall Nirenberg e Heinrich Matthaei decifraram o primeiro códon genético ao descobrir que o RNA poliuridílico codificava apenas fenilalanina, abrindo a decifração do código genético.",
+      "frase2": "Decifrar o código genético foi um dos maiores feitos científicos do século XX e tornou possível a engenharia de proteínas, as vacinas de mRNA e toda a biotecnologia moderna."
+    },
+    {
+      "data": "12-20",
+      "mes": 12,
+      "dia": 20,
+      "titulo": "Descoberta do HIV como causa da AIDS (Montagnier & Barré-Sinoussi, 1983)",
+      "frase1": "Luc Montagnier e Françoise Barré-Sinoussi isolaram o vírus da imunodeficiência humana em pacientes com AIDS em 1983, identificando o agente causador da epidemia que varreria o mundo.",
+      "frase2": "A identificação do HIV tornou possível o desenvolvimento de testes diagnósticos, antirretrovirais e estratégias de prevenção que transformaram o HIV de pandemia devastadora em doença crônica controlável."
+    },
+    {
+      "data": "12-21",
+      "mes": 12,
+      "dia": 21,
+      "titulo": "Solstício e calendário astronômico — Stonehenge e astronomia antiga",
+      "frase1": "As civilizações antigas, incluindo os construtores de Stonehenge há 5.000 anos, alinharam monumentos ao solstício de inverno, demonstrando um profundo conhecimento astronômico.",
+      "frase2": "O estudo dos calendários astronômicos revelou que a ciência observacional existe há milênios, sendo o fundamento da navegação, da agricultura e de toda a astronomia moderna."
+    },
+    {
+      "data": "12-22",
+      "mes": 12,
+      "dia": 22,
+      "titulo": "Descoberta do élio no Sol (Lockyer & Janssen, 1868)",
+      "frase1": "Joseph Norman Lockyer e Pierre Janssen identificaram independentemente uma linha espectral desconhecida no Sol durante um eclipse, descobrindo o hélio décadas antes de isolá-lo na Terra.",
+      "frase2": "O hélio é essencial em ressonância magnética, soldagem de precisão, criogenia de supercondutores e em balões meteorológicos e aerostáticos usados em pesquisa atmosférica."
+    },
+    {
+      "data": "12-23",
+      "mes": 12,
+      "dia": 23,
+      "titulo": "Transistor inventado (Bell Labs, 1947)",
+      "frase1": "John Bardeen, Walter Brattain e William Shockley demonstraram o transistor de ponto de contato em 23 de dezembro de 1947 nos laboratórios Bell, substituindo as válvulas termiônicas.",
+      "frase2": "O transistor é o componente mais fabricado da história — bilhões por segundo — e é a peça fundamental de todos os computadores, celulares e eletrônicos que definem o mundo moderno."
+    },
+    {
+      "data": "12-24",
+      "mes": 12,
+      "dia": 24,
+      "titulo": "Foto da Terra vista do espaço — Earthrise (Apollo 8, 1968)",
+      "frase1": "William Anders fotografou a Terra surgindo sobre o horizonte lunar durante a missão Apollo 8, criando a icônica imagem 'Earthrise' que mostrou ao mundo a fragilidade do planeta.",
+      "frase2": "A foto Earthrise é considerada uma das mais influentes da história e impulsionou diretamente o movimento ambientalista moderno, levando à criação do Dia da Terra em 1970."
+    },
+    {
+      "data": "12-25",
+      "mes": 12,
+      "dia": 25,
+      "titulo": "Telescópio Espacial James Webb — lançamento (2021)",
+      "frase1": "O telescópio James Webb foi lançado em 25 de dezembro de 2021, sendo o maior e mais poderoso telescópio espacial já construído, operando no infravermelho a 1,5 milhão de quilômetros da Terra.",
+      "frase2": "O James Webb captou as imagens das galáxias mais antigas já observadas, analisou atmosferas de exoplanetas e está revolucionando a cosmologia e a busca por condições habitáveis no universo."
+    },
+    {
+      "data": "12-26",
+      "mes": 12,
+      "dia": 26,
+      "titulo": "Descoberta do rádio por Marie Curie — anúncio (1898)",
+      "frase1": "Marie e Pierre Curie anunciaram formalmente a descoberta do rádio em dezembro de 1898, apresentando evidências de um novo elemento radiativo 900 vezes mais ativo que o urânio.",
+      "frase2": "O rádio foi usado nas primeiras décadas do século XX para tratar cânceres superficiais e tumores, pioneirando a radioterapia que hoje salva milhões de vidas por ano em todo o mundo."
+    },
+    {
+      "data": "12-27",
+      "mes": 12,
+      "dia": 27,
+      "titulo": "Descoberta dos neuropeptídeos — encefalinas (Hughes & Kosterlitz, 1975)",
+      "frase1": "John Hughes e Hans Kosterlitz descobriram as encefalinas, os primeiros neuropeptídeos opioides endógenos, revelando que o cérebro produz seus próprios analgésicos naturais.",
+      "frase2": "Os opioides endógenos regulam a dor, o humor e a recompensa; sua descoberta abriu caminho para analgésicos mais seletivos e para entender a neurobiologia da dependência química."
+    },
+    {
+      "data": "12-28",
+      "mes": 12,
+      "dia": 28,
+      "titulo": "Raios X demonstrados ao público (Röntgen, 28 dez. 1895)",
+      "frase1": "Em 28 de dezembro de 1895, Röntgen enviou sua comunicação científica sobre os raios X com fotografias incluídas, tornando pública a descoberta que chocou e fascinou o mundo científico.",
+      "frase2": "A rapidez com que os raios X passaram do laboratório para hospitais — em menos de um ano — é um dos maiores exemplos de impacto imediato de uma descoberta científica na medicina."
+    },
+    {
+      "data": "12-29",
+      "mes": 12,
+      "dia": 29,
+      "titulo": "Nanotecnologia proposta (Richard Feynman, 1959)",
+      "frase1": "Richard Feynman proferiu a palestra 'There's Plenty of Room at the Bottom' em 29 de dezembro de 1959, propondo a ideia de manipular matéria átomo por átomo.",
+      "frase2": "A visão de Feynman tornou-se realidade com o microscópio de tunelamento, nanopartículas para entrega de medicamentos, nanotubos de carbono e materiais com propriedades impossíveis em escala macro."
+    },
+    {
+      "data": "12-30",
+      "mes": 12,
+      "dia": 30,
+      "titulo": "Descoberta do prion como agente infeccioso sem ácido nucleico (Prusiner, 1982)",
+      "frase1": "Stanley Prusiner publicou em 1982 a teoria de que certas doenças neurodegenerativas eram causadas por proteínas mal enoveladas sem qualquer DNA ou RNA, que ele chamou de príons.",
+      "frase2": "A descoberta dos príons desafiou o dogma central da biologia e abriu pesquisas sobre doenças como Alzheimer e Parkinson, onde o mal enovelamento de proteínas também desempenha papel central."
+    },
+    {
+      "data": "12-31",
+      "mes": 12,
+      "dia": 31,
+      "titulo": "Síntese do primeiro RNA catalisador — ribozima (Cech & Altman, 1982)",
+      "frase1": "Thomas Cech e Sidney Altman descobriram independentemente que moléculas de RNA podiam catalisar reações químicas, desafiando a ideia de que apenas proteínas atuavam como enzimas.",
+      "frase2": "As ribozimas apoiam a hipótese do 'mundo do RNA' para a origem da vida e são exploradas como ferramentas terapêuticas para silenciar genes defeituosos em doenças genéticas e câncer."
+    }
+  ]
+}

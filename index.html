@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Curiosity Lab</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <header>
+        <h1>Curiosity Lab</h1>
+        <p>O que vamos descobrir hoje?</p>
+    </header>
+
+    <main>
+
+        <section class="games">
+
+            <button class="btn-cientista"
+                 onclick="loadGame('cientista')">
+                🔬 Cientista do dia
+            </button>
+
+            <button class="btn-descoberta"
+                 onclick="loadGame('descoberta')">
+                💡 Descoberta do dia
+            </button>
+
+            <button class="btn-aviao"
+                 onclick="loadGame('aviao')">
+                ✈️ Avião do dia
+            </button>
+
+        </section>
+
+        <section id="content">
+            <p>Selecione uma categoria para começar!</p>
+        </section>
+
+    </main>
+
+    <script src="script.js"></script>
+
+</body>
+</html>

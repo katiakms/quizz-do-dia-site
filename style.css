@@ -1,0 +1,57 @@
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f4f5f8;
+    color: #263248;
+    margin: 0;
+    padding: 40px;
+}
+
+header {
+    text-align: center;
+    margin-bottom: 40px;
+}
+
+.games {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+}
+
+.games button {
+    background-color: white;
+    border: 1px solid #ddd;
+    border-radius: 12px;
+    padding: 30px;
+    font-size: 18px;
+    cursor: pointer;
+    transition: 0.2s;
+}
+
+
+.btn-cientista:hover {
+    background-color: #b1135d;
+    color: white;
+    transform: translateY(-4px);
+}
+
+.btn-descoberta:hover {
+    background-color: #1294128a;
+    color: white;
+    transform: translateY(-4px);
+}
+
+.btn-aviao:hover {
+    background-color: #263248;;
+    color: white;
+    transform: translateY(-4px);
+}
+
+#content {
+    max-width: 700px;
+    margin: 40px auto;
+    padding: 30px;
+    background-color: white;
+    border-radius: 12px;
+    min-height: 100px;
+}
