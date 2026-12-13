@@ -199,12 +199,6 @@ header {
     padding: 6px 12px;
 }
 
-.btn-perfil:hover {
-    background-color: #5b6dc9;
-    color: white;
-    transform: translateY(-4px);
-}
-
 .dados-botoes {
     display: flex;
     gap: 10px;
@@ -294,12 +288,6 @@ header {
     color: white;
 }
 
-.btn-ranking:hover {
-    background-color: #c9a100;
-    color: white;
-    transform: translateY(-4px);
-}
-
 .ranking {
     width: 100%;
     border-collapse: collapse;
@@ -316,4 +304,27 @@ header {
 .ranking tr.eu {
     background-color: #fff6d6;
     font-weight: bold;
+}
+
+.menu {
+    display: flex;
+    justify-content: center;
+    gap: 10px;
+    margin-top: 16px;
+}
+
+.menu-btn {
+    background-color: transparent;
+    border: 1px solid #263248;
+    border-radius: 20px;
+    padding: 6px 16px;
+    font-size: 14px;
+    color: #263248;
+    cursor: pointer;
+    transition: 0.2s;
+}
+
+.menu-btn:hover {
+    background-color: #263248;
+    color: white;
 }

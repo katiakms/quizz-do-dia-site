@@ -178,14 +178,6 @@ function ehAviacaoOuEspaco(evento) {
     return PALAVRAS_DESTAQUE.test(textoEvento + " " + textoPaginas);
 }
 
-function falaDeAviacao(evento) {
-    const textoEvento = semAcento(evento.text || "");
-    const textoPaginas = (evento.pages || [])
-        .map(p => semAcento((p.titles?.normalized || "") + " " + (p.extract || "")))
-        .join(" ");
-    return PALAVRAS_AVIACAO.test(textoEvento + " " + textoPaginas);
-}
-
 async function loadAconteceuHoje() {
 
     const content = document.getElementById("content");
