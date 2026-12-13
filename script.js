@@ -1,6 +1,10 @@
 
 async function loadGame(game) {
 
+     if (game === "aconteceu") {
+        return loadAconteceuHoje();
+    }
+
     const gameFiles = {
         cientista: "data/cientistadodia.json",
         descoberta: "data/descobertadodia.json",
@@ -59,6 +63,7 @@ async function loadGame(game) {
         if (plane.perguntas && plane.perguntas.length > 0) {
             content.appendChild(renderQuiz(plane.perguntas));
         }
+
     }
 
     function shuffle(array) {
@@ -134,4 +139,157 @@ async function loadGame(game) {
         const current = Date.UTC(date.getFullYear(), date.getMonth(), date.getDate());
         return Math.floor((current - start) / 86400000) + 1;
     }
+    
+}
+
+const PALAVRAS_DESTAQUE = /\b(aviao|avioes|aviacao|aviador|aviadora|aeronave|aeronaves|voo|voos|aeroporto|aeroportos|helicoptero|dirigivel|zeppelin|jato|boeing|airbus|aereo|aerea|aereos|aereas|aeroespacial|espacial|espaciais|astronauta|astronautas|cosmonauta|cosmonautas|foguete|foguetes|satelite|satelites|orbita|orbital|lunar|nasa|apollo|soyuz|sputnik|shuttle)\b/;
+
+function semAcento(texto) {
+    return texto.normalize("NFD").replace(/[\u0300-\u036f]/g, "").toLowerCase();
+}
+
+function ehAviacaoOuEspaco(evento) {
+    const textoEvento = semAcento(evento.text || "");
+    const textoPaginas = (evento.pages || [])
+        .map(p => semAcento((p.titles?.normalized || "") + " " + (p.extract || "")))
+        .join(" ");
+    return PALAVRAS_DESTAQUE.test(textoEvento + " " + textoPaginas);
+}
+
+function falaDeAviacao(evento) {
+    const textoEvento = semAcento(evento.text || "");
+    const textoPaginas = (evento.pages || [])
+        .map(p => semAcento((p.titles?.normalized || "") + " " + (p.extract || "")))
+        .join(" ");
+    return PALAVRAS_AVIACAO.test(textoEvento + " " + textoPaginas);
+}
+
+async function loadAconteceuHoje() {
+
+    const content = document.getElementById("content");
+    content.innerHTML = "<p>Buscando fatos de hoje...</p>";
+
+    const today = new Date();
+    const mm = String(today.getMonth() + 1).padStart(2, "0");
+    const dd = String(today.getDate()).padStart(2, "0");
+
+    try {
+        const response = await fetch(
+            `https://api.wikimedia.org/feed/v1/wikipedia/pt/onthisday/events/${mm}/${dd}`
+        );
+        if (!response.ok) throw new Error(`Erro ${response.status}`);
+
+        const data = await response.json();
+        const todos = (data.events || []).sort((a, b) => a.year - b.year);
+        const destaques = todos.filter(ehAviacaoOuEspaco);
+
+        const POR_PAGINA = 10;
+        let modo = destaques.length > 0 ? "destaques" : "todos";
+        let mostrados = 0;
+
+        content.innerHTML = "";
+
+        const titulo = document.createElement("h2");
+        titulo.textContent = "📅 Aconteceu hoje";
+        content.appendChild(titulo);
+
+        const subtitulo = document.createElement("h3");
+        subtitulo.textContent = `${dd}/${mm}`;
+        content.appendChild(subtitulo);
+
+        // Abas
+        const abas = document.createElement("div");
+        abas.className = "abas";
+
+        const abaDestaques = document.createElement("button");
+        abaDestaques.className = "aba";
+        abaDestaques.textContent = `✈️🚀 Aviação e espaço (${destaques.length})`;
+        abaDestaques.disabled = destaques.length === 0;
+
+        const abaTodos = document.createElement("button");
+        abaTodos.className = "aba";
+        abaTodos.textContent = `📅 Todos (${todos.length})`;
+
+        abas.appendChild(abaDestaques);
+        abas.appendChild(abaTodos);
+        content.appendChild(abas);
+
+        if (destaques.length === 0) {
+            const nota = document.createElement("p");
+            nota.className = "nota";
+            nota.textContent = "Nenhum fato de aviação ou espaço nessa data. Veja os outros acontecimentos do dia:";
+            content.appendChild(nota);
+        }
+
+        const lista = document.createElement("div");
+        content.appendChild(lista);
+
+        const botaoMais = document.createElement("button");
+        botaoMais.className = "ver-mais";
+        botaoMais.textContent = "Ver mais";
+        content.appendChild(botaoMais);
+
+        const credito = document.createElement("p");
+        credito.className = "credito";
+        credito.textContent = "Fonte: Wikipédia (licença CC BY-SA).";
+        content.appendChild(credito);
+
+        function listaAtual() {
+            return modo === "destaques" ? destaques : todos;
+        }
+
+        function mostrarMais() {
+            const atual = listaAtual();
+            atual.slice(mostrados, mostrados + POR_PAGINA).forEach(evento => {
+                lista.appendChild(criarEvento(evento));
+            });
+            mostrados += POR_PAGINA;
+            botaoMais.style.display = mostrados >= atual.length ? "none" : "block";
+        }
+
+        function trocarModo(novoModo) {
+            modo = novoModo;
+            mostrados = 0;
+            lista.innerHTML = "";
+            abaDestaques.classList.toggle("ativa", modo === "destaques");
+            abaTodos.classList.toggle("ativa", modo === "todos");
+            mostrarMais();
+        }
+
+        abaDestaques.addEventListener("click", () => trocarModo("destaques"));
+        abaTodos.addEventListener("click", () => trocarModo("todos"));
+        botaoMais.addEventListener("click", mostrarMais);
+
+        trocarModo(modo);
+
+    } catch (erro) {
+        content.innerHTML = "<p>Não consegui buscar os fatos de hoje. Tente de novo em instantes.</p>";
+        console.error(erro);
+    }
+}
+
+function criarEvento(evento) {
+
+    const bloco = document.createElement("div");
+    bloco.className = "evento";
+
+    const texto = document.createElement("p");
+    const ano = document.createElement("strong");
+    ano.textContent = `${evento.year} `;
+    texto.appendChild(ano);
+    texto.appendChild(document.createTextNode(`— ${evento.text}`));
+    bloco.appendChild(texto);
+
+    const link = evento.pages?.[0]?.content_urls?.desktop?.page;
+    if (link) {
+        const a = document.createElement("a");
+        a.href = link;
+        a.target = "_blank";
+        a.rel = "noopener noreferrer";
+        a.textContent = "Ler na Wikipédia ↗";
+        a.textContent = "Ler na Wikipédia ↗";
+        bloco.appendChild(a);
+    }
+
+    return bloco;
 }
