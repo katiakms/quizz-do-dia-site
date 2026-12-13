@@ -5,6 +5,14 @@ async function loadGame(game) {
         return loadAconteceuHoje();
     }
 
+    if (game === "ranking") {
+        return loadRanking();
+    }
+
+    if (game === "perfil") {
+        return loadPerfil();
+    }
+
     const gameFiles = {
         cientista: "data/cientistadodia.json",
         descoberta: "data/descobertadodia.json",
@@ -61,7 +69,7 @@ async function loadGame(game) {
         `;
 
         if (plane.perguntas && plane.perguntas.length > 0) {
-            content.appendChild(renderQuiz(plane.perguntas));
+            content.appendChild(renderQuiz(plane.perguntas, `${hojeISO()}|${plane.nome}`));
         }
 
     }
@@ -77,7 +85,7 @@ async function loadGame(game) {
         return arr;
     }
 
-    function renderQuiz(perguntas) {
+    function renderQuiz(perguntas, idBase) {
 
         const quiz = document.createElement("div");
         quiz.className = "quiz";
@@ -86,7 +94,16 @@ async function loadGame(game) {
         titulo.textContent = "🧠 Quiz";
         quiz.appendChild(titulo);
 
+        if (!jogadorAtual()) {
+            const aviso = document.createElement("p");
+            aviso.className = "nota";
+            aviso.textContent = "Digite seu nome lá em cima para suas respostas valerem no ranking.";
+            quiz.appendChild(aviso);
+        }
+
         perguntas.forEach((q, index) => {
+
+            const id = `${idBase}|${index}`;
 
             const bloco = document.createElement("div");
             bloco.className = "quiz-pergunta";
@@ -99,35 +116,40 @@ async function loadGame(game) {
             const feedback = document.createElement("p");
             feedback.className = "quiz-feedback";
 
-            const opcoes = shuffle([q.correta, ...q.erradas]);
+            function marcar(escolhida) {
+                bloco.querySelectorAll(".opcao").forEach(b => {
+                    b.disabled = true;
+                    if (b.textContent === q.correta) {
+                        b.classList.add("correta");
+                    } else if (b.textContent === escolhida) {
+                        b.classList.add("errada");
+                    }
+                });
+                feedback.textContent = escolhida === q.correta
+                    ? "✅ Acertou!"
+                    : "❌ Não foi dessa vez.";
+            }
 
-            opcoes.forEach(texto => {
+            shuffle([q.correta, ...q.erradas]).forEach(texto => {
                 const btn = document.createElement("button");
                 btn.className = "opcao";
                 btn.textContent = texto;
 
                 btn.addEventListener("click", () => {
-                    const botoes = bloco.querySelectorAll(".opcao");
-
-                    botoes.forEach(b => {
-                        b.disabled = true;
-                        if (b.textContent === q.correta) {
-                            b.classList.add("correta");
-                        }
-                    });
-
-                    if (texto === q.correta) {
-                        feedback.textContent = "✅ Acertou!";
-                    } else {
-                        btn.classList.add("errada");
-                        feedback.textContent = "❌ Não foi dessa vez.";
-                    }
+                    registrarResposta(id, texto, texto === q.correta, q.pergunta, q.correta);
+                    marcar(texto);
                 });
 
                 bloco.appendChild(btn);
             });
 
             bloco.appendChild(feedback);
+
+            const salva = respostaSalva(id);
+            if (salva) {
+                marcar(salva.escolha);
+            }
+
             quiz.appendChild(bloco);
         });
 
@@ -341,3 +363,354 @@ function criarEvento(evento) {
 
     return bloco;
 }
+
+
+/* ========== Jogador e ranking (salvo no navegador) ========== */
+
+const CHAVE_JOGADORES = "curiosity.jogadores";
+const CHAVE_ATUAL = "curiosity.jogadorAtual";
+
+function hojeISO() {
+    const d = new Date();
+    return `${d.getFullYear()}-${String(d.getMonth() + 1).padStart(2, "0")}-${String(d.getDate()).padStart(2, "0")}`;
+}
+
+function lerJogadores() {
+    try {
+        return JSON.parse(localStorage.getItem(CHAVE_JOGADORES)) || {};
+    } catch {
+        return {};
+    }
+}
+
+function salvarJogadores(jogadores) {
+    localStorage.setItem(CHAVE_JOGADORES, JSON.stringify(jogadores));
+}
+
+function jogadorAtual() {
+    return localStorage.getItem(CHAVE_ATUAL);
+}
+
+function entrarComoJogador(nome) {
+    nome = nome.trim().slice(0, 20);
+    if (!nome) return;
+
+    const jogadores = lerJogadores();
+    if (!jogadores[nome]) {
+        jogadores[nome] = { respostas: {} };
+    }
+    salvarJogadores(jogadores);
+    localStorage.setItem(CHAVE_ATUAL, nome);
+    renderJogador();
+}
+
+function sairDoJogador() {
+    localStorage.removeItem(CHAVE_ATUAL);
+    renderJogador();
+}
+
+function registrarResposta(id, escolha, certa, pergunta, correta) {
+    const nome = jogadorAtual();
+    if (!nome) return;
+
+    const jogadores = lerJogadores();
+    jogadores[nome] = jogadores[nome] || { respostas: {} };
+
+    // só a primeira resposta de cada pergunta conta
+    if (jogadores[nome].respostas[id]) return;
+
+    jogadores[nome].respostas[id] = { escolha, certa, pergunta, correta };
+    salvarJogadores(jogadores);
+}
+
+function respostaSalva(id) {
+    const nome = jogadorAtual();
+    if (!nome) return null;
+    return lerJogadores()[nome]?.respostas[id] || null;
+}
+
+/* ========== Exportar / importar ========== */
+
+function exportarDados() {
+    const nome = jogadorAtual();
+    const jogadores = lerJogadores();
+    const dados = nome ? { [nome]: jogadores[nome] } : jogadores;
+
+    const blob = new Blob([JSON.stringify(dados, null, 2)], { type: "application/json" });
+    const url = URL.createObjectURL(blob);
+
+    const a = document.createElement("a");
+    a.href = url;
+    a.download = `curiosity-lab-${(nome || "todos").replace(/[^\w-]/g, "_")}.json`;
+    a.click();
+
+    URL.revokeObjectURL(url);
+}
+
+function importarDados(arquivo, aoTerminar) {
+    const leitor = new FileReader();
+
+    leitor.onload = () => {
+        try {
+            const recebidos = JSON.parse(leitor.result);
+            const jogadores = lerJogadores();
+            let novas = 0;
+
+            Object.entries(recebidos).forEach(([nome, dados]) => {
+                if (["__proto__", "constructor", "prototype"].includes(nome)) return;
+                if (!dados || typeof dados.respostas !== "object") return;
+
+                const nomeLimpo = String(nome).slice(0, 20);
+                jogadores[nomeLimpo] = jogadores[nomeLimpo] || { respostas: {} };
+
+                Object.entries(dados.respostas).forEach(([id, r]) => {
+                    if (jogadores[nomeLimpo].respostas[id]) return;
+                    if (!r || typeof r.certa !== "boolean") return;
+
+                    jogadores[nomeLimpo].respostas[id] = {
+                        escolha: String(r.escolha ?? ""),
+                        certa: r.certa,
+                        pergunta: r.pergunta ? String(r.pergunta) : undefined,
+                        correta: r.correta ? String(r.correta) : undefined
+                    };
+                    novas++;
+                });
+            });
+
+            salvarJogadores(jogadores);
+            alert(`Importado! ${novas} respostas novas.`);
+            aoTerminar();
+
+        } catch (erro) {
+            alert("Esse arquivo não parece ser um backup do Curiosity Lab.");
+            console.error(erro);
+        }
+    };
+
+    leitor.readAsText(arquivo);
+}
+
+function criarBotoesDados(recarregar) {
+    const area = document.createElement("div");
+    area.className = "dados-botoes";
+
+    const exportar = document.createElement("button");
+    exportar.className = "link-btn";
+    exportar.textContent = "⬇️ Exportar meus dados";
+    exportar.addEventListener("click", exportarDados);
+
+    const importar = document.createElement("button");
+    importar.className = "link-btn";
+    importar.textContent = "⬆️ Importar de um amigo";
+
+    const arquivo = document.createElement("input");
+    arquivo.type = "file";
+    arquivo.accept = "application/json,.json";
+    arquivo.style.display = "none";
+    arquivo.addEventListener("change", () => {
+        if (arquivo.files[0]) importarDados(arquivo.files[0], recarregar);
+    });
+    importar.addEventListener("click", () => arquivo.click());
+
+    area.append(exportar, importar, arquivo);
+    return area;
+}
+
+/* ========== Perfil ========== */
+
+function formatarData(iso) {
+    const [a, m, d] = iso.split("-");
+    return `${d}/${m}/${a}`;
+}
+
+function loadPerfil() {
+
+    const content = document.getElementById("content");
+    content.innerHTML = "";
+
+    const titulo = document.createElement("h2");
+    titulo.textContent = "👤 Meu perfil";
+    content.appendChild(titulo);
+
+    const nome = jogadorAtual();
+
+    if (!nome) {
+        const aviso = document.createElement("p");
+        aviso.textContent = "Digite seu nome lá em cima para ver seu perfil.";
+        content.appendChild(aviso);
+        content.appendChild(criarBotoesDados(loadPerfil));
+        return;
+    }
+
+    const subtitulo = document.createElement("h3");
+    subtitulo.textContent = nome;
+    content.appendChild(subtitulo);
+
+    content.appendChild(criarBotoesDados(loadPerfil));
+
+    const respostas = Object.entries(lerJogadores()[nome]?.respostas || {});
+    const total = respostas.length;
+    const acertos = respostas.filter(([, r]) => r.certa).length;
+    const erros = total - acertos;
+    const pct = total ? Math.round((acertos / total) * 100) : 0;
+
+    const stats = document.createElement("div");
+    stats.className = "stats";
+
+    [
+        [total, "respondidas"],
+        [acertos, "acertos"],
+        [erros, "erros"],
+        [`${pct}%`, "de acerto"]
+    ].forEach(([valor, rotulo]) => {
+        const caixa = document.createElement("div");
+        caixa.className = "stat";
+
+        const numero = document.createElement("strong");
+        numero.textContent = valor;
+
+        const legenda = document.createElement("span");
+        legenda.textContent = rotulo;
+
+        caixa.append(numero, legenda);
+        stats.appendChild(caixa);
+    });
+
+    content.appendChild(stats);
+
+    if (total === 0) {
+        const vazio = document.createElement("p");
+        vazio.textContent = "Você ainda não respondeu nenhuma pergunta. Vá em \"Avião do dia\" e faça o quiz!";
+        content.appendChild(vazio);
+        return;
+    }
+
+    respostas
+        .sort(([a], [b]) => b.localeCompare(a))
+        .forEach(([id, r]) => {
+            const [data, aviao, n] = id.split("|");
+
+            const bloco = document.createElement("div");
+            bloco.className = `resposta ${r.certa ? "certa" : "errada"}`;
+
+            const pergunta = document.createElement("p");
+            pergunta.className = "resposta-pergunta";
+            pergunta.textContent = r.pergunta || `Pergunta ${Number(n) + 1} (${aviao})`;
+
+            const detalhe = document.createElement("p");
+            detalhe.className = "resposta-detalhe";
+            detalhe.textContent = `${formatarData(data)} · ${aviao} · você marcou: ${r.escolha} ${r.certa ? "✅" : "❌"}`;
+
+            bloco.append(pergunta, detalhe);
+
+            if (!r.certa && r.correta) {
+                const certa = document.createElement("p");
+                certa.className = "resposta-detalhe";
+                certa.textContent = `Correta: ${r.correta}`;
+                bloco.appendChild(certa);
+            }
+
+            content.appendChild(bloco);
+        });
+}
+
+function renderJogador() {
+    const area = document.getElementById("jogador");
+    area.innerHTML = "";
+
+    const nome = jogadorAtual();
+
+    if (nome) {
+        const texto = document.createElement("span");
+        texto.textContent = `👤 ${nome} `;
+
+        const trocar = document.createElement("button");
+        trocar.className = "link-btn";
+        trocar.textContent = "trocar";
+        trocar.addEventListener("click", sairDoJogador);
+
+        area.append(texto, trocar);
+        return;
+    }
+
+    const input = document.createElement("input");
+    input.type = "text";
+    input.placeholder = "Seu nome ou apelido";
+    input.maxLength = 20;
+
+    const entrar = document.createElement("button");
+    entrar.className = "link-btn";
+    entrar.textContent = "Entrar";
+
+    entrar.addEventListener("click", () => entrarComoJogador(input.value));
+    input.addEventListener("keydown", e => {
+        if (e.key === "Enter") entrarComoJogador(input.value);
+    });
+
+    area.append(input, entrar);
+}
+
+function loadRanking() {
+
+    const content = document.getElementById("content");
+    content.innerHTML = "";
+
+    const titulo = document.createElement("h2");
+    titulo.textContent = "🏆 Ranking";
+    content.appendChild(titulo);
+
+    const linhas = Object.entries(lerJogadores())
+        .map(([nome, dados]) => {
+            const respostas = Object.values(dados.respostas || {});
+            return {
+                nome,
+                acertos: respostas.filter(r => r.certa).length,
+                total: respostas.length
+            };
+        })
+        .filter(l => l.total > 0)
+        .sort((a, b) =>
+            b.acertos - a.acertos ||
+            (b.acertos / b.total) - (a.acertos / a.total) ||
+            a.nome.localeCompare(b.nome)
+        );
+
+    if (linhas.length === 0) {
+        const vazio = document.createElement("p");
+        vazio.textContent = "Ninguém respondeu ao quiz ainda. Seja o primeiro!";
+        content.appendChild(vazio);
+        return;
+    }
+
+    const tabela = document.createElement("table");
+    tabela.className = "ranking";
+
+    const cabecalho = tabela.createTHead().insertRow();
+    ["#", "Nome", "Acertos", "Respondidas", "%"].forEach(texto => {
+        const th = document.createElement("th");
+        th.textContent = texto;
+        cabecalho.appendChild(th);
+    });
+
+    const corpo = tabela.createTBody();
+    const medalhas = ["🥇", "🥈", "🥉"];
+
+    linhas.forEach((l, i) => {
+        const tr = corpo.insertRow();
+        if (l.nome === jogadorAtual()) tr.className = "eu";
+
+        [
+            medalhas[i] || String(i + 1),
+            l.nome,
+            l.acertos,
+            l.total,
+            `${Math.round((l.acertos / l.total) * 100)}%`
+        ].forEach(valor => {
+            tr.insertCell().textContent = valor;
+        });
+    });
+
+    content.appendChild(tabela);
+}
+
+renderJogador();
