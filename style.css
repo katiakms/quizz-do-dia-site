@@ -189,3 +189,12 @@ header {
 .nota {
     font-style: italic;
 }
+
+.abas.filtros {
+    margin-top: -8px;
+}
+
+.abas.filtros .aba {
+    font-size: 13px;
+    padding: 6px 12px;
+}

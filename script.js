@@ -175,17 +175,29 @@ async function loadAconteceuHoje() {
 
     try {
         const response = await fetch(
-            `https://api.wikimedia.org/feed/v1/wikipedia/pt/onthisday/events/${mm}/${dd}`
+            `https://api.wikimedia.org/feed/v1/wikipedia/pt/onthisday/all/${mm}/${dd}`
         );
         if (!response.ok) throw new Error(`Erro ${response.status}`);
 
         const data = await response.json();
-        const todos = (data.events || []).sort((a, b) => a.year - b.year);
-        const destaques = todos.filter(ehAviacaoOuEspaco);
+
+        const ordenar = lista => [...(lista || [])].sort((a, b) => a.year - b.year);
+
+        const categorias = {
+            events: { rotulo: "📰 Acontecimentos", todos: ordenar(data.events) },
+            births: { rotulo: "🎂 Nascimentos", todos: ordenar(data.births) },
+            deaths: { rotulo: "🕯️ Mortes", todos: ordenar(data.deaths) }
+        };
+
+        Object.values(categorias).forEach(c => {
+            c.destaques = c.todos.filter(ehAviacaoOuEspaco);
+        });
 
         const POR_PAGINA = 10;
-        let modo = destaques.length > 0 ? "destaques" : "todos";
+        let categoriaAtual = "events";
+        let filtro = "destaques";
         let mostrados = 0;
+        let itensAtuais = [];
 
         content.innerHTML = "";
 
@@ -197,29 +209,49 @@ async function loadAconteceuHoje() {
         subtitulo.textContent = `${dd}/${mm}`;
         content.appendChild(subtitulo);
 
-        // Abas
-        const abas = document.createElement("div");
-        abas.className = "abas";
+        // Abas de categoria
+        const abasCategoria = document.createElement("div");
+        abasCategoria.className = "abas";
+        const botoesCategoria = {};
+
+        Object.entries(categorias).forEach(([chave, cat]) => {
+            const btn = document.createElement("button");
+            btn.className = "aba";
+            btn.textContent = `${cat.rotulo} (${cat.todos.length})`;
+            btn.addEventListener("click", () => {
+                categoriaAtual = chave;
+                atualizar();
+            });
+            botoesCategoria[chave] = btn;
+            abasCategoria.appendChild(btn);
+        });
+        content.appendChild(abasCategoria);
+
+        // Abas de filtro
+        const abasFiltro = document.createElement("div");
+        abasFiltro.className = "abas filtros";
 
         const abaDestaques = document.createElement("button");
         abaDestaques.className = "aba";
-        abaDestaques.textContent = `✈️🚀 Aviação e espaço (${destaques.length})`;
-        abaDestaques.disabled = destaques.length === 0;
+        abaDestaques.addEventListener("click", () => {
+            filtro = "destaques";
+            atualizar();
+        });
 
         const abaTodos = document.createElement("button");
         abaTodos.className = "aba";
-        abaTodos.textContent = `📅 Todos (${todos.length})`;
+        abaTodos.addEventListener("click", () => {
+            filtro = "todos";
+            atualizar();
+        });
 
-        abas.appendChild(abaDestaques);
-        abas.appendChild(abaTodos);
-        content.appendChild(abas);
+        abasFiltro.appendChild(abaDestaques);
+        abasFiltro.appendChild(abaTodos);
+        content.appendChild(abasFiltro);
 
-        if (destaques.length === 0) {
-            const nota = document.createElement("p");
-            nota.className = "nota";
-            nota.textContent = "Nenhum fato de aviação ou espaço nessa data. Veja os outros acontecimentos do dia:";
-            content.appendChild(nota);
-        }
+        const nota = document.createElement("p");
+        nota.className = "nota";
+        content.appendChild(nota);
 
         const lista = document.createElement("div");
         content.appendChild(lista);
@@ -227,6 +259,7 @@ async function loadAconteceuHoje() {
         const botaoMais = document.createElement("button");
         botaoMais.className = "ver-mais";
         botaoMais.textContent = "Ver mais";
+        botaoMais.addEventListener("click", mostrarMais);
         content.appendChild(botaoMais);
 
         const credito = document.createElement("p");
@@ -234,33 +267,48 @@ async function loadAconteceuHoje() {
         credito.textContent = "Fonte: Wikipédia (licença CC BY-SA).";
         content.appendChild(credito);
 
-        function listaAtual() {
-            return modo === "destaques" ? destaques : todos;
-        }
-
         function mostrarMais() {
-            const atual = listaAtual();
-            atual.slice(mostrados, mostrados + POR_PAGINA).forEach(evento => {
-                lista.appendChild(criarEvento(evento));
+            itensAtuais.slice(mostrados, mostrados + POR_PAGINA).forEach(item => {
+                lista.appendChild(criarEvento(item));
             });
             mostrados += POR_PAGINA;
-            botaoMais.style.display = mostrados >= atual.length ? "none" : "block";
+            botaoMais.style.display = mostrados >= itensAtuais.length ? "none" : "block";
         }
 
-        function trocarModo(novoModo) {
-            modo = novoModo;
-            mostrados = 0;
+        function atualizar() {
+            const cat = categorias[categoriaAtual];
+            const semDestaques = cat.destaques.length === 0;
+            const usandoDestaques = filtro === "destaques" && !semDestaques;
+
+            itensAtuais = usandoDestaques ? cat.destaques : cat.todos;
+
+            Object.entries(botoesCategoria).forEach(([chave, btn]) => {
+                btn.classList.toggle("ativa", chave === categoriaAtual);
+            });
+
+            abaDestaques.textContent = `✈️🚀 Aviação e espaço (${cat.destaques.length})`;
+            abaDestaques.disabled = semDestaques;
+            abaDestaques.classList.toggle("ativa", usandoDestaques);
+
+            abaTodos.textContent = `Todos (${cat.todos.length})`;
+            abaTodos.classList.toggle("ativa", !usandoDestaques);
+
+            if (cat.todos.length === 0) {
+                nota.textContent = "Nada encontrado nessa categoria para hoje.";
+                nota.style.display = "block";
+            } else if (semDestaques) {
+                nota.textContent = "Nada de aviação ou espaço nessa categoria hoje. Mostrando todos:";
+                nota.style.display = "block";
+            } else {
+                nota.style.display = "none";
+            }
+
             lista.innerHTML = "";
-            abaDestaques.classList.toggle("ativa", modo === "destaques");
-            abaTodos.classList.toggle("ativa", modo === "todos");
+            mostrados = 0;
             mostrarMais();
         }
 
-        abaDestaques.addEventListener("click", () => trocarModo("destaques"));
-        abaTodos.addEventListener("click", () => trocarModo("todos"));
-        botaoMais.addEventListener("click", mostrarMais);
-
-        trocarModo(modo);
+        atualizar();
 
     } catch (erro) {
         content.innerHTML = "<p>Não consegui buscar os fatos de hoje. Tente de novo em instantes.</p>";
