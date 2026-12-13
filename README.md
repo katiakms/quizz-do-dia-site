@@ -6,7 +6,7 @@ O Curiosity Lab é um site de curiosidades que apresenta um novo tema diário so
 
 Ao abrir o site, o usuário pode escolher entre três categorias:
 
-- **Cientista do dia**: mostra um cientista relacionado à data atual e apresenta sua área de atuação e principais contribuições.
+- **Cientista do dia**: mostra uma cientista e apresenta sua área de atuação e principais contribuições.
 - **Descoberta do dia**: apresenta uma descoberta histórica ou científica que marcou o dia.
 - **Avião do dia**: apresenta um avião e curiosidades, com temas ligados ao dia da semana.
 
